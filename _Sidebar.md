@@ -1,2 +1,3 @@
 [hardware - basics](https://github.com/mxmxmx/O_C/wiki/home)
+
 [decisions, decisions](https://github.com/mxmxmx/O_C/wiki/decisions)
