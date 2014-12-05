@@ -1,1 +1,1 @@
-#hardware basics
+#o_c
