@@ -26,7 +26,9 @@
 
 `use encoder!`
 
-- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- this time, we adjust the DAC code: turn the right encoder to change the output value to the desired value; push it, when done.
+- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- this time, we adjust the DAC code: turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave.
+
+- tune all octaves.
 
  
 
