@@ -8,7 +8,7 @@
 
 `switch left pos.`
 
-- if installed, the panel switch should be in the left position (unipolar). push the right encoder to continue:
+- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step); when using a trim-able offset, this too needs to be factored in. push the right encoder to continue:
 
 `trim center value:`
 
