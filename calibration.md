@@ -16,5 +16,18 @@
 
 `use trimpots!`
 
-- in this first step, we use the four **trimpots** to adjust the output, to get the gain approx. right. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset; this should be set very close to 1.000V now). (the DAC code may also be adjusted in this step, but normally this should not be necessary).
+- in this first step, we use the four **trimpots** to adjust the four outputs, to get the gain approx. right. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset; this should be set very close to 1.000V now). (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
+
+- the next few steps are all identical; here's the first:
+
+`trim to 1 volts`
+
+`--> 1.000V / 6553`
+
+`use encoder!`
+
+- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- this time, we adjust the DAC code: turn the right encoder to change the output value to the desired value; push it, when done.
+
+ 
+
 
