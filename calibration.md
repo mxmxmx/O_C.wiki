@@ -16,5 +16,5 @@
 
 `use trimpots!`
 
-- in this first step, we use the four **trimpots** to adjust the output. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset; this should be set very close to 1.000V now)
+- in this first step, we use the four **trimpots** to adjust the output, to get the gain approx. right. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset; this should be set very close to 1.000V now). (the DAC code may also be adjusted in this step, but normally this should not be necessary).
 
