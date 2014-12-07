@@ -4,7 +4,7 @@
 
 before building up things + sourcing parts, here's a basic decision you need to make; namely, how should the output stage behave?
 
-there's three basic options:  output range
+there's three basic options:  output range is
 
 - selectable by jumper: 0/+10v **or** -5v/+5v
 - selectable by pcb mount switch: 0/+10v // -5v/+5v
