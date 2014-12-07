@@ -10,7 +10,7 @@ there's three basic options:  output range is
 - selectable by pcb mount switch: 0/+10v << >> -5v/+5v
 - adjustable by trimpot : -2v/+8v (say)
 
-the first option has the advantage that it's flexible and straightforward; the second offers much the same, but you have the switch accessible at the panel; the third doesn't have that flexibility but it offers ways to calibrate the output stage in a nicer/proper way (specifically, it allows to adjust the offset: for all practical purposes it doesn't matter a great deal, as we're using a _lookup table_ anyways. if you want to have truly zero offset though, option 3 will be it). **note that obviously that'll have implications re: panel design**. as noted in the BOM, using better-than-the-usual op amps (ie the DC 'precision' kind: very low offset/noise etc) has advantages, too.
+the first option has the advantage that it's flexible and straightforward; the second offers much the same, but you have the switch accessible on the panel; the third doesn't have that flexibility but it offers ways to calibrate the output stage in a nicer/proper way (specifically, it allows to adjust the offset: for all practical purposes it doesn't matter a great deal, as we're using a _lookup table_ anyways. if you want to have truly zero offset though, option 3 will be it). **note that obviously that'll have implications re: panel design**. as noted in the BOM, using better-than-the-usual op amps (ie the DC 'precision' kind: very low offset/noise etc) has advantages, too.
 
 this is the circuit we're looking at (not all caps are shown):
 
