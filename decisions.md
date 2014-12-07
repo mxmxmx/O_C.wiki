@@ -14,8 +14,10 @@ the first option has the advantage that it's flexible and straightforward; the s
 
 this is the circuit we're looking at:
 
+![](https://farm8.staticflickr.com/7518/15346231313_41df496655_h.jpg)
 
 
+there's a few things to note. 
 
 ###inputs/ADC
 
