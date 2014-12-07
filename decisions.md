@@ -2,7 +2,7 @@
 
 ###outputs/DAC
 
-before building up things + sourcing parts, here's a basic decision you need to make; namely, how should the output stage behave?
+before building up things + sourcing parts + making panels, here's a basic decision you need to make; namely, how should the output stage behave?
 
 there's three basic options:  output range is
 
@@ -10,7 +10,7 @@ there's three basic options:  output range is
 - selectable by pcb mount switch: 0/+10v << >> -5v/+5v
 - adjustable by trimpot : -2v/+8v (say)
 
-the first option has the advantage that it's flexible and straightforward; the second offers much the same, but you have the switch accessible at the panel; the third doesn't have that flexibility but it offers ways to calibrate the output stage in a 'nicer' / proper way (specifically, it allows to adjust the offset. --- for all practical purposes it doesn't matter a great deal, as we're using a lookup table anyways. if you want to have truly zero offset though, option 3 will be it.). **note that obviously that'll have implications re: panel design**. as noted in the BOM, using better-than-the-usual op amps (ie the DC 'precision' kind: very low offset/noise etc) has advantages, too.
+the first option has the advantage that it's flexible and straightforward; the second offers much the same, but you have the switch accessible at the panel; the third doesn't have that flexibility but it offers ways to calibrate the output stage in a nicer/proper way (specifically, it allows to adjust the offset: for all practical purposes it doesn't matter a great deal, as we're using a _lookup table_ anyways. if you want to have truly zero offset though, option 3 will be it). **note that obviously that'll have implications re: panel design**. as noted in the BOM, using better-than-the-usual op amps (ie the DC 'precision' kind: very low offset/noise etc) has advantages, too.
 
 this is the circuit we're looking at (not all caps are shown):
 
@@ -32,4 +32,4 @@ on the input side, the choices are less significant, but here are two:
 - as per BOM/values printed on the pcb, all the inputs are bipolar. if you prefer unipolar (or V/oct), you could either: trim the inputs to unipolar (there's a trimpot providing the offset) -- that'll affect **all** inputs; or, alternatively, half some of the resistor values; the circuit is a simple inverting op amp. (schematic + details follow)
 
 
-- using precision references? for purposes of the ASR, this isn't really needed. we don't need that much resolution, so even with the vanilla regulators, that'll do. if you have other plans though, the board offers the option to install a lm4040 (sot-23) to be used as the AREF for the teensy (both the 2.5v and 3.0v version are suitable choices; in theory, 3.0v is the better one, SNR wise). note that'll affect your CV input range, so the input stage might need some adjustment, too. (ie, more attenuation). the 79L05 regulator too can be replaced with a LM4040 (TO-92) very easily. 
+- using precision references? for the purposes of this ASR, this isn't really needed. we don't need that much resolution, so even with the vanilla regulators, that'll do. if you have other plans though, the board offers the option to install a lm4040 (sot-23) to be used as the AREF for the teensy (both the 2.5v and 3.0v version are suitable choices; in theory, 3.0v is the better one, SNR wise). note that'll affect your CV input range, so the input stage might need some adjustment, too. (ie, more attenuation). the 79L05 regulator too can be replaced with a LM4040 (TO-92) very easily. 
