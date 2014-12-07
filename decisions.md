@@ -17,7 +17,7 @@ this is the circuit we're looking at (not all caps are shown):
 ![](https://farm8.staticflickr.com/7518/15346231313_41df496655_h.jpg)
 
 
-the first op amp provides the (negative) offset (and 2x gain), the second one is 2x gain again, with some adjustability (this could be had simpler, but this is how i did it here).  there's a few things to note. first, note the resistors are all 10k (except the one 9k1+trimpot), so you could use pretty much any resistor value, what counts isn't the absolute value but how precise those values are (not too large/small of course; also the cap may need adjustment). you often can get weird values of 0.1% resistors on ebay for cheap, so that'll be an alternative to matching 0805 parts. second, the part on the lower left: that's where you can put either the jumper, subminiature switch (*) or trimpot: 
+the first op amp provides the (negative) offset (and 2x gain), the second one is 2x gain again, with some adjustability (all this could be had simpler, with just one op amp, but this is how i did it here).  there's a few things to note. first, note the resistors are all 10k (except the one 9k1+trimpot), so you could use pretty much any resistor value, what counts isn't the absolute value but how precise those values are (not too large/small of course; also the cap may need adjustment). you often can get weird values of 0.1% resistors on ebay for cheap, so that'll be an alternative to matching 0805 parts. second, the part on the lower left: that's where you can put either the jumper, subminiature switch (*) or trimpot: 
 
 
 ( * )
