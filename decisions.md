@@ -27,5 +27,9 @@ the first op amp provides the (negative) offset (and 2x gain), the second one is
 
 ###inputs/ADC
 
-- mods: lm4040; resistor changes
-- input V/oct [change to 3v3]
+on the input side, the choices are less significant, but here are two:
+
+- as per BOM/values printed on the pcb, all the inputs are bipolar. if you prefer unipolar (or V/oct), you could either: trim the inputs to unipolar (there's a trimpot providing the offset) -- that'll affect **all** inputs; or, alternatively, half some of the resistor values; the circuit is a simple inverting op amp. (schematic + details follow)
+
+
+- using precision references? for purposes of the ASR, this isn't really needed. we don't need that much resolution, so even with the vanilla regulators, that'll do. if you have other plans though, the board offers the option to install a lm4040 (sot-23) to be used as the AREF for the teensy (both the 2.5v and 3.0v version are suitable choices; in theory, 3.0v is the better one, SNR wise). note that'll affect your CV input range, so the input stage might need some adjustment, too. (ie, more attenuation). 
