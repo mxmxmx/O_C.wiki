@@ -13,13 +13,15 @@
 
 - if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step); when using a trim-able offset, this needs to be adjusted first.
 
+![](https://farm8.staticflickr.com/7504/16025475221_d2666fe03c_b.jpg)
+
 
 - 1/ adjusting the offset (if applicable). in the first menu page, turn the trimpot to take the offset to 0.000V, or as close as it gets:
 
 ![](https://farm8.staticflickr.com/7489/15840079730_16b3bbd7d4_b.jpg)
 
 
-- when done (or you install a switch/jumper), push the right encoder to continue. you'll see something like:
+- 2/ when done (or you install a switch/jumper), push the right encoder to continue. you'll see something like:
 
 `trim center value:`
 
@@ -27,7 +29,7 @@
 
 `use trimpots!`
 
-- in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset. (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
+- 3/ in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; the sixth, if present, is the offset. (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
 
 - the next few steps are all identical:
 
