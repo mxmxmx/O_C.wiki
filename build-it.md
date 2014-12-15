@@ -1,6 +1,6 @@
 # building the thing
 
-populate the board:
+populate the board: 
 
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
