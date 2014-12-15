@@ -2,7 +2,10 @@
 
 populate the board: 
 
-before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first 
+before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first. other than that, you can follow the values printed on the boards. it's a easy + quick build, generally speaking. 
+
+
+
 
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
