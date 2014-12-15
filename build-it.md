@@ -4,7 +4,7 @@ populate the board:
 
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
-jacks:
+jacks: the jacks share the ground pad, facing each other:
 
 ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
 
