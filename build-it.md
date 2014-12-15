@@ -2,6 +2,8 @@
 
 populate the board: 
 
+before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first 
+
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
 jacks: the jacks share the ground pad, facing each other:
