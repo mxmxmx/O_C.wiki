@@ -9,7 +9,7 @@ before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions)
 
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
-no particular precautions required, except: the unlabelled parts near the bottom should be 33k resistors (not diodes, as the silkscreen has it). here's the important bits:
+no particular precautions required, except: the unlabelled parts near the bottom should be 33k resistors (not diodes, as the silkscreen has it). See picture below (ignore the mounting holes/pin headers next to the jacks / underneath the button -- unless you want to build a (display-less) 4HP version (say), with the board mounted vertically):
 
 ![](https://farm8.staticflickr.com/7560/15852596529_15083f33bf_b.jpg)
 
