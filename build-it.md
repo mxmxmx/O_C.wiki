@@ -9,6 +9,10 @@ before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions)
 
 ![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
 
+no particular precautions required, except: the unlabelled parts near the bottom should be 33k resistors (not diodes, as the silkscreen has it). here's the important bits:
+
+![](https://farm8.staticflickr.com/7560/15852596529_15083f33bf_b.jpg)
+
 jacks: the jacks share the ground pad, facing each other:
 
 ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
