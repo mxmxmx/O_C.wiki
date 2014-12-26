@@ -26,7 +26,7 @@
 
 - 2/ in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
 
-- 3/ the next few steps are all identical (use any jack):
+- 3/ the next few steps are all identical (use any jack): e.g.
 
 `trim to 1 volts`
 
@@ -34,11 +34,13 @@
 
 `use encoder!`
 
-- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- **this time, we adjust the DAC code** (if necessary): turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave. for instance:
+- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- **this time, we adjust the DAC code** (if necessary - typically, not a whole lot of adjustment should be necessary; it'll depend somewhat on the components used): turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave (1V-10V). for instance:
 
 ![](https://farm8.staticflickr.com/7551/15841280319_d41dd15e3e_b.jpg)
 
-- when done, push the encoder again, and you're back in the main programme. if not happy with the results (the extreme ends might need a little extra care / trim-pot adjustment), repeat.
+- 4/ the final step (tune "0.08333v") takes care of the offset, which likely is to be present. it works just as before: turn the encoder until the output is 0.08333v 
+
+- when done, push the encoder again to save the DAC code, and you're back in the main programme. if not happy with the results (the extreme ends might need a little extra care / trim-pot adjustment), you can clear the results by pressing the top button and start over.
 
 
  
