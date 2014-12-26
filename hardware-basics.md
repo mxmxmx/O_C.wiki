@@ -11,7 +11,7 @@ i drew the schematic by hand (which is to say, in pcb-view), so i don't have a p
 
 ![](https://camo.githubusercontent.com/4dfd88ba21457caf917958711de48aeb04efaef6/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373531382f31353334363233313331335f636536393038396163375f622e6a7067)
 
-- CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software)
+- CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
