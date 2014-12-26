@@ -9,7 +9,7 @@
 
 `switch left pos.`
 
-- also you'll need: a good multimeter.
+- you'll also need: a good multimeter.
 
 - if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step); the 4 (2k) trimpots map to the panel jacks as follows: #1: top left; #2: top right; etc.
 
