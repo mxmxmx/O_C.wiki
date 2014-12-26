@@ -25,9 +25,9 @@
 
 `use trimpots!`
 
-- 3/ in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
+- 2/ in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
 
-- the next few steps are all identical (use any jack):
+- 3/ the next few steps are all identical (use any jack):
 
 `trim to 1 volts`
 
