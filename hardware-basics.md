@@ -13,4 +13,4 @@ i drew the schematic by hand (which is to say, in pcb-view), so i don't have a p
 
 - digital inputs: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
 
-- encoders: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these could be wired to potentiometers); the two tact switches use pins 4 and 5.
+- encoders: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5.
