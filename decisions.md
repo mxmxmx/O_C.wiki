@@ -13,7 +13,7 @@ the first option has the advantage that it's flexible and straightforward; the s
 
 this is the circuit we're looking at (not all caps are shown):
 
-![](https://farm8.staticflickr.com/7518/15346231313_41df496655_h.jpg)
+![](https://farm8.staticflickr.com/7518/15346231313_ce69089ac7_b.jpg)
 
 
 the first op amp provides the (negative) offset (and 2x gain), the second one is 2x gain again, with some fine tuning (all this could be had simpler, with just one op amp, but this is how i did it here).  there's a few things to note. first, note the resistors are all 10k (except the one 9k1+trimpot), so you could use pretty much any resistor value, what counts isn't the absolute value but how precise those values are (not too large/small of course; also the cap may need adjustment). you often can get weird values of 0.1% resistors on ebay for cheap, so that'll be an alternative to matching 0805 parts. second, the part on the lower left: **that's where you can put either the jumper or subminiature switch** (*): the footprint is 3 pin / 2.54mm, so either of those can be fitted. in my experience, it's difficult to make the four channels behave exactly (absolutely) the same; that would really need four look up tables in the code (and which i'll probably add). but each channel individually behaves linear enough so that the outcome is still very good.
