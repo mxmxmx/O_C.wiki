@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first. other than that, you can follow the values printed on the boards. it's a easy + quick build, generally speaking. this is how it should look, with all the trimpots installed: (note here i put a trimpot where the jumper or switch is supposed to go, you don't want to do that.)
+- before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first. other than that, you can follow the values printed on the boards. it's a easy + quick build, generally speaking. this is how it should look, with all the trimpots installed: (note here i put an additional trimpot where the jumper or switch is supposed to go, you don't want to do that.)
 
 
 
