@@ -2,7 +2,7 @@
 
 [decisions, decisions](https://github.com/mxmxmx/O_C/wiki/decisions)
 
-[building it](https://github.com/mxmxmx/O_C/wiki/build-it)
+[build it](https://github.com/mxmxmx/O_C/wiki/build-it)
 
 [firmware](https://github.com/mxmxmx/O_C/wiki/firmware)
 
