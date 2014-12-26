@@ -38,7 +38,7 @@
 
 ![](https://farm8.staticflickr.com/7551/15841280319_d41dd15e3e_b.jpg)
 
-- 4/ the final step (tune "0.08333v") takes care of the offset, which likely is to be present. it works just as before: turn the encoder until the output is 0.08333v 
+- 4/ the final step (tune "0.08333v" / board rev 0 only) takes care of the offset, which likely is to be present. it works just as before: turn the encoder until the output is 0.08333v 
 
 - when done, push the encoder again to save the DAC code, and you're back in the main programme. if not happy with the results (the extreme ends might need a little extra care / trim-pot adjustment), you can clear the results by pressing the top button and start over.
 
