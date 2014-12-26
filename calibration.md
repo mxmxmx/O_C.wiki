@@ -11,7 +11,7 @@
 
 - you'll also need: a good multimeter.
 
-- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step (1V-10V)); the four 2k trimpots map to the panel jacks as follows: #1: top left; #2: top right; #3 bottom left; #4 bottom right (ignore the 'offset' jack show in the picture):
+- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step (1V-10V)); the four 2k trimpots map to the panel jacks as follows: #1: top left; #2: top right; #3 bottom left; #4 bottom right (ignore the 'offset' trimpot show in the picture):
 
 ![](https://farm8.staticflickr.com/7504/16025475221_d2666fe03c_b.jpg)
 
