@@ -10,5 +10,5 @@ i drew the schematic by hand (which is to say, in pcb-view), so i don't have a p
 
 - CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V).
 
-- digital inputs: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb says diode to ground (unlabelled) – ignore this.
+- digital inputs: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
 
