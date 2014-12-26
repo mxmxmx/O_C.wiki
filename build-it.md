@@ -25,6 +25,3 @@
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
-- upload the firmware:
-
-![](https://farm8.staticflickr.com/7520/15839908268_0a8cf8c521_b.jpg)
