@@ -11,7 +11,7 @@
 
 - you'll also need: a good multimeter.
 
-- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step); the four 2k trimpots map to the panel jacks as follows: #1: top left; #2: top right; #3 bottom left; #4 bottom right (ignore the 'offset' jack show in the picture):
+- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step (1V-10V)); the four 2k trimpots map to the panel jacks as follows: #1: top left; #2: top right; #3 bottom left; #4 bottom right (ignore the 'offset' jack show in the picture):
 
 ![](https://farm8.staticflickr.com/7504/16025475221_d2666fe03c_b.jpg)
 
@@ -34,7 +34,7 @@
 
 `use encoder!`
 
-- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- **this time, we adjust the DAC code** (if necessary - typically, not a whole lot of adjustment should be necessary; it'll depend somewhat on the components used): turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave (1V-10V). for instance:
+- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- **this time, we adjust the DAC code** (if necessary - typically, not a whole lot of adjustment should be necessary; it'll depend somewhat on the components used): turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave. for instance:
 
 ![](https://farm8.staticflickr.com/7551/15841280319_d41dd15e3e_b.jpg)
 
