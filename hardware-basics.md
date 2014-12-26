@@ -4,9 +4,11 @@ o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a 
 
 i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one. sorry. but it's all generic digital module stuff; here's the basics, anyway.
 
-- output: two non-inverting op amps in series, providing offset and amplification; output resistor inside the feedback loop to minimize the error. (more details [here](https://github.com/mxmxmx/O_C/wiki/decisions))
+- output: rev 0: two non-inverting op amps in series, providing offset and amplification; output resistor inside the feedback loop to minimize the error. (more details [here](https://github.com/mxmxmx/O_C/wiki/decisions)). rev 1 has only one non-inverting op amp, and an additional trimpot for adjusting the offset. pictured below is rev 0 (evidently):
 
 ![](https://camo.githubusercontent.com/4dfd88ba21457caf917958711de48aeb04efaef6/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373531382f31353334363233313331335f636536393038396163375f622e6a7067)
+
+
 
 - CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V).
 
