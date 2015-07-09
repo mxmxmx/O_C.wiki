@@ -8,7 +8,7 @@ as the DAC shares the SPI port with the OLED display, it's less suitable for dev
  
 ============================================================================================
 
-*disclaimer:* i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
+**disclaimer:** i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
 
 - output: non-inverting op amp, providing offset and amplification; output resistor inside the feedback loop to minimize the error. there's a trimpot per channel (2k) to adjust the gain:
 
