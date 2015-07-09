@@ -2,16 +2,9 @@
 
 ### populate the board: 
 
-- before doing anything, read [this](https://github.com/mxmxmx/O_C/wiki/decisions) first. other than that, you can follow the values printed on the boards. it's a easy + quick build, generally speaking. this is how it should look, with all the trimpots installed: (note here i put an additional trimpot where the jumper or switch is supposed to go, you don't want to do that.)
+- should be fairly straightforward. you can follow the values printed on the boards. it's a easy + quick build, generally speaking. this is how it should look, with all the trimpots installed:
 
-
-
-
-![](https://farm9.staticflickr.com/8586/15840079610_294e38c2e7_b.jpg)
-
-- no particular precautions required, **except: the unlabelled parts near the bottom should be 33k resistors** (not diodes, as the silkscreen has it) -- see picture below. (ignore the mounting holes/pin headers next to the jacks / underneath the button -- unless you wanted to build a (display-less) 4HP version (say), with the board mounted vertically).
-
-![](https://farm8.staticflickr.com/7560/15852596529_15083f33bf_b.jpg)
+![](https://farm1.staticflickr.com/381/19332260470_829a5f98d1_c.jpg)
 
 - jacks: the jacks share the ground pad, facing each other:
 
