@@ -2,8 +2,11 @@
 
 o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). **the board features four 16 bit CV outputs (~ 10V range), courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the firmware expects. in addition, there's four CV inputs (12 bit, 10V range) as well as four digital inputs.** 
 
-the example firmware is a quantizing ASR; other possible uses would include: dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff. as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, using the OLED (and/or encoders) isn't a must. with some hacking, other SPI devices might be attached; or pots be used instead of the encoders (more details below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+the example firmware is a quantizing ASR; other possible uses would include: dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff. 
+
+as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, using the OLED (and/or encoders) isn't a must. with some hacking, other SPI devices might be attached; or pots be used instead of the encoders (more details below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
  
+============================================================================================
 
 i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one. sorry. but it's all generic digital module stuff; here's the basics, anyways (this pertains to rev 1 boards):
 
