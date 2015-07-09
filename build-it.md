@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward. you can follow the values printed on the boards. it's a easy + quick build, generally speaking. this is how it should look, with all the trimpots installed:
+- should be fairly straightforward. you can follow the values printed on the boards. it's a easy + quick build, generally speaking. before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
 
 ![](https://farm1.staticflickr.com/381/19332260470_829a5f98d1_c.jpg)
 
