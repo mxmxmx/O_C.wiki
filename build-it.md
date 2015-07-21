@@ -16,7 +16,7 @@
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- oled: goes between the two ^ marks; ignore the right-most signal, that's MISO, which isn't needed for the display. **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- OLED: use the upper connector; the OLED goes in between the two ^ marks -- ignore the right-most signal, that's MISO, which isn't needed for the display. also: **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
