@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward. you can follow the values printed on the boards (NB: around the TL074, there's only no value printed (per two resistors): the passives are symmetrical). it's an easy + quick build, generally speaking. 
+- should be fairly straightforward. you can follow the values printed on the boards (NB: around the TL074, there's only one value printed (per two resistors): the passives are symmetrical). it's an easy + quick build, generally speaking. 
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
 
