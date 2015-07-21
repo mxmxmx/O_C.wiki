@@ -6,7 +6,7 @@
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
 
-![](https://farm1.staticflickr.com/381/19332260470_829a5f98d1_c.jpg)
+![](https://farm1.staticflickr.com/439/19878831545_8521f80dd2_o.jpg)
 
 - jacks: the jacks share the ground pad, facing each other:
 
