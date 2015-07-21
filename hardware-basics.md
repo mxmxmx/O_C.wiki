@@ -14,7 +14,7 @@ as the DAC shares the SPI port with the OLED display, it's less suitable for dev
 
 ![](https://farm4.staticflickr.com/3751/19361616220_be41728076_c.jpg)
 
-- CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted again in the software):
+- CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 3/4 of the ADC range, so the inputs will roughly match the DAC output range (-3v/6v). (note the inputs have to be inverted again in the software):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
