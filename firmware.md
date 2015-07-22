@@ -10,12 +10,3 @@
 
 - for best performance, compile the firmware with '120MHz optimzed (overclock)' (in Tools>CPU Speed). to do so, find the teensy boards.txt file and uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs) 
 
-## customization:
-
-- adding scales. needs just two steps -- first, add the scale to `uint8_t scales[] = { ... ` in ASR.ino; then add the name (at the corresponding slot) to `const String abc[MAXSCALES] = { ... ` in meno.ino . 
-- default is 7 notes / scale. if desired, this can be changed in ASR.ino -- `#define MAXNOTES 7` ; in this case, the scale array has to be adjusted accordingly, ie to match that max number.
-
-- a quad quantizer mode should be easy to add on the basis of the default / ASR firmware; the latency should still be pretty ok (this is from the ASR, with no noticeable lag - blue channel is trigger pulse (~12Hz); the yellow channel is the ASR/DAC output (ie one channel thereof)):
-
-
-![xx](https://farm4.staticflickr.com/3765/19902994532_8d30fd749b_c.jpg)
