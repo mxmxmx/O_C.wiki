@@ -1,4 +1,4 @@
-## customization:
+## basic customization:
 
 - adding scales. needs just two steps -- first, add the scale to `uint8_t scales[] = { ... ` in ASR.ino; then add the name (at the corresponding slot) to `const String abc[MAXSCALES] = { ... ` in meno.ino . 
 - default is 7 notes / scale. if desired, this can be changed in ASR.ino -- `#define MAXNOTES 7` ; in this case, the scale array has to be adjusted accordingly, ie to match that max number.
