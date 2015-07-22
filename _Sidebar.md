@@ -6,4 +6,4 @@
 
 [calibration](https://github.com/mxmxmx/O_C/wiki/calibration)
 
-[customization](https://github.com/mxmxmx/O_C/wiki/customization)
+[use/customization](https://github.com/mxmxmx/O_C/wiki/customization)
