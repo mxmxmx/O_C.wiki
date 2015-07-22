@@ -1,6 +1,6 @@
 #calibration:
 
-- you'll need: a good multimeter (ideally, 40000 counts +).
+- adjust the gain, DAC code and CV offset. you'll need: a good multimeter (ideally, 40000 counts +).
 
 - there's a little calibration menu, which is entered by keeping the left encoder pushed down during start up. on the display, something like this should appear: 
 
