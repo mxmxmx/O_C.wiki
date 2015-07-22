@@ -1,4 +1,6 @@
-## usage: see here for a basic run down of the i/o:
+## usage: 
+
+here's a basic run down of the i/o:
 
 ![](https://farm8.staticflickr.com/7566/15926879090_673f8eb527_c.jpg)
 
