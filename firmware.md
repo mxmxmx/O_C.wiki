@@ -2,7 +2,7 @@
 
 ## basic setup:
 
-- first, if you don’t have it already, you need to install arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest versions.
+- first, if you don’t have it already, you need to install the arduino IDE + teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest versions.
 - you then need to install three [libraries](https://github.com/mxmxmx/O_C/tree/master/software/libraries): one for the encoders (**rotaryplus**); **spi4teensy** (needed for the DAC) and **u8g_teensy** to drive the display. put them in your libraries folder and restart the arduino IDE.
 - once the libraries are there, you should be able to compile the [o_c firmware](https://github.com/mxmxmx/O_C/tree/master/software/o_c_REV) (make sure you select teensy 3.1 in Tools>Board); download to your board. the display should come to life now:
 
