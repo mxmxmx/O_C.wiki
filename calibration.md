@@ -16,7 +16,7 @@ etc.
 
 `trim to 0 volts`
 
-- push the right encoder again, and you'll see 'trim to -3v volts'; push it again, etc. pushing the left encoder will take you back one step. ignore what's being said on the display for the time being. at this point, we'd like to adjust the gain, so that you see 1v steps at the outputs. do one output at a time, using the trimpots on the back, going back and forth in the menu until the steps are getting close to being 1v apart. don't worry if the distance isn't exactly .0000, we'll take care of that later; here we're interested in getting it pretty much right.
+- push the right encoder again, and you'll see `trim to -3v volts`; push it again, you'll see `trim to -2v volts` etc. pushing the left encoder will take you back one step. ignore what else is being said on the display for the time being. **at this point, we'd like to adjust the gain**, so that 1v steps are seen at the outputs: do one output at a time, using the respective trimpot on the back (see pic below), going back and forth in the menu until the steps are close to being 1v apart. don't worry if the distance isn't exactly .0000, we'll take care of that later; here we're interested in getting it **pretty much right**. when done, proceed to step 2:
 
 ## step 2: fine tuning. 
 
