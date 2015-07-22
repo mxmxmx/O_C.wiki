@@ -16,7 +16,7 @@ etc.
 
 `trim to 0 volts`
 
-- push the right encoder again, and you'll see `trim to -3v volts`; push it again, you'll see `trim to -2v volts` etc. pushing the left encoder will take you back one step; you should also see the CV outputs move up and down by approx. 1 volt. ignore what else is being said on the display for the time being. **at this point, we'd like to adjust the gain, so that 1v steps are seen at the outputs**: calibrate one output at a time, **using the respective trimpot** on the back (see pic below). go back and forth in the menu until the steps are close to being 1v apart. don't worry if the distance isn't exactly 1.000v, we'll take care of that later; here we're interested in getting it **pretty much right**. when done, proceed to step 2.
+- push the right encoder again, and you'll see `trim to -3v volts`; push it again, you'll see `trim to -2v volts` etc. pushing the left encoder will take you back one step; you should also see the CV outputs move up and down by approx. 1 volt. ignore what else is being said on the display for the time being. **at this point, we'd like to adjust the gain, so that 1v steps are seen at the outputs**: calibrate one output at a time, **using the respective trimpot** on the back (see pic below). go back and forth in the menu until the steps are close to being 1v apart. don't worry if the distance isn't exactly 1.0000v and don't worry about offset (eg 2.0034v, 3.0042v,...), we'll take care of that later; here we're interested in getting it **pretty much right**. when done, proceed to step 2.
 
 ![](https://farm1.staticflickr.com/490/19885560256_8f1951cc40_b.jpg)
 
