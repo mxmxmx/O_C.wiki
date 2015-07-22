@@ -1,47 +1,42 @@
 #calibration:
 
+- you'll need: a good multimeter (ideally, 40000 counts +).
 
 - there's a little calibration menu, which is entered by keeping the left encoder pushed down during start up. on the display, something like this should appear: 
 
 `--> calibrate:`
 
-`use encoder (R)`
+etc.
 
-`switch left pos.`
+- the procedure is fairly straightforward; there's three steps to it:
 
-- you'll also need: a good multimeter (ideally, 40000 counts +).
+## step 1: calibrate gain. 
 
-- if installed, the panel switch should be in the left position (unipolar). it'll work much the same if you opted for bipolar, just subtract 5.000v (in each step (1V-10V)); the four 2k trimpots map to the panel jacks as follows: #1: top left; #2: top right; #3 bottom left; #4 bottom right (ignore the 'offset' trimpot show in the picture):
+- now push the right encoder to continue. you'll see something like:
 
-![](https://farm8.staticflickr.com/7504/16025475221_d2666fe03c_b.jpg)
+`trim to 0 volts`
 
+- push the right encoder again, and you'll see 'trim to -3v volts'; push it again, etc. pushing the left encoder will take you back one step. ignore what's being said on the display for the time being. at this point, we'd like to adjust the gain, so that you see 1v steps at the outputs. do one output at a time, using the trimpots on the back, going back and forth in the menu until the steps are getting close to being 1v apart. don't worry if the distance isn't exactly .0000, we'll take care of that later; here we're interested in getting it pretty much right.
 
-- 1/ now push the right encoder to continue. you'll see something like:
+## step 2: fine tuning. 
 
-`trim center value:`
+- in this first step, we use the four encoder (right) to adjust the DAC code, to get rid of any offsets. go back to the first menu page (trim to 0.0000v) and turn the encoder until you see 0.0000v with your multimeter (+/- 0.001v). push the encoder when done; now trim to -3.000v, etc. (6.000v is the last entry )
 
-`- > 5.000V`
-
-`use trimpots!`
-
-- 2/ in this first step, we use the four **trimpots** to adjust the four outputs (each), to get the gain approx. right. (the fifth is for the ADC, we'll do that later; (the DAC code may also be adjusted in this step, but normally this should not be necessary). adjust until your (hopefully good) multimeter sees ~ 5.000V at each output. push the encoder when done.
-
-- 3/ the next few steps are all identical (use any jack): e.g.
-
-`trim to 1 volts`
-
-`--> 1.000V / 6553`
-
-`use encoder!`
-
-- use your multimeter to adjust output A to read 1.000V (you might also use your ear or a tuner, of course) -- **this time, we adjust the DAC code** (if necessary - typically, not a whole lot of adjustment should be necessary; it'll depend somewhat on the components used): turn the right encoder to change the output value to the desired value; push it, when done. tune the next octave. for instance:
+for instance:
 
 ![](https://farm8.staticflickr.com/7551/15841280319_d41dd15e3e_b.jpg)
 
-- 4/ the final step (tune "0.08333v" / board rev 0 only) takes care of the offset, which likely is to be present. it works just as before: turn the encoder until the output is 0.08333v 
+## step 3: calibrate CV offset. 
 
-- when done, push the encoder again to save the DAC code, and you're back in the main programme. if not happy with the results (the extreme ends might need a little extra care / trim-pot adjustment), you can clear the results by pressing the top button and start over.
+- when done with the DAC outputs, we'll calibrate the CV offset. ie, that's the menu page saying `trim CV offset`
+
+- turn the trimpot until the numbers are equal. (if you can't manage, chances are that something's iffy with your input stage... check the soldering.). push the encoder when done.
+
+- next, we'll fine-tune the 4 inputs, again with the encoder. turn the encoder until you see ~ 0 on the display; the number might flip occasionally, but not much. push the encoder, and tune the next input. etc
+
+## final step: save settings:
+
+- the last menu page reads: `done?`. if done, push the right encoder again to save the DAC code and offsets to the EEPROM, and you're back in the main programme. 
 
 
  
-
