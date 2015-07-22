@@ -25,7 +25,7 @@ etc.
 
 ## step 2: fine tuning. 
 
-- in this first step, we use the four encoder (right) to adjust the DAC code, to get rid of any offsets. go back to the first menu page (`trim to 0 volts`) and turn the encoder until you see 0.0000v with your multimeter (+/- 0.001v). push the encoder when done; now trim to -3.000v, etc. (6.000v is the last entry )
+- in this second step, we use the encoder (right) to adjust the DAC code, to get rid of any offsets. go back to the first menu page (`trim to 0 volts`) and turn the encoder until you see 0.0000v with your multimeter (+/- 0.0001v, ish). push the encoder when done; now trim to -3.000v, etc. (6.000v is the last entry )
 
 for instance:
 
