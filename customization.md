@@ -1,3 +1,7 @@
+## usage: see here for a basic run down of the i/o:
+
+![](https://www.flickr.com/photos/mxmlnstdlr/15926879090/sizes/c/)
+
 ## basic customization:
 
 - adding scales. needs just two steps -- first, add the scale to `uint8_t scales[] = { ... ` in ASR.ino; then add the name (at the corresponding slot) to `const String abc[MAXSCALES] = { ... ` in meno.ino . 
