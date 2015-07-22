@@ -1,6 +1,6 @@
 ## usage: see here for a basic run down of the i/o:
 
-![](https://www.flickr.com/photos/mxmlnstdlr/15926879090/sizes/c/)
+![](https://farm8.staticflickr.com/7566/15926879090_673f8eb527_c.jpg)
 
 ## basic customization:
 
