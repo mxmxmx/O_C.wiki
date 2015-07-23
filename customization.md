@@ -1,9 +1,3 @@
-## usage: 
-
-here's a basic run down of the i/o (ignore the 'bipolar switch', it's obsolete)
-
-![](https://farm8.staticflickr.com/7566/15926879090_673f8eb527_c.jpg)
-
 ## basic customization:
 
 - adding scales. needs just two steps -- first, add the scale to `uint8_t scales[] = { ... ` in [ASR.ino](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/ASR.ino#L27-49); then add the name (at the corresponding slot) to `const String abc[MAXSCALES] = { ... ` in [menu.ino](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/menu.ino#L25-46). 
@@ -13,3 +7,9 @@ here's a basic run down of the i/o (ignore the 'bipolar switch', it's obsolete)
 
 
 ![xx](https://farm4.staticflickr.com/3765/19902994532_e9d52f1e9c_b.jpg)
+
+## usage: 
+
+here's a basic run down of the i/o (ignore the 'bipolar switch', it's obsolete)
+
+![](https://farm8.staticflickr.com/7566/15926879090_673f8eb527_c.jpg)
