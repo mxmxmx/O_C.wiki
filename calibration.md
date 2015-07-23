@@ -35,7 +35,7 @@ for instance:
 
 - when done with the DAC outputs, we'll calibrate the CV offset. ie, that's the menu page saying `trim CV offset`
 
-- turn the trimpot until the numbers are equal. (if you can't manage, chances are that something's iffy with your input stage... check the soldering.). push the encoder when done.
+- turn the trimpot ('cv offset') until the numbers are equal. (if you can't manage, chances are that something's iffy with your input stage... check the soldering.). push the encoder when done.
 
 - next, we'll fine-tune the 4 inputs, again with the encoder. turn the encoder until you see ~ 0 on the display; the number might flip occasionally, but not much. push the encoder, and tune the next input. etc
 
