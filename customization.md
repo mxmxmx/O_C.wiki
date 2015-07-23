@@ -10,6 +10,6 @@
 
 ## usage: 
 
-here's a basic run down of the i/o (ignore the 'bipolar switch', it's obsolete)
+here's a basic run down of the i/o:
 
-![](https://farm8.staticflickr.com/7566/15926879090_673f8eb527_c.jpg)
+![](https://farm8.staticflickr.com/7566/15926879090_d9008a3f76_b.jpg)
