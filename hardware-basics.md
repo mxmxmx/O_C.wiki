@@ -4,7 +4,7 @@ o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a 
 
 the example firmware is a quantizing ASR; other possible uses would include: dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff. 
 
-as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. conceivably, other SPI devices might be attached, as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. or pots be used instead of the encoders (more details below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. other SPI devices might be attached in its place, as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. or pots be used instead of the encoders (more details below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
  
 ============================================================================================
 
