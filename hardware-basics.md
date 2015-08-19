@@ -2,7 +2,7 @@
 
 - o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). 
 
-- **the board features four 16 bit CV outputs (~ 10V range), courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the default firmware expects. in addition, there's four CV inputs (~12 bit, 10V range) as well as four digital inputs.** 
+- **the board features four 16 bit CV outputs (~ 10V range)**, courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the default firmware expects. in addition, there's four CV inputs (~12 bit, 10V range) as well as four digital inputs.
 
 - the example firmware is a quantizing ASR; other possible uses would include: 
 
