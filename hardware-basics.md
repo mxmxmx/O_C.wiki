@@ -6,8 +6,8 @@
 
 - the example firmware is a quantizing ASR; other possible uses would include: 
 
-  * dual sequencer 
-  * quad quantizer
+  * dual sequencer (abusing two outputs for gates) 
+  * quad S+H/quantizer
   * pitch CV generators
   * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
 
