@@ -11,9 +11,9 @@
   * pitch CV generators
   * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
 
-- as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. 
+- as the DAC shares the SPI port with the OLED display, **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs etc).** that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. 
 
-- the 8-pin header (OLED header) brings out MISO (teensy pin #12), too, so other SPI devices might be used (ie other than OLEDs): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+- the 8-pin header (OLED header) brings out MISO (teensy pin #12), too, so other SPI devices might be used (ie other than OLEDs): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
  
 ============================================================================================
 
@@ -30,4 +30,6 @@
 
 - digital inputs: using (NPN) transistor 'switches'. ie collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground.
 
-- encoders: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5.
+- encoders: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5. here's the teensy pinout for reference: 
+
+![](https://www.pjrc.com/teensy/card5a_rev7.png)
