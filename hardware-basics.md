@@ -6,7 +6,10 @@
 
 - the example firmware is a quantizing ASR; other possible uses would include: 
 
-dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
+⋅⋅* dual sequencer 
+⋅⋅* quad quantizer
+⋅⋅* pitch CV generators
+⋅⋅* usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
 
 - as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. 
 
