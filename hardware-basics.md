@@ -1,14 +1,21 @@
 #hardware basics
 
-o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). **the board features four 16 bit CV outputs (~ 10V range), courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the default firmware expects. in addition, there's four CV inputs (~12 bit, 10V range) as well as four digital inputs.** 
+- o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). 
 
-the example firmware is a quantizing ASR; other possible uses would include: dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff. 
+- **the board features four 16 bit CV outputs (~ 10V range), courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the default firmware expects. in addition, there's four CV inputs (~12 bit, 10V range) as well as four digital inputs.** 
 
-as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. other SPI devices might be attached in its place, as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. or pots be used instead of the encoders (more details below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+- the example firmware is a quantizing ASR; other possible uses would include: 
+
+dual sequencer; quad quantizer; pitch CV generators; usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
+
+- as the DAC shares the SPI port with the OLED display, it's less suitable for devices that need to write to the DAC at high(er) sample rates (LFOs etc). that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must. 
+
+- the 8-pin header (OLED header) brings out MISO (teensy pin #12), too, so other SPI devices might be used (ie other than OLEDs): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
  
 ============================================================================================
 
-**disclaimer:** i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
+##disclaimer:
+- i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
 
 - output: non-inverting op amp, providing offset and amplification; output resistor inside the feedback loop to minimize the error. there's a trimpot per channel (2k) to adjust the gain:
 
