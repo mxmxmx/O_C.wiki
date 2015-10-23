@@ -33,11 +33,11 @@ for instance:
 
 ## step 3: calibrate CV offset. 
 
-- when done with the DAC outputs, we'll calibrate the CV (input) offset. that's the menu page saying `trim CV offset`. make sure nothing is connected to ADC inputs 1-4!
+- when done with the DAC outputs, we'll calibrate the CV (input) offset. that's the menu page saying `trim CV offset` ... make sure nothing is connected to the ADC inputs!
 
-- turn the trimpot ('cv offset') until the numbers are equal. (if you can't manage, chances are that something's iffy with your input stage... check the soldering.). push the encoder when done.
+- step 1: turn the trimpot ('cv offset') until the numbers are equal. (if you can't manage, chances are that something's iffy with your input stage... check the soldering.). push the encoder when done.
 
-- next, we'll fine-tune the 4 inputs, again with the encoder. turn the encoder until you see ~ 0 on the display; the number might flip occasionally, but not much. push the encoder, and tune the next input. etc
+- step 2: now we'll fine-tune the 4 inputs, again with the encoder. turn the encoder until you see ~ 0 on the display; the number might flip occasionally, but not much. push the encoder, and tune the next input. etc
 
 ## final step: save settings:
 
