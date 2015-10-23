@@ -20,7 +20,7 @@
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
-- ##if using an aluminium panel, make sure the OLED pins don't touch the panel## (ie cut them flush with the pcb)
+- ##if using an aluminium panel, make sure the OLED pins don't touch the panel!## (ie cut them flush with the pcb)
 
 - finally. prepare the teensy: **you have to cut one trace**:
 
