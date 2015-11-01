@@ -26,7 +26,7 @@
 
 - the remaining three CV inputs (bottom row, left side) map onto: **asr_index**, **#/scale** and **offset** (in octaves). those inputs are sampled at ~ 333 Hz; range is +/- 5V. 
 
-- the remaining three **digital** inputs (top row, left side) are: **hold**, octave up (**oct+**), and octave down (**oct-**), respectively. whenever **hold** is high, incoming samples are ignored, instead the outputs cycle through what's in the buffer (use asr_index to move in that buffer). 'octave up' and 'octave down' just do that, ie move the output by +/- 12 semitones.
+- the remaining three **digital** inputs (top row, left side) are: **hold**, octave up (**oct+**), and octave down (**oct-**), respectively. whenever **hold** is high, incoming samples are ignored, instead the outputs cycle through what's in the buffer (use asr_index to move around in that buffer). 'octave up' and 'octave down' just do that, ie move the output by +/- 12 semitones.
  
 - here's a basic run down of the i/o:
 
