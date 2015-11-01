@@ -20,7 +20,7 @@
 
 - adjust quantization parameters by turning the right encoder; push to advance: 
       - **offset**: fine tune sample offset, this value will be added or subtracted to the incoming sample. 
-      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (1-64; total buffer length = 256); so with, say, index = i the outputs will update to `S(0) = A, S(-i*1) = B, S(-i*2) = C, S(-i*3) = D` (rather than `S(0) = A, S(-1) = B, S(-2) = C, S(-3) = D` (ie, zero delay)). 
+      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (1-64; total buffer length = 256); so when index = i > 1 the outputs will update to `S(0) = A, S(-i*1) = B, S(-i*2) = C, S(-i*3) = D` (rather than `S(0) = A, S(-1) = B, S(-2) = C, S(-3) = D` (ie, zero delay)). 
       - **#/scale**: constrain notes in scale (2-7)
       - **attenuate/multiply**: scale incoming sample
 
