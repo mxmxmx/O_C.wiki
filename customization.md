@@ -20,7 +20,7 @@
 
 - adjust quantization parameters by turning the right encoder; push to advance: 
       - **offset**: fine tune sample offset, this value will be added or subtracted to the incoming sample. 
-      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (total length: 256)
+      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (0-63 ; total buffer length = 256)
       - **#/scale**: constrain notes in scale (2-7)
       - **attenuate/multiply**: scale incoming sample
 
