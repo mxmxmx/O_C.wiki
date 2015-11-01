@@ -10,6 +10,22 @@
 
 ## usage: 
 
+- in use, the thing essentially works like any old sample+hold module: feed a pulse into the leftmost digital input ("clk in") and some signal (LFO, ADSR, etc) into the leftmost analog input ("sample in"); on receiving a/the clock, the DAC outputs will be updated, ASR-style: the current sample (S(0)) will be present at output A, the previous samples shifted down the remaining outputs (S(-1) > B, S(-2) > C, S(-3) > D). 
+
+- select the scale by turning the left encoder; click to select. 
+
+- move up or down an octave (or two or three) by pushing the buttons next to the display
+
+- adjust quantization parameters by turning the right encoder; push to advance: 
+      - offset: fine tune sample offset, this value will be added or subtracted to the incoming sample. 
+      - asr_index: delay samples in ring buffer / where to tap the buffer of stored samples (total length: 256)
+      - #/scale: constrain notes in scale (2-7)
+      - attenuate/multiply: scale incoming sample
+
+- the remaining three CV inputs (bottom row, left side) map onto: asr_index, #/scale and offset (in octaves). those inputs are sampled at ~ 333 Hz; range is +/- 5V. 
+
+- the remaining three *digital* inputs (top row, left side) are: hold, octave up (oct+), and octave down (oct-), respectively. whenever 'hold' is high, incoming samples are ignored, instead the outputs cycle through what's in the buffer (use asr_index to move in that buffer). 'octave up' and 'octave down' just do that, ie move the output by +/- 12 semitones.
+ 
 here's a basic run down of the i/o:
 
-![](https://farm8.staticflickr.com/7566/15926879090_d9008a3f76_b.jpg)
+![](https://c2.staticflickr.com/8/7566/15926879090_210e06f604_b.jpg)
