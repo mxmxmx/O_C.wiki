@@ -20,7 +20,7 @@
 
 - adjust quantization parameters by turning the right encoder; push to advance: 
       - **offset**: fine tune sample offset, this value will be added or subtracted to the incoming sample. 
-      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (0-63 ; total buffer length = 256)
+      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (1-64; total buffer length = 256); so with, say, index = i the outputs will update to `S(0) = A, S(-i*1) = B, S(-i*2) = C, S(-i*3) = D` (rather than `S(0) = A, S(-1) = B, S(-2) = C, S(-3) = D` (ie, zero delay)). 
       - **#/scale**: constrain notes in scale (2-7)
       - **attenuate/multiply**: scale incoming sample
 
@@ -28,6 +28,6 @@
 
 - the remaining three **digital** inputs (top row, left side) are: **hold*, octave up (**oct+**), and octave down (**oct-**), respectively. whenever **hold** is high, incoming samples are ignored, instead the outputs cycle through what's in the buffer (use asr_index to move in that buffer). 'octave up' and 'octave down' just do that, ie move the output by +/- 12 semitones.
  
-here's a basic run down of the i/o:
+- here's a basic run down of the i/o:
 
 ![](https://c2.staticflickr.com/8/7566/15926879090_210e06f604_b.jpg)
