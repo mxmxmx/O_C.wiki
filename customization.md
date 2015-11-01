@@ -20,8 +20,8 @@
 
 - adjust quantization parameters by turning the right encoder; push to advance: 
       - **offset**: fine tune sample offset, this value will be added or subtracted to the incoming sample. 
-      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (0-63; total buffer length is 256); so when, say, `index = i` the outputs will update to `S(-i*0) = A, S(-i*1) = B, S(-i*2) = C, S(-i*3) = D`. default case is `i = 1` (ie zero delay, displayed as `0`)
-      - **#/scale**: constrain notes in scale (2-7)
+      - **asr_index**: delay samples in ring buffer / where to tap the buffer of stored samples (`0-63`; total buffer length is 256); so when, say, `index = i` the outputs will update to `S(-i*0) = A, S(-i*1) = B, S(-i*2) = C, S(-i*3) = D`. default case is `i = 1` (ie zero delay, displayed as `0`)
+      - **#/scale**: constrain notes in scale (`2-7`)
       - **attenuate/multiply**: scale incoming sample
 
 - the remaining three CV inputs (bottom row, left side) map onto: **asr_index**, **#/scale** and **offset** (in octaves). those inputs are sampled at ~ 333 Hz; range is +/- 5V. 
