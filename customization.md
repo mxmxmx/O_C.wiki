@@ -10,7 +10,7 @@
 
 ## usage: 
 
-- in use, the thing essentially works like any old sample+hold module: feed a pulse into the leftmost digital input (**clk in**) and some signal (LFO, ADSR, etc) into the leftmost analog input (**sample in**).
+- in use, the thing essentially works like any old sample+hold module: feed a pulse into the leftmost digital input (**clk in**) and some signal (LFO, ADSR, etc) into the leftmost CV input (**sample in**).
 
 - on receiving a/the clock, the DAC outputs will be updated, ASR-style: the current sample (`S(0)`) will be present at output A, the previous samples shifted down the remaining outputs (`S(-1) > B, S(-2) > C, S(-3) > D`). 
 
