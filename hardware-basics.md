@@ -20,7 +20,7 @@
 ##disclaimer:
 - i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
 
-- output: non-inverting op amp, - 4x gain and bias; output resistor inside the feedback loop to minimize the error. there's a trimpot per channel (2k) to adjust the gain:
+- output: non-inverting op amp, - 4x gain and bias (Vref = 2.5v). there's a trimpot per channel (2k) to adjust the gain:
 
 ![](https://c2.staticflickr.com/4/3751/19361616220_a54178d320_c.jpg)
 
