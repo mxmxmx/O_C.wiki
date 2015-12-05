@@ -20,9 +20,9 @@
 ##disclaimer:
 - i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
 
-- output: non-inverting op amp, providing offset and amplification; output resistor inside the feedback loop to minimize the error. there's a trimpot per channel (2k) to adjust the gain:
+- output: non-inverting op amp, - 4x gain and bias; output resistor inside the feedback loop to minimize the error. there's a trimpot per channel (2k) to adjust the gain:
 
-![](https://farm4.staticflickr.com/3751/19361616220_be41728076_c.jpg)
+![](https://c2.staticflickr.com/4/3751/19361616220_a54178d320_c.jpg)
 
 - CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
 
