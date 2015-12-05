@@ -20,16 +20,19 @@
 ##disclaimer:
 - i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
 
-- output: non-inverting op amp, - 4x gain and bias (Vref = 2.5v). there's a trimpot per channel (2k) to adjust the gain:
+- #output#: non-inverting op amp, - 4x gain and bias (Vref = 2.5v). there's a trimpot per channel (2k) to adjust the gain:
 
 ![](https://c2.staticflickr.com/4/3751/19361616220_a54178d320_c.jpg)
 
-- CV inputs: inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
+- Vref/2 is formed by a voltage divider (the two 47k resistors marked with `*`, so Vbias = 1.25v). this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used. if you'd prefer a different range, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor to 22k results in Vbias = 1.703v. the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
+
+
+- #CV inputs#: inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
-- digital inputs: using (NPN) transistor 'switches'. ie collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground.
+- #digital inputs#: using (NPN) transistor 'switches'. ie collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground.
 
-- encoders: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5. here's the teensy pinout for reference: 
+- #encoders#: the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5. here's the teensy pinout for reference: 
 
 ![](https://www.pjrc.com/teensy/card5a_rev7.png)
