@@ -39,7 +39,7 @@
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
-- NB: rev2c boards use a MCP6004 for the inputs, so the BAT54s are no longer required. 
+- (NB: as of rev2c, boards use a MCP6004 for the inputs, so the BAT54s diodes are no longer required.)
 
 ###digital inputs: 
 
