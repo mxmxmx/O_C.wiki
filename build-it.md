@@ -2,7 +2,11 @@
 
 ### populate the board: 
 
-- should be fairly straightforward. you can follow the values printed on the boards. "Q" is where the four NPN transistors go; the four sot-23 parts in vicinity of the teensy are the bat54s. NB: around the TL074, there's only one value printed (per two resistors): the passives are symmetrical (see pic below). it's an easy + quick build, generally speaking. 
+- should be fairly straightforward. you can follow the values printed on the board. "Q" is where the four NPN transistors go.
+
+- NB: on rev2c boards, the quad op amp is a MCP6004.
+
+- on **pre-rev2c boards**, the quad op amp is a TL074. the four sot-23 parts in vicinity of the TL074 are the bat54s. NB: around the TL074, there's only one value printed (per two resistors): the passives are symmetrical (see pic below).  
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
 
@@ -25,4 +29,3 @@
 - finally. prepare the teensy: **you have to cut one trace**:
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
-
