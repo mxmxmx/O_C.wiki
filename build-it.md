@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward. you can follow the values printed on the board. "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf)
+- should be fairly straightforward. you can follow the values printed on the board. "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf).
 
 - NB: on rev2c boards, the quad op amp is a MCP6004.
 
