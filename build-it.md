@@ -12,6 +12,8 @@
 
 ![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
 
+- Vbias: that's the voltage divider forming the bias voltage (`47k*`, `47k*`); it'll default to 1v25. Also see [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics#output).
+
 - jacks: the jacks share the ground pad, facing each other:
 
 ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
