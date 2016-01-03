@@ -4,13 +4,13 @@
 
 - should be fairly straightforward. you can follow the values printed on the board. "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
-- NB: on rev2c boards, the quad op amp is a MCP6004.
+- NB: **on rev2c boards**, the quad op amp is a MCP6004.
 
 - on **pre-rev2c boards**, the quad op amp is a TL074. the four sot-23 parts in vicinity of the TL074 are the bat54s. NB: around the TL074, there's only one value printed (per two resistors): the passives are symmetrical (see pic below).  
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
 
-![](https://farm1.staticflickr.com/439/19878831545_8521f80dd2_o.jpg)
+![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
 
 - jacks: the jacks share the ground pad, facing each other:
 
