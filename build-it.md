@@ -8,7 +8,7 @@
 
 - on **pre-rev2c boards**, the quad op amp is a TL074. the four sot-23 parts in vicinity of the TL074 are the bat54s. 
 
-- before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed:
+- before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
 ![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
 
