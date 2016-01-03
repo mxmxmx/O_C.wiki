@@ -12,7 +12,7 @@
 
 ![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
 
-- Vbias: the voltage divider forming the bias voltage (`47k*`, `47k*`) / determining the output range; it'll default to 1v25 = VREF/2, respectively -3v/6v output range. Also see [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics#output).
+- Vbias: the voltage divider (`47k*`, `47k*`) forming the bias voltage / determining the output range; it'll default to 1v25 = VREF/2, respectively -3v/6v output range. Also see [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics#output).
 
 - jacks: the jacks share the ground pad, facing each other:
 
