@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward. you can follow the values printed on the board. "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
+- should be fairly straightforward: you can follow the values printed on the board. ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
 - NB: **on rev2c boards**, the quad op amp is a MCP6004.
 
@@ -13,6 +13,10 @@
 ![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
 
 - Vbias: the voltage divider (`47k*`, `47k*`) forming the bias voltage / determining the output range; it'll default to 1v25 = VREF/2, respectively -3v/6v output range. Also see [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics#output).
+
+
+============================================
+
 
 - jacks: the jacks share the ground pad, facing each other:
 
