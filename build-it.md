@@ -10,9 +10,7 @@
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
-![](https://c2.staticflickr.com/6/5694/23848072780_bf8adec098_k.jpg)
-
-- Vbias: the voltage divider (`47k*`, `47k*`) forming the bias voltage / determining the output range; it'll default to 1v25 = VREF/2, respectively -3v/6v output range. Also see [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics#output).
+![](https://c2.staticflickr.com/6/5694/23848072780_78413de4b7_b.jpg)
 
 
 ============================================
