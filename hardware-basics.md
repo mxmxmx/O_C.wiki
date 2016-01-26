@@ -13,7 +13,7 @@
 
 - as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must.
 
-- the trigger-to-quantized-output latency is still pretty decent:
+- the trigger-to-quantized-output latency is still pretty decent (< 100us):
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
