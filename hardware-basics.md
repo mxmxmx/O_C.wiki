@@ -17,7 +17,7 @@
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
-- (blue: trigger input; yellow: DAC output (one channel thereof); grid is 500us)
+- (ASR -- blue: trigger input; yellow: DAC output (one channel thereof); grid is 500us)
 
 - the 8-pin header (OLED header) brings out MISO (teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
  
