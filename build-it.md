@@ -6,7 +6,7 @@
 
 - NB: **on rev2c boards**, the quad op amp is a MCP6004.
 
-- on **pre-rev2c boards**, the quad op amp is a TL074. the four sot-23 parts in vicinity of the TL074 are the bat54s. 
+- (on **pre-rev2c boards**, the quad op amp is a TL074. the four sot-23 parts in vicinity of the TL074 are the bat54s.) 
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how it should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
@@ -18,13 +18,13 @@
 
 - jacks: the jacks share the ground pad, facing each other:
 
-![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
+![](https://c2.staticflickr.com/2/1608/24704249576_c4cff539ee_b.jpg)
 
 - encoders: if using the bourns ones, they're not tall enough. you have to solder them onto the top side of the board, so that they line up with the jacks:
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- OLED: use the upper connector; the OLED goes in between the two ^ marks -- ignore the right-most signal, that's MISO, which isn't needed for the display. also: **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- OLED: use the upper connector; the OLED goes in between the two ^ marks -- ignore the right-most signal, that's DIN/MISO, which isn't needed for the display. also: **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
