@@ -43,13 +43,15 @@
 
 - inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
 
-![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
+![](https://c2.staticflickr.com/8/7564/15926519627_df079e8c97_c.jpg)
 
-- (NB: as of rev2c, boards use a MCP6004 for the inputs, so the BAT54s diodes are no longer required.)
+- NB: as of rev2c, a MCP6004 is used for the inputs.
 
 ###digital inputs: 
 
 - using (NPN) transistor 'switches'. ie collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground.
+
+![inputs](https://c2.staticflickr.com/6/5794/22739727543_a5f7b4fc28_c.jpg)
 
 ###encoders: 
 
