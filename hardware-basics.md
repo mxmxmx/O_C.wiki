@@ -56,4 +56,4 @@
 
 - the encoders use pins 14, 15, 16 resp. 21, 22, 23 (any or all of these pins could be wired as/to potentiometers); the two tact switches use pins 4 and 5. here's the teensy pinout for reference: 
 
-![](https://www.pjrc.com/teensy/card5a_rev7.png)
+<img src="https://www.pjrc.com/teensy/card5a_rev7.png" width="60%">.
