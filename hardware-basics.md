@@ -43,7 +43,7 @@
 
 - inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
 
-    <img src="https://c2.staticflickr.com/2/1613/24263184273_16aeb851aa_c.jpg" width="70%">.
+    <img src="https://c2.staticflickr.com/8/7564/15926519627_df079e8c97_b.jpg" width="70%">.
 
 - NB: as of rev2c, a MCP6004 is used for the inputs.
 
