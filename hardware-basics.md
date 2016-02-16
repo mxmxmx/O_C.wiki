@@ -34,7 +34,7 @@
 
 - Vref/2 is formed by a voltage divider (the two 47k resistors marked with `*`, so Vbias = 1.25v). this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration. if you'd prefer a different range, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
-<img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="60%">.
+   <img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="40%">.
 
 - you can shift up (or down) the output range by changing the divider.
 
@@ -43,7 +43,7 @@
 
 - inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
 
-<img src="https://c2.staticflickr.com/8/7564/15926519627_df079e8c97_c.png" width="60%">.
+    <img src="https://c2.staticflickr.com/2/1613/24263184273_16aeb851aa_c.jpg" width="60%">.
 
 - NB: as of rev2c, a MCP6004 is used for the inputs.
 
