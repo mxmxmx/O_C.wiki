@@ -45,7 +45,7 @@
 
     <img src="https://c2.staticflickr.com/8/7564/15926519627_df079e8c97_b.jpg" width="70%">.
 
-- NB: as of rev2c, a MCP6004 is used for the inputs.
+- NB: as of rev2c, a MCP6004 is used for the inputs. this runs off the 3v3 rail, so clamps the inputs to a sane range.
 
 ###digital inputs: 
 
