@@ -11,7 +11,7 @@
   * pitch CV generators
   * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
 
-- as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA , usable results are possible even in that direction (with pld's interleaved OLED/DAC driver the update rate is 16.666kHz).
+- as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA trickery, usable results are possible even in that direction (with pld's interleaved OLED/DAC driver the update rate is 16.666kHz).
 
 - the trigger-to-quantized-output latency is pretty decent (< 100us):
 
