@@ -2,7 +2,7 @@
 
 - o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). 
 
-- **the board features four 16 bit CV outputs (~ 10V range)**, courtesy of DAC8565/8564 (either could be used) but DAC8565 is recommended / what the default firmware expects. in addition, there's four CV inputs (~12 bit, 10V range) as well as four digital inputs.
+- **the board features four 16 bit CV outputs (range: -3V/6V)**, courtesy of DAC8565. in addition, there's four CV inputs (~12 bit, -3V/6V range) as well as four digital inputs.
 
 - the example firmware is a quantizing ASR; other possible uses would include: 
 
@@ -11,9 +11,9 @@
   * pitch CV generators
   * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
 
-- as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA and interrupt trickery, usable results should/might be possible even in that direction; and using the OLED (and/or encoders) isn't a must.
+- as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA , usable results are possible even in that direction (with pld's interleaved OLED/DAC driver the update rate is 16.666kHz).
 
-- the trigger-to-quantized-output latency is still pretty decent (< 100us):
+- the trigger-to-quantized-output latency is pretty decent (< 100us):
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
