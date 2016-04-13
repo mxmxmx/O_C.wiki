@@ -2,14 +2,9 @@
 
 - o_C is a fairly straight-forward breakout board for teensy 3.x; somewhat like a pimped-up ardcore, though its focus is on generating pitch CV rather than being general purpose (see the circuit below). 
 
-- **the board features four 16 bit CV outputs (range: -3V/6V)**, courtesy of DAC8565. the outputs are "in-the-loop" compensated. in addition, there's four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V). 
+- **the board features four 16 bit CV outputs (range: -3V/6V)**, courtesy of DAC8565. the outputs are "in-the-loop" compensated. 
 
-- the example firmware is a quantizing ASR; other possible uses would include: 
-
-  * dual sequencer (abusing two outputs for gates) 
-  * quad S+H/quantizer
-  * pitch CV generators
-  * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
+- in addition, there's four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V). 
 
 - as the DAC shares the SPI port with the OLED display (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA trickery, usable results are possible even in that direction (with pld's interleaved OLED/DAC driver the update rate is 16.666kHz).
 
@@ -20,6 +15,13 @@
 - (ASR -- blue: trigger input; yellow: DAC output (one channel thereof); grid is 500us)
 
 - the 8-pin header (OLED header) brings out MISO (teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+
+- the example firmware is a quantizing ASR; other possible uses would include: 
+
+  * dual sequencer (abusing two outputs for gates) 
+  * quad S+H/quantizer
+  * pitch CV generators
+  * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
  
 ============================================================================================
 
