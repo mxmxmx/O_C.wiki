@@ -43,7 +43,7 @@
 
 ###CV inputs: 
 
-- inverting op amp with negative offset (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v , so the inputs will roughly match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be/are inverted again in the software):
+- inverting op amp with negative offset, from AREF (LM4040-5) (via trimpot). typically, the offset will be set to about 6/9 of the ADC range (4096) or ~ 2.2v ( - (33k/75k * -5v) =~ 2.2v), so the inputs will match the DAC output range (-3v/6v). that's done in the calibration menu. (note the inputs have to be (are) inverted again in the software):
 
     <img src="https://c2.staticflickr.com/8/7564/15926519627_0a5f97d0e5_b.jpg" width="90%">.
 
