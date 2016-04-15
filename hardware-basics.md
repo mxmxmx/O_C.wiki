@@ -54,6 +54,7 @@
 ###digital inputs: 
 
 - using (NPN) transistor 'switches'. ie collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground.
+- as of rev 2.c the internal pull-up resistors are used (50k, ish):
 
 <img src="https://c2.staticflickr.com/6/5794/22739727543_a5f7b4fc28_c.jpg" width="60%">.
 ###encoders: 
