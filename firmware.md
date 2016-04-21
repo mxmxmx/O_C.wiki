@@ -24,7 +24,7 @@
 
 - once the libraries are in place, you should be able to compile the **o_c firmware**: make sure you 
 
-        1) select teensy 3.1 in `Tools>Board`. and 
-        2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
+      - 1) select teensy 3.1 in `Tools>Board`. and 
+      - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
 
 - download to your board. the display should come to life now.
