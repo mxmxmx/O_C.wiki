@@ -2,19 +2,20 @@
 
 ### step 1):
 
-if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) and [teensyduino](https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the **latest** versions.
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install the **latest** versions. (at the time of writing, that's arduino 1.6.8 and teensyduino 1.28, respectively).
 
 ### step 2): 
 
-you then may have to install two additional libraries (if you don't have them already), : **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them with git or download the zip, put them in your libraries folder, and restart the arduino IDE. 
+- you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them (with git) or download the zip, put them in your libraries folder, and restart the arduino IDE. 
 
 ### step 3):
 
-**you need to overclock**. to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
+- now, prepare to **overclock**. (overclocking is required to increase the SPI clock / make the firmware run properly). 
 
-=====================
+- to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
+
+### step 4):
 
 - once the libraries are in place, you should be able to compile the **o_c firmware**: make sure you 1) select teensy 3.1 in `Tools>Board`. and 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
 
 - download to your board. the display should come to life now.
-
