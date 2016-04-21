@@ -8,15 +8,15 @@
 
 - you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them (with git) or download the zip, put them in your libraries folder, and restart the arduino IDE. 
 
-### step 3):
+## step 3):
 
 - now, prepare to **overclock**. (overclocking is required to increase the SPI clock / make the firmware run properly). 
 
 - to do so, find the file called **boards.txt** and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
 
-- on osx, boards.txt can be found in your Arduino.app folder: 
+- on OSX, **boards.txt** can be found in your Arduino.app folder: 
 
-`/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
+   `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
 
 - (the path will be slightly different on linux or windows systems, of course).
 
