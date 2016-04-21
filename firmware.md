@@ -21,7 +21,9 @@
 
 - (the path will be slightly different on linux or windows systems, of course).
 
-- now, **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
+- now, **uncomment the line** that says: 
+
+    `teensy31.menu.speed.120opt=120 MHz optimized (overclock)` 
 
 - (while you're at it, you may also want to change the optimization level:)
 
