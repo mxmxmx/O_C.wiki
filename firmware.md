@@ -1,10 +1,16 @@
-# firmware:
+# compiling the firmware:
 
-- 1) if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) and [teensyduino](https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the **latest** versions.
+### step 1):
 
-- 2) (and if you don't have them already), you then may have to install two additional libraries: **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them with git or download the zip, put them in your libraries folder, and restart the arduino IDE. 
+if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) and [teensyduino](https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the **latest** versions.
 
-- 3) **you need to overclock**. to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
+### step 2): 
+
+you then may have to install two additional libraries (if you don't have them already), : **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them with git or download the zip, put them in your libraries folder, and restart the arduino IDE. 
+
+### step 3):
+
+**you need to overclock**. to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
 
 =====================
 
