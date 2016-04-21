@@ -30,6 +30,6 @@
 
 - ##if using an aluminium panel, make sure the OLED pins don't touch the panel! (ie cut them flush with the pcb)
 
-- finally. prepare the teensy: **you have to cut one trace**:
+### finally. prepare the teensy: **you have to cut one trace**:
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
