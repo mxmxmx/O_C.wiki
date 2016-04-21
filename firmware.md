@@ -23,9 +23,9 @@
 
 - now, **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
 
-(- while you're at it, you may also want to change the optimization level:)
+- (while you're at it, you may also want to change the optimization level:)
 
-  `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
+    `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
 
 
 
