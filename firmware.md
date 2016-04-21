@@ -13,7 +13,7 @@
 
 ### step 3):
 
-- now, prepare to **overclock**. (overclocking is required to increase the SPI clock / make the firmware run properly). 
+- now, prepare to **overclock**. (overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly). 
 
 - to do so, find the file called **boards.txt** and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
 
