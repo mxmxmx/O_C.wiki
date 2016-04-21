@@ -1,5 +1,8 @@
 # compiling the firmware:
 
+- you'll need: a micro usb cable. 
+- the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
+
 ### step 1):
 
 - if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install the **latest** versions. (at the time of writing, that's arduino 1.6.8 and teensyduino 1.28, respectively).
