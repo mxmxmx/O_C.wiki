@@ -25,7 +25,7 @@
 
     `teensy31.menu.speed.120opt=120 MHz optimized (overclock)` 
 
-- (while you're at it, you may also want to change the optimization level:)
+- (while you're at it, you may also want to change the optimization level: **-02**)
 
     `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
 
@@ -35,7 +35,7 @@
 
 - once the libraries are in place, you should be able to compile the **o_c firmware**: make sure you 
 
-      - 1) select teensy 3.1 in `Tools>Board`. and 
+      - 1) select teensy 3.2/3.1 in `Tools>Board`. and 
       - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
 
 - things should look somewhat like this:
