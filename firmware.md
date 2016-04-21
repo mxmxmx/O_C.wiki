@@ -1,4 +1,4 @@
-# compiling the firmware:
+# compiling the firmware (o_c extended):
 
 - you'll need: a micro usb cable. 
 - the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
