@@ -12,7 +12,13 @@
 
 - now, prepare to **overclock**. (overclocking is required to increase the SPI clock / make the firmware run properly). 
 
-- to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
+- to do so, find the file called **boards.txt** and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
+
+- on osx, boards.txt can be found in your Arduino.app folder: 
+
+`/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
+
+- (the path will be slightly different on linux or windows systems, of course).
 
 ### step 4):
 
