@@ -2,11 +2,17 @@
 
 ## basic setup:
 
-- first, if you don’t have it already, you need to install the arduino IDE + teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest versions.
-- you then need to install three [libraries](https://github.com/mxmxmx/O_C/tree/master/software/libraries): one for the encoders (**rotaryplus**); **spi4teensy** (needed for the DAC) and **u8g_teensy** to drive the display. put them in your libraries folder and restart the arduino IDE.
-- once the libraries are there, you should be able to compile the [o_c firmware](https://github.com/mxmxmx/O_C/tree/master/software/o_c_REV) (make sure you select teensy 3.1 in Tools>Board); download to your board. the display should come to life now:
+- first, if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) and [teensyduino](https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the **latest** versions.
 
-![](https://farm8.staticflickr.com/7520/15839908268_0a8cf8c521_b.jpg)
+- second (and if you don't have them already), you then may have to install two additional libraries: **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them with git or download the zip, put them in your libraries folder, and restart the arduino IDE. 
 
-- for best performance, compile the firmware with '120MHz optimzed (overclock)' (in Tools>CPU Speed). to do so, find the teensy boards.txt file and uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs) 
+- third, ### **you need to overclock**. to do so, find the file called `boards.txt` and **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs).
+
+
+=====================
+
+
+- once the libraries are in place, you should be able to compile the **o_c firmware**: make sure you 1) select teensy 3.1 in `Tools>Board`. and 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
+
+- download to your board. the display should come to life now.
 
