@@ -22,9 +22,9 @@
 
 ### OLED: 
 
-- **if using an aluminium panel**, make sure the OLED pins don't touch the panel! (ie cut them flush with the pcb).
+- if using an aluminium panel, make sure **the OLED pins don't touch the panel!** (ie, cut them flush with the pcb).
 
-- the OLED goes in between the two ^ marks: ignore the right-most signal, that's DIN/MISO, which isn't needed for the display. 
+- the OLED goes in between the two `^` marks: **ignore the right-most signal**, that's DIN/MISO, which isn't needed for the display. 
 
 - also: **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
