@@ -6,7 +6,7 @@
 
 - ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen as a .pdf](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
-- before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place; that is, **if you use them** (as noted, you can use jumper instead, and 0.1% resistors). this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
+- before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place; that is, **if you use them** (as noted, you can use jumpers instead, and 0.1% resistors). this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
 ![](https://c2.staticflickr.com/6/5694/23848072780_78413de4b7_b.jpg)
 
