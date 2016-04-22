@@ -9,7 +9,9 @@
 
 ### step 2): install libraries
 
-- you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). clone them (with git) or download the zip, put them in your libraries folder, and restart the arduino IDE. 
+- you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). 
+
+- clone them (with git) or download the zip, put them in your libraries folder, and restart the arduino IDE. 
 
 ### step 3): overclock
 
