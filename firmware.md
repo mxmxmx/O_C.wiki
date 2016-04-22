@@ -33,7 +33,7 @@
 
 ### step 4): compile
 
-- once the libraries are in place, you should be able to compile the **o_c firmware**: make sure you 
+- once the libraries are in place, you should be able to **compile** the o_c firmware. open the file called **o_c_REV.ino**. now make sure you:
 
       - 1) select teensy 3.2/3.1 in `Tools>Board`. and 
       - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
@@ -42,4 +42,4 @@
 
   ![pix](https://c2.staticflickr.com/2/1618/26563326745_d2d662877a_o.png)
 
-- compile. and download to your board. the display should come to life now.
+- compile. and download to your board (since you've cut the usb trace, the module needs to be powered from your eurorack PSU): the display should come to life now.
