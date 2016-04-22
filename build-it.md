@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. see the note about the OLED below.
+- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. see the note about the [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
 - ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
