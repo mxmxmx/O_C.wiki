@@ -2,7 +2,9 @@
 
 ### populate the board: 
 
-- should be fairly straightforward: you can follow the values printed on the board. ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
+- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. see the note about the OLED below.
+
+- ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
 - before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place. this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
