@@ -2,7 +2,7 @@
 
 ### populate the board: 
 
-- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. see the note about the [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
+- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. make sure to take a look at the **note** re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
 - ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
@@ -12,13 +12,13 @@
 
 ### jacks: 
 
-- the jacks share the ground pad, facing each other:
+- the jacks **share the ground pad**, facing each other:
 
   ![](https://c2.staticflickr.com/2/1608/24704249576_c4cff539ee_b.jpg)
 
 ### encoders: 
 
-- if using the bourns ones, they're not tall enough. you have to solder them onto the top side of the board, so that they line up with the jacks:
+- if using the bourns ones, they're **not tall enough**. don't try to push them in. you have to solder them onto the top side of the board, so that they line up with the jacks:
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
@@ -33,6 +33,8 @@
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
 
-### finally. prepare the teensy: **you have to cut one trace**:
+### finally. prepare the teensy. 
+
+- you have to **cut one trace**:
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
