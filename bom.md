@@ -20,14 +20,14 @@
 | 49k9 | 6x (‡‡)|
 | 100k | 12x, **4 of which should be 0.1%** |
 
-- (‡) if building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%).
-- (‡‡) (NB: silkscreen says 2x 47k, 4x 49k9; -- you can use 49k9 throughout)
+- (‡) **if** building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%).
+- (‡‡) (NB: silkscreen says 2x 47k, 4x 49k9 -- you can use 49k9 throughout)
 
 ### trimpots (throughhole): 
 | value | type | #| note |
 | --- | --- | ---: | :---: |
-| trimpot 100k | (inline / 9.5mm) | 1x | (ADC/CV offset trim) |
-| (**optional** trimpot 2k | (inline / 9.5mm) | 4x | (DAC output trim)) |
+| trimpot 100k | (inline / 9.5mm) | 1x | ADC/CV offset trim |
+| **optional:** trimpot 2k | (inline / 9.5mm) | 4x | DAC output trim (omit: use 0.1% resistors instead) |
 
 ### SMD caps (0603) (16V) :
 | value | #| type|
@@ -45,6 +45,7 @@
 
 ## ICs/semis:
 
+| - | package| #| - |
 | --- | --- | ---: | --- |
 | MCP6004 | (SOIC-8) | 1x  | |
 | OPA2172 | (SOIC-8) | 2x (†) | |
