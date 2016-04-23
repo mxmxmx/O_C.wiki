@@ -8,7 +8,7 @@
 
 
 ### SMD resistors (0805):
-|I/O|Function|
+| value | #|
 | --- | ---: |
 | 100R | 4x |
 | 220R | 4x |
