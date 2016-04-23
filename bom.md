@@ -15,27 +15,27 @@
 | 510R | 2x |
 | 2k   | 1x |
 | 10k  | 1x |
-| 24k9  | 4x (0.1%)	(*)|
+| 24k9  | 4x **(0.1%)**	(‡)|
 | 33k | 8x |
-| 49k9 | 6x (**)|
-| 100k | 12x, 4 of which should be 0.1% |
+| 49k9 | 6x (‡‡)|
+| 100k | 12x, **4 of which should be 0.1%** |
 
-- (*) if building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%).
-- (**) (NB: silkscreen says 2x 47k, 4x 49k9; -- you can use 49k9 throughout)
+- (‡) if building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%).
+- (‡‡) (NB: silkscreen says 2x 47k, 4x 49k9; -- you can use 49k9 throughout)
 
 ### trimpots (throughhole): 
-
+| value | type | #|
 | --- | ---: |
-| trimpot 100k (inline / 9.5mm) | 1x (ADC/CV offset trim) |
-| (**optional**: trimpot 2k (inline / 9.5mm) | : 4x (DAC output trim)) |
+| trimpot 100k | (inline / 9.5mm) | 1x (ADC/CV offset trim) |
+| (**optional**: trimpot 2k | (inline / 9.5mm) | : 4x (DAC output trim)) |
 
 ### SMD caps (0603) (16V) :
-
+| value | #| type|
 | --- | ---: | --- |
 | 10n | 6x | (C0G/NP0) |
 
 ### SMD caps (0805) (25V or better):
-
+| value | #| type|
 | --- | ---: | --- |
 | 18p-22p | 4x | (C0G/NP0 (!)) |
 | 100n  | 12x | ceramic | 
