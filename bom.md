@@ -57,25 +57,26 @@
 
 ## misc through-hole:
 
-| what | note | #| 
-| --- | :---: | ---: | 
-| 470nF | RM5, 16V+ (e.g. WIMA MKS2) | 1x |
-| 22uF  | electrolytic (35V or better) | 2x |
-| 10uH | inductor (e.g. mouser # 542-78F100-RC) | 1x |
-| jacks | 'thonkiconn' (or kobiconn) | 12x |
-| encoders | 24 steps w/ switch (e.g. PEC11R-4215K-S0024) (†††) | 2x  |
-| 2x5 pin header | 2.54mm (euro power connector) | 1x |
-| 1x7 socket | 2.54mm **(low profile)** : for OLED | 1x |
-| 1x14 socket | 2.54mm, socket for teensy 3.x (††††) | 2x | 
-| 1x14 pin header (to match) | 2.54mm, header for teensy 3.x | 2x |
-| tact switches | multimecs 5E/5G (mouser #: 642-5GTH935) | 2x |
-| + caps | multimecs 1SS09-15.0 or -16.0 (mouser #: 642-1SS09-15.0, or -16.0) | 2x |
+| what | note | part | # | 
+| --- | :--- | --- | ---: | 
+| 470nF cap | RM5, 16V+ | (e.g. WIMA MKS2) | 1x |
+| 22uF cap | electrolytic (35V or better) | - | 2x |
+| inductor | 10uH  | (e.g. mouser # 542-78F100-RC) | 1x |
+| jacks | 'thonkiconn' (or kobiconn) | PJ301M-12 | 12x |
+| encoders | 24 steps w/ switch | (e.g. PEC11R-4215K-S0024) (†††) | 2x  |
+| 2x5 pin header | 2.54mm (euro power connector) | - | 1x |
+| 1x7 socket | 2.54mm **(low profile)** : for OLED | - | 1x |
+| 1x14 socket | 2.54mm, socket for teensy 3.x | (††††) | 2x | 
+| 1x14 pin header (to match) | 2.54mm, header for teensy 3.x | - | 2x |
+| tact switches | multimecs 5E/5G | mouser #: 642-5GTH935 | 2x |
+| + caps | multimecs 1SS09-15.0 or -16.0 | mouser #: 642-1SS09-15.0, or -16.0 | 2x |
 
 ## MCU/display:
 
+| name | note | # |
 | --- | --- | ---: |
 | teensy 3.2 / 3.1| **(cut the V_usb/power trace!)** | 1x |
-| OLED | SH1106/SSD1306 1.3" 128x64 | 1x (†††) |
+| OLED | SH1106/SSD1306 1.3" 128x64 (†††) | 1x  |
 
 
 ## Notes:
