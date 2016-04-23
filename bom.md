@@ -4,11 +4,11 @@
 
 - the footprint for passives is **0805 throughout**, except for the 10n caps (0603). using 0603 everyway will work just as fine, of course.
 
-- there's four footprints for 2k trimpots (output calibration): **we recommend omitting them**, and doing the calibration entirely in software. use four jumper wires instead and, ideally, 0.1% resistors for the output stage (the "wiki" has more details): it's cheaper and makes calibration easier (and no less accurate).
+- there's four 3-pin pads for 2k trimpots (output calibration): **we recommend omitting the trimpots**, and doing the calibration entirely in software. use four jumper wires instead and, ideally, 0.1% resistors for the output stage (the "wiki" has more details): it's cheaper and makes calibration easier (and no less accurate).
 
 
 ### SMD resistors (0805):
-
+|I/O|Function|
 | --- | ---: |
 | 100R | 4x |
 | 220R | 4x |
