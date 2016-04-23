@@ -17,7 +17,7 @@
 | 10k  | 1x | - |
 | **24k9**  | 4x | **0.1%** (**if** building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%))|
 | 33k | 8x | - |
-| 49k9 | 6x | silkscreen says 2x 47k, 4x 49k9 -- you can use 49k9 throughout |
+| 49k9 | 6x | silkscreen says 2x 47k, 4x 49k9: you can use 49k9 throughout |
 | **100k** | 12x | **4 of which should be 0.1%** |
 
 
@@ -26,7 +26,7 @@
 | value | type | #| note |
 | --- | --- | ---: | :---: |
 | trimpot 100k | (inline / 9.5mm) | 1x | ADC/CV offset trim |
-| **optional:** trimpot 2k | (inline / 9.5mm) | 4x | DAC output trim (omit: use 0.1% resistors instead) |
+| **optional:** trimpot 2k | (inline / 9.5mm) | 4x | DAC output trim (**omit: use 0.1% resistors instead**) |
 
 ### SMD caps (0603) (16V) :
 | value | #| type|
@@ -36,7 +36,7 @@
 ### SMD caps (0805) (25V or better):
 | value | #| type|
 | --- | ---: | :---: |
-| 18p-22p | 4x | C0G/NP0 (!) |
+| 18p-22p | 4x | **C0G/NP0** (!) |
 | 100n  | 12x | ceramic | 
 | 470n  | 1x  | ceramic |
 | 1u    | 1x | ceramic |
@@ -47,7 +47,7 @@
 | name | package| #| note |
 | --- | --- | ---: | --- |
 | MCP6004 | (SOIC-8) | 1x  | - |
-| OPA2172 | (SOIC-8) | 2x  | see (†) below |
+| OPA2172 | (SOIC-8) | 2x  | see note (†) below |
 | DAC8565 | (TSSOP-16) | 1x | mouser # 595-DAC8565IAPW |
 | MMBT3904 (NPN) | (SOT-23) | 4x | - |
 | 1N5817 (diode) | (DO-41) | 2x | reverse voltage protection |
@@ -59,14 +59,14 @@
 
 | what | note | part | # | 
 | --- | :--- | --- | ---: | 
-| 470nF cap | RM5, 16V+ | (e.g. WIMA MKS2) | 1x |
+| 470nF cap | RM5, 16V+ | e.g. WIMA MKS2 | 1x |
 | 22uF cap | electrolytic (35V or better) | - | 2x |
-| inductor | 10uH  | (e.g. mouser # 542-78F100-RC) | 1x |
+| inductor | 10uH | e.g. mouser # 542-78F100-RC | 1x |
 | jacks | 'thonkiconn' (or kobiconn) | PJ301M-12 | 12x |
-| encoders | 24 steps w/ switch | (e.g. PEC11R-4215K-S0024) (†††) | 2x  |
+| encoders | 24 steps w/ switch | e.g. PEC11R-4215K-S0024 (†††) | 2x  |
 | 2x5 pin header | 2.54mm (euro power connector) | - | 1x |
-| 1x7 socket | 2.54mm **(low profile)** : for OLED | - | 1x |
-| 1x14 socket | 2.54mm, socket for teensy 3.x | (††††) | 2x | 
+| 1x7 socket | 2.54mm (OLED socket) | **(low profile)** !! | 1x |
+| 1x14 socket | 2.54mm, socket for teensy 3.x | see note (††††) | 2x | 
 | 1x14 pin header (to match) | 2.54mm, header for teensy 3.x | - | 2x |
 | tact switches | multimecs 5E/5G | mouser #: 642-5GTH935 | 2x |
 | + caps | multimecs 1SS09-15.0 or -16.0 | mouser #: 642-1SS09-15.0, or -16.0 | 2x |
