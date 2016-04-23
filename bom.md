@@ -15,10 +15,10 @@
 | 510R | 2x | - |
 | 2k   | 1x | - |
 | 10k  | 1x | - |
-| 24k9  | 4x | **0.1%** (**if** building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%))|
+| **24k9**  | 4x | **0.1%** (**if** building **with** trimpots, use 24k (1%) rather than 24k9 (0.1%))|
 | 33k | 8x | - |
 | 49k9 | 6x | silkscreen says 2x 47k, 4x 49k9 -- you can use 49k9 throughout |
-| 100k | 12x | **4 of which should be 0.1%** |
+| **100k** | 12x | **4 of which should be 0.1%** |
 
 
 
@@ -57,6 +57,7 @@
 
 ## misc through-hole:
 
+| name | package| #| 
 | --- | --- | ---: | 
 | 470nF | (RM5, 16V +) | 1x (e.g. WIMA MKS2) |
 | 22uF  | (electrolytic, 35V or better) | 2x |
