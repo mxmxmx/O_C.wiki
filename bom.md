@@ -24,20 +24,20 @@
 - (‡‡) (NB: silkscreen says 2x 47k, 4x 49k9; -- you can use 49k9 throughout)
 
 ### trimpots (throughhole): 
-| value | type | #|
-| --- | ---: |
-| trimpot 100k | (inline / 9.5mm) | 1x (ADC/CV offset trim) |
-| (**optional**: trimpot 2k | (inline / 9.5mm) | : 4x (DAC output trim)) |
+| value | type | #| note |
+| --- | --- | ---: | :---: |
+| trimpot 100k | (inline / 9.5mm) | 1x | (ADC/CV offset trim) |
+| (**optional** trimpot 2k | (inline / 9.5mm) | 4x | (DAC output trim)) |
 
 ### SMD caps (0603) (16V) :
 | value | #| type|
-| --- | ---: | --- |
-| 10n | 6x | (C0G/NP0) |
+| --- | ---: | :---: |
+| 10n | 6x | C0G/NP0 |
 
 ### SMD caps (0805) (25V or better):
 | value | #| type|
-| --- | ---: | --- |
-| 18p-22p | 4x | (C0G/NP0 (!)) |
+| --- | ---: | :---: |
+| 18p-22p | 4x | C0G/NP0 (!) |
 | 100n  | 12x | ceramic | 
 | 470n  | 1x  | ceramic |
 | 1u    | 1x | ceramic |
