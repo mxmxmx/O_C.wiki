@@ -45,16 +45,16 @@
 
 ## ICs/semis:
 
-| - | package| #| - |
+| name | package| #| note |
 | --- | --- | ---: | --- |
-| MCP6004 | (SOIC-8) | 1x  | |
-| OPA2172 | (SOIC-8) | 2x (†) | |
-| DAC8565 | (TSSOP) | 1x | |
-| NPN transistors | (MMBT3904, SOT-23) | 4x | |
-| 1N5817 (diode) | (DO-41) | 2x | |
-| LM4040-5.0 | (SOT-23) | 1x | |
+| MCP6004 | (SOIC-8) | 1x  | - |
+| OPA2172 | (SOIC-8) | 2x  | see (†) below |
+| DAC8565 | (TSSOP-16) | 1x | mouser # 595-DAC8565IAPW |
+| MMBT3904 (NPN) | (SOT-23) | 4x | - |
+| 1N5817 (diode) | (DO-41) | 2x | reverse voltage protection |
+| LM4040-5.0 | (SOT-23) | 1x | 5v0 reference |
 | ADP150-3v3 | (TSOT) | 1x | mouser # 584-ADP150AUJZ-3.3R7 |
-| LM1117-50 | (SOT-223) | 1x | |
+| LM1117-50 | (SOT-223) | 1x | 5v0 LDO |
 
 ## misc through-hole:
 
