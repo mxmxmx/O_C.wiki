@@ -1,4 +1,4 @@
-Note that there are two versions of firmware for the o_C module: the original firmware, which implements an ASR, and the extended Ornaments & Crimes firmware. The following instructions refer to the latter.
+Note that there are two versions of firmware for the o_C module: the original firmware, which implements an ASR, and the extended Ornaments & Crimes firmware. The manual for the Ornaments & Crimes firmware can be found at The following instructions refer to the latter.
 
 There are two ways of getting the firmware onto your module:
 - upload a pre-compiled binary HEX file of a erased version - this is easy and quick
