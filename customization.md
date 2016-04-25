@@ -1,3 +1,5 @@
+Please note that these notes refer to the original ASR firmware for the O+C module.
+
 ## basic customization:
 
 - adding scales. needs just two steps -- first, add the scale to `uint8_t scales[] = { ... ` in [ASR.ino](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/ASR.ino#L27-49); then add the name (at the corresponding slot) to `const char *abc[MAXSCALES] = { ... ` in [menu.ino](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/menu.ino#L25-46). 
