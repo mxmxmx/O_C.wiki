@@ -41,7 +41,7 @@ For information about the O+C module **hardware**, including DIY build details, 
 ## Startup
 
 Immediately after power-on, the start-up phase is indicated by a line at the bottom of the display which progressively shrinks right-to-left. By default, following start-up phase, the module boots into the last saved app, unless one of the encoders is held down:
-- hold down the Left encoder: Boot into calibration mode (unchanged from the original O+C firmware - please see the calibration procedure [here](add-link))
+- hold down the Left encoder: Boot into calibration mode (unchanged from the original O+C firmware - please see the calibration procedure [here](https://github.com/mxmxmx/O_C/wiki/calibration))
 - hold down the Right encoder: Enter the app selection menu
 
 ## App Selection
