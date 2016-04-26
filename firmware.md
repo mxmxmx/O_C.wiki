@@ -4,7 +4,7 @@ There are two ways of getting the firmware onto your module:
 - A) upload a pre-compiled binary HEX file of a erased version - this is easy and quick. or
 - B) install the Arduino development environment and associated Teensyduino file - this option is required if you want to hack the code or examine it to see how it works
 
-## method A: uploading the precompiled binary HEX file
+## method A: uploading the HEX file
 
 ### step 1): install the Teensy Loader program
 
