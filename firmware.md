@@ -1,7 +1,7 @@
 ### NB: The following instructions refer to the **extended** ornament**s** and crime**s** firmware.
 
 - There are two ways of getting the firmware onto your module:
-- A) upload a pre-compiled binary HEX file of a erased version - this is easy and quick. or
+- A) upload a [pre-compiled binary HEX file](https://github.com/mxmxmx/O_C/wiki/firmware#method-a-uploading-the-hex-file) of a erased version - this is easy and quick. or
 - B) install the Arduino development environment and associated Teensyduino file - this option is required if you want to hack the code or examine it to see how it works
 
 ## method A: uploading the HEX file
