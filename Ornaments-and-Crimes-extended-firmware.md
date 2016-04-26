@@ -745,7 +745,7 @@ Perhaps uniquely amongst byte beat generator modules, the _Viznutcracker, sweet!
  - investigate whether digital filtering of the byte beat audio stream is feasible, or useful
 
 ### Examples
-  - [Viznutcracker, sweet!](https://soundcloud.com/bennelong-bicyclist/viznutcracker-sweet) - a track created using the _Viznutcracker, sweet!_ app as the only sound source, except for a base drum from a Mutable Instruments Peaks module.
+  - [Viznutcracker, sweet!](https://soundcloud.com/bennelong-bicyclist/viznutcracker-sweet) - a track created using the _Viznutcracker, sweet!_ app as the only sound source, except for a bass drum from a Mutable Instruments Peaks module.
 
 ***
 
