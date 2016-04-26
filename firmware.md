@@ -2,7 +2,7 @@
 
 - There are two ways of getting the firmware onto your module:
 - [Method A](https://github.com/mxmxmx/O_C/wiki/firmware#method-a-uploading-the-hex-file): upload a pre-compiled HEX file - this is easy and quick. or
-- [Method B](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware): install the Arduino IDE and the Teensyduino add-on and compile the code yourself: this option is required if you want to hack the code.
+- [Method B](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware): install the Arduino IDE and the Teensyduino add-on and compile the code yourself. this option is required if you wanted to hack the code, etc.
 
 ## method A: uploading the HEX file
 
