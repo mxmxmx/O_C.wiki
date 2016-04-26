@@ -5,7 +5,7 @@
   - [Method B](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware): install the Arduino IDE and the Teensyduino add-on and compile the code yourself. this option is required if you wanted to hack the code, etc.
 - either way, you'll need: 
   - a micro usb cable. 
-  - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
+  - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy).
 
 ## method A: uploading the HEX file
 
