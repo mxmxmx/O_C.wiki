@@ -1,6 +1,6 @@
 # building the thing
 
-### Bill of materials (BOM)
+### bill of materials (BOM)
 
 - see https://github.com/mxmxmx/O_C/blob/master/B_O_M.md
 
