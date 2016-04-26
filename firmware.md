@@ -25,7 +25,7 @@ There are two ways of getting the firmware onto your module:
 - your O+C should come to life
 - proceed to Calibration
 
-## method B: compiling the firmware (Ornaments & Crimes):
+## method B: compiling the firmware:
 
 - you'll need: a micro usb cable. 
 - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
