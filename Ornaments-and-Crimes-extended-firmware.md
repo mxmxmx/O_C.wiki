@@ -184,13 +184,15 @@ Tip: for a pretty display, patch the output of an LFO into CV1 in order to rapid
 
 ### Tips
 
-Try using a rhythm generator, such as the Mutable Instruments [Grids](http://mutable-instruments.net/modules/grids) module, or the ALM/Busy Circuits [Pamela's Workout](http://busycircuits.com/alm001/) module, or the Rebel Technology [Stoicheia](http://www.rebeltech.org/products/stoicheia/) module, or some combination of clock division and logic modules, to trigger the P, L and R transformations (via trigger inputs TR2, TR3 and TR4) in varying patterns to create a variety of chord progressions that may or may not be musically pleasing, or interesting, or horrifying.
+Try using a rhythm generator, such as the Mutable Instruments [Grids](http://mutable-instruments.net/modules/grids) module, or the ALM/Busy Circuits [Pamela's Workout](http://busycircuits.com/alm001/) module, or the Rebel Technology [Stoicheia](http://www.rebeltech.org/products/stoicheia/) module, or some combination of clock division and logic modules, or even a second O+C module running the _Piqued_ app with Euclidean trigger filters engaged, to trigger the P, L and R transformations (via trigger inputs TR2, TR3 and TR4) in varying patterns to create a variety of chord progressions that may or may not be musically pleasing, or interesting, or horrifying.
 
 ### Possible future enhancements 
 
  - Provide an option which outputs the sum, or other linear combinations, of the pitch CVs for the current triad, on output A, instead of the pitch CV for the root note. No idea if that would be musically useful or not, but it can't hurt to try.
 
- - Work out to what use the CV2 and CV3 inputs might be put.
+ - add Euclidean trigger/clock filters to the Harrington 1200, so that a single clock input can create a polyrhythmic pattern of triggers to drive the transformations.
+
+ - work out to what use the CV2 and CV3 inputs might be put (maybe for the Euclidean trigger filter mentioned above?)
 
  - portamento for chord transitions, which may or may not be useful for chords (it is not traditional)
 
