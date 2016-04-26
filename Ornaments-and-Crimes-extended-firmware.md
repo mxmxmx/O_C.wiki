@@ -141,7 +141,7 @@ The neo-Riemannian transformations themselves are quite simple, and "reversible"
 
 Internally, the triad is stored in a neutral form (basically just offsets), thus the chord voicing is preserved and can be shifted easily to the quantised root note, and inversions created on-the-fly. For an alternate way of implementing these transformations, see the documentation of the [Tonnetz Sequent](http://www.noiseengineering.us/tonnetz-sequent/).
 
-A brief video illustrating the operational principles of the _Harringtom 1200_ app is [available on YouTube](https://www.youtube.com/watch?v=sbaN6Xytl7o).
+A brief video illustrating the operational principles of the _Harrington 1200_ app is [available on YouTube](https://www.youtube.com/watch?v=sbaN6Xytl7o).
 
 ### Screensaver display
 
