@@ -871,5 +871,7 @@ We welcome contributions from others (ideally via _pull_ requests on GitHub) to 
 - a note grid sequencer app
 - a quad free-running LFO app, possibly implementing some of the features of the [Modcan Quad LFO](http://www.modcan.com/emodules/quadlfo.html) module.
 - port some of the clock and gate/trigger logic capabilities of the [_temps utile_](https://github.com/mxmxmx/temps_utile-/wiki/Temps-Utile) module to O+C. The functionality of the [Bastl Little Nerd](https://www.youtube.com/watch?&v=zYJJLJF9l4A) module could also be replicated, although with only 4 outputs, but 4 independent clock inputs, instead of just 2.
+- (per loopt on MW): "_For the piqued app you could implement an additional 281-mode with two AD envelopes and two of the CV outputs spitting out gates (EOR of AD1 and EOD of AD2)...Any plans of implementing more env stages with loops?_
+_Or some gate logic for conditional looping, as in Gate 1 AND Gate 3 are high -> loop Env2._"
 
 ***
