@@ -2,7 +2,7 @@
 
 ### bill of materials (BOM)
 
-- see https://github.com/mxmxmx/O_C/blob/master/B_O_M.md
+- see [here](https://github.com/mxmxmx/O_C/blob/master/B_O_M.md) (2c)
 
 ### schematic:
 
