@@ -1,10 +1,10 @@
 Note that there are two versions of firmware for the o_C module: the original firmware, which implements an ASR, and the extended Ornaments & Crimes firmware. The manual for the Ornaments & Crimes firmware can be found at The following instructions refer to the latter.
 
 There are two ways of getting the firmware onto your module:
-- upload a pre-compiled binary HEX file of a erased version - this is easy and quick
-- install the Arduino development environment and associated Teensyduino file - this option is required if you want to hack the code or examine it to see how it works
+- A) upload a pre-compiled binary HEX file of a erased version - this is easy and quick. or
+- B) install the Arduino development environment and associated Teensyduino file - this option is required if you want to hack the code or examine it to see how it works
 
-## uploading the precompiled binary HEX file
+## method A: uploading the precompiled binary HEX file
 
 ### step 1): install the Teensy Loader program
 
@@ -25,7 +25,7 @@ There are two ways of getting the firmware onto your module:
 - your O+C should come to life
 - proceed to Calibration
 
-## compiling the firmware (Ornaments & Crimes):
+## method B: compiling the firmware (Ornaments & Crimes):
 
 - you'll need: a micro usb cable. 
 - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
