@@ -1,4 +1,4 @@
-NB: The following instructions refer to the **extended** ornament**s** and crime**s** firmware.
+### NB: The following instructions refer to the **extended** ornament**s** and crime**s** firmware.
 
 - There are two ways of getting the firmware onto your module:
 - A) upload a pre-compiled binary HEX file of a erased version - this is easy and quick. or
