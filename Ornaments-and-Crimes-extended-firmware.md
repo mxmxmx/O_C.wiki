@@ -638,6 +638,8 @@ The screen is divided into quadrants, each showing a rolling display of the outp
 
  - add more envelope segment shapes
 
+ - voltage-controlled envelope segment shape, perhaps? A bit clumsy, but might be interesting, and quite feasible. No change to UI needed, just a few more choices on the CV input mapping menu items.
+
  - add some of the features from the ADDAC505 Mille Plateaux module, in particular: sustain time (i.e. internally generated gate duration - what a great idea!), and non-zero start and end amplitudes for each segment (also a great idea).
 
  - ~~add some trigger processors, such as a Euclidean pattern generator, so that a regular clock/trigger input signal can be "filtered" into a rhythmic pattern of generated envelopes.~~ - done!
