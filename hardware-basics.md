@@ -2,7 +2,7 @@
 
 - o_C is a fairly straight-forward breakout board for the Teensy 3.x ARM processor board; somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating pitch CV rather than being general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and circuits below). 
 
-- the board features four **16 bit CV outputs** (range: -3V/6V), courtesy of a Texas Instruments DAC8565 chip. The outputs are "in-the-loop" compensated to ensure proper DC accuracy, ie. to prevent voltage "droop"/error when connected to multiple oscillators or other destinations. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie tracking shouldn't be half-bad.
+- the board features four **16 bit CV outputs** (range: -3V/6V), courtesy of a Texas Instruments DAC8565 chip. The outputs are "in-the-loop" compensated to ensure proper DC accuracy, ie. to prevent voltage "droop"/error when connected to multiple oscillators or other destinations. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
 
 - in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V). 
 
