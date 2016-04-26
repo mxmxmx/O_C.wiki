@@ -3,6 +3,9 @@
 - There are two ways of getting the firmware onto your module:
   - [Method A](https://github.com/mxmxmx/O_C/wiki/firmware#method-a-uploading-the-hex-file): upload a pre-compiled HEX file - this is easy and quick. or
   - [Method B](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware): install the Arduino IDE and the Teensyduino add-on and compile the code yourself. this option is required if you wanted to hack the code, etc.
+- either way, you'll need: 
+  - a micro usb cable. 
+  - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
 
 ## method A: uploading the HEX file
 
@@ -26,9 +29,6 @@
 - proceed to Calibration
 
 ## method B: compiling the firmware:
-
-- you'll need: a micro usb cable. 
-- NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy-you-have-to-cut-one-trace).
 
 ### step 1): get the IDE
 
