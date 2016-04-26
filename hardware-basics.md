@@ -1,6 +1,6 @@
 #hardware basics
 
-- o_C is a fairly straight-forward breakout board for the Teensy 3.x ARM processor board; somewhat like a pimped-up [Ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating pitch CV rather than being general purpose (see the circuit below). 
+- o_C is a fairly straight-forward breakout board for the Teensy 3.x ARM processor board; somewhat like a pimped-up [Ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating pitch CV rather than being general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and circuits below). 
 
 - **the board features four 16 bit CV outputs (range: -3V/6V)**, courtesy of a Texas Instruments DAC8565 chip. The outputs are "in-the-loop" compensated to prevent voltage "droop" when connected to ,multiple oscillators or other destinations.
 
@@ -26,7 +26,7 @@
 ============================================================================================
 
 ##disclaimer:
-- i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one to publish. sorry. but it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 1 boards):
+- i drew the schematic **by hand** (which is to say, in pcb-view); the [schematic (rev 2d)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) is entirely **post-hoc**, though should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting; here's the basics, anyways (this pertains to rev 2c boards):
 
 ###output: 
 
