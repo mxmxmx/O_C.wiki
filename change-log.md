@@ -22,7 +22,7 @@
 ###rev 2.b (07/2015)
 
 - colour: yellow, labelled `rev.2`
-- ditch adafruit OLED header
+- ditch the second (adafruit) OLED header
 - works with the current firmware
 
 ###rev 2.a (05/2015)
