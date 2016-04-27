@@ -1,4 +1,4 @@
-##NB: prior to version `2.c`, the input stage consisted of a TL074 (+BAT54s), _not_ a MCP6004. other than that, the difference are very minor. see [here](https://github.com/mxmxmx/O_C/wiki/BOM_legacy) for the legacy BOM.
+##NB: prior to version `2.c`, the input stage consisted of a TL074 (+BAT54s), _not_ a MCP6004. other than that, the differences are very minor. see [here](https://github.com/mxmxmx/O_C/wiki/BOM_legacy) for the legacy BOM.
 
 
 #PCB versions:
