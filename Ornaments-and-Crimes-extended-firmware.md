@@ -297,9 +297,9 @@ If you wish to use the vector sequencer to play melodies, then set the TRFM (tra
 
 ## Quantermain
 
-Initially, this was more of a test of the app "framework" using the same quantisation as the original O+C ASR firmware, but on four independent channels. It has now been extended to integrate the quantiser from the Mutable Instruments [Braids](https://github.com/pichenettes/eurorack/blob/master/braids/quantizer.h) module, which allows for more flexible scales (48 are included, plus 4 user-definable scales).
+4 channel Quantiser, integrates the quantiser from the Mutable Instruments [Braids](https://github.com/pichenettes/eurorack/blob/master/braids/quantizer.h) module, but expands it with additional scale-edit functionalities (48 editable preset scales are included, plus 4 fully user-definable scales with additional finetune/microtonal edit options).
 
-The output accuracy should be excellent due to the use of a precision Texas Instruments 16-bit DAC, however some more work may be necessary to calibrate the input side to get optimal accuracy. The input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes.
+The output accuracy should be excellent (is fairly excellent) due to the use of a precision Texas Instruments 16-bit DAC; the input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes.
 
 ### Input/output assignment
 
@@ -326,9 +326,9 @@ The output accuracy should be excellent due to the use of a precision Texas Inst
 ### Available settings (per-channel)
 |Setting | Meaning |
 |---|---|
-|(scale)|Current scale|
+|`scale`|Current scale|
 |`Root`|Root note for scale|
-|`Active notes` | Active notes in the selected scale |
+|`Active notes` | "scale mask" / active note pattern in the selected scale |
 |`CV Source`| external CV source (CV1 to CV4) or internal value source (Turing Machine or Lgstc (logistic map) for the current channel|
 |`Trigger source`| Trigger input source (TR1 to TR4, or `cont` for continuous quantisation) for the current channel |
 |`Clock div`| Clock divider for the trigger input selected for the current channel (note: the same trigger source may have different clock dividers set in each channel)|
@@ -363,12 +363,12 @@ If a Logistic Map has been selected as as the `CV Source`, then the following ad
 
 Note that the Turing Machine and Logistic Map sources require clock inputs to make then step, and they do not operate when `Trigger source` is set to `cont`.  
 
-### Active note and scale editing
+### Active note (scale mask) and scale editing
 
 To invoke the active note and scale editor, click the right encoder when the _Active notes_ menu option is selected.
 - turn the left encoder to move the note cursor, click the left encoder to toggle currently selected note on or off
 - Up/Down buttons invert the current note mask
-- turning the right encoder note-shifts the pattern left or right
+- turning the right encoder note-shifts the pattern left or right (= mask)
 - click the right encoder to exit
 
 Using the note editor:
