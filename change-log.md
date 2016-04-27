@@ -1,1 +1,33 @@
-##change-log
+##versions out there:
+
+
+###rev 2.d (04/2016) 
+
+- red, labelled `rev 2.d`
+- make everything 0805
+- move 10n caps into feedback loop 
+- works with the current firmware
+
+###rev 2.c (12/2015) 
+
+- yellow, labelled `rev 2.c`
+- move mounting hole -> improve mechanical stability
+- ditch pull-up resistors (for switches, triggers)
+- works with the current firmware
+
+###rev 2.b (07/2015)
+
+- yellow, labelled `rev.2`
+- ditch adafruit OLED header
+- works with the current firmware
+
+###rev 2.a (05/2015)
+
+- yellow, labelled `rev.2`
+- change output stage (replace trimpot with divider).
+- works with the current firmware
+
+###rev 1 (11/2014)
+
+- yellow, labelled `rev.1`
+- output stage with offset trimpot: needs **modification** of the output stage to work with the current firmware.
