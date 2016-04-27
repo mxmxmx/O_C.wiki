@@ -16,13 +16,15 @@
 - colour: yellow, labelled `rev 2.c`
 - move mounting hole -> improve mechanical stability
 - ditch pull-up resistors (for switches, triggers)
+- ditch 78L33 regulator, use onboard 3v3 instead (3v3_D)
+- add 10k pull-up for OLED CS signal.
 - **replace TL074/bat54s with MCP6004**
 - works with the current firmware
 
 ###rev 2.b (07/2015)
 
 - colour: yellow, labelled `rev.2`
-- ditch the second (adafruit) OLED header
+- ditch the alternative (adafruit) OLED header
 - works with the current firmware
 
 ###rev 2.a (05/2015)
