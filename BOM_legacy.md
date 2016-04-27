@@ -1,7 +1,8 @@
 #/* BOM for O+C rev2 */
 
 
-###LEGACY -- use if your board is labelled `rev.2` (and not: `rev.2c` or `rev.2d`)
+###LEGACY
+#### only use if your board is labelled `rev.2` (and not: `rev.2c` or `rev.2d`).
 
 
 **SMD resistors (0805):**
