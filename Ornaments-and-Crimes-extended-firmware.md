@@ -297,9 +297,9 @@ If you wish to use the vector sequencer to play melodies, then set the TRFM (tra
 
 ## Quantermain
 
-4 channel Quantiser, integrates the quantiser from the Mutable Instruments [Braids](https://github.com/pichenettes/eurorack/blob/master/braids/quantizer.h) module, but expands it with additional scale-edit functionalities (48 editable preset scales are included, plus 4 fully user-definable scales with additional finetune/microtonal edit options).
+4 channel Quantiser, integrates the quantiser from the Mutable Instruments [Braids](https://github.com/pichenettes/eurorack/blob/master/braids/quantizer.h) module, but expands it with interactive **scale-edit** functionalities (48 editable preset scales are included, plus 4 fully user-definable scales (with additional finetune/microtonal edit options)).
 
-The output accuracy should be excellent (is fairly excellent) due to the use of a precision Texas Instruments 16-bit DAC; the input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes.
+The output accuracy should be excellent (is fairly excellent) due to the use of a precision Texas Instruments 16-bit DAC; the input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes. The trigger-to-quantised-output latency is also very decent: < 100 us. 
 
 ### Input/output assignment
 
@@ -368,14 +368,14 @@ Note that the Turing Machine and Logistic Map sources require clock inputs to ma
 To invoke the active note and scale editor, click the right encoder when the _Active notes_ menu option is selected.
 - turn the left encoder to move the note cursor, click the left encoder to toggle currently selected note on or off
 - Up/Down buttons invert the current note mask
-- turning the right encoder note-shifts the pattern left or right (= mask)
+- turning the right encoder note-shifts the pattern left or right (= rotate scale mask)
 - click the right encoder to exit
 
-Using the note editor:
-- use the right encoder to scroll to the top of the menu, and click the right encoder to select the scale. Choose one of the 4 user-editable scales at the beginning of the list of scales. Click the right encoder again to return to menu scrolling mode.
+Using the note editor (user-scales 1-4):
+- use the right encoder to scroll to the top of the menu, and click the right encoder to select the scale. Choose one of the 4 user-editable scales (`USER1`, `USER2`, etc) at the beginning of the list of scales. Click the right encoder again to return to menu scrolling mode.
 - Scroll down to _Active notes_ and click the right encoder to invoke the note editor.
-- turn the left encoder to move to the note you wish to edit. Hold down the left encoder, and use the right encoder to edit the pitch value for that note.
-- the length of the scale can be set by navigating to the final note in the scale, and turning the right encoder to shorten or lengthen the scale. In this way, scales with up to 16 microtonal notes are possible.
+- turn the left encoder to move to the note you wish to edit. **Hold down the left encoder, and use the right encoder to edit the pitch value for that note**.
+- **the length of the scale** can be set by navigating to the final note in the scale, and turning the right encoder to shorten or lengthen the scale. In this way, scales with **4 up to 16 microtonal notes** are possible.
 - click the right encoder to exit the note editor
 
 ### Screensaver display
