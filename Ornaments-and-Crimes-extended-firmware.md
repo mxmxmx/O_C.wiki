@@ -102,7 +102,7 @@ A brief video demonstration of the _CopierMaschine_ in action, with live audio, 
 
 ### Scale edit: 
 
-see [here](#active-note-and-scale-editing) (user-scales are shared across apps).
+see [here](#active-note-scale-mask-and-scale-editing) (user-scales are shared across apps).
 
 ### Screensaver display
 
