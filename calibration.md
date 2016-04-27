@@ -18,7 +18,7 @@
 
 - Calibrate one output at a time, **using the respective trimpot** on the back (see photo below). Go back and forth in the menu until the steps are close to being 1v apart. Don't worry if the distance isn't exactly 1.0000v and don't worry about offset (eg 2.0034v, 3.0042v,...), we'll take care of that later; at this stage we're interested in getting it **pretty much right**. Repeat for each of the four channels. It is rather tedious, which is why building with 0.1% resistor and no trimpots is to be preferred. When done, proceed to the Pass 2 steps below.
 
-      <img src="https://farm1.staticflickr.com/490/19885560256_8f1951cc40_b.jpg" width="75%">.
+   <img src="https://farm1.staticflickr.com/490/19885560256_8f1951cc40_b.jpg" width="55%">.
 
 - the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left).
 
