@@ -2,11 +2,11 @@
 
 ### bill of materials (BOM)
 
-- see [here](https://github.com/mxmxmx/O_C/blob/master/B_O_M.md) (2c)
+- see [here](https://github.com/mxmxmx/O_C/blob/master/B_O_M.md) (2c) (yellow pcbs)
 
 ### schematic:
 
-- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) (2d)
+- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) (2d) (red pcbs)
 
 ### board revision change log: 
 
@@ -14,8 +14,8 @@
 
 ### component overlay:
 
-- [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcb)
-- [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcb)
+- [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcbs)
+- [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcbs)
 
 ### populate the board: 
 
