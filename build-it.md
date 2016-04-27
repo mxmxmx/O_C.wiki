@@ -10,7 +10,7 @@
 
 ### board revision change log: 
 
-- see [here](https://github.com/mxmxmx/O_C/wiki/change-log)
+- see [here](https://github.com/mxmxmx/O_C/wiki/change-log) (check in case of doubt)
 
 ### populate the board: 
 
