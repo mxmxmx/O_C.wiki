@@ -8,6 +8,10 @@
 
 - see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) (2d)
 
+### board revision change log: 
+
+- see [here](https://github.com/mxmxmx/O_C/wiki/change-log)
+
 ### populate the board: 
 
 - should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
