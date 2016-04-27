@@ -13,6 +13,7 @@
 - colour: yellow, labelled `rev 2.c`
 - move mounting hole -> improve mechanical stability
 - ditch pull-up resistors (for switches, triggers)
+- **replace TL074 with MCP6004**
 - works with the current firmware
 
 ###rev 2.b (07/2015)
