@@ -12,6 +12,11 @@
 
 - see [here](https://github.com/mxmxmx/O_C/wiki/change-log) (check in case of doubt)
 
+### component overlay:
+
+- [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png)
+- [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png)
+
 ### populate the board: 
 
 - should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
