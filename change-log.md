@@ -6,8 +6,7 @@
 ###rev 2.d (04/2016) 
 
 - colour: red, labelled `rev 2.d`
-- make everything 0805
-- move 10n caps into feedback loop 
+- make everything 0805 -> move 10n caps into feedback loop 
 - add CC-BY-SA licence
 - supported by current firmware
 
