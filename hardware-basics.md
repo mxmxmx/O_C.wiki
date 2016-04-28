@@ -1,12 +1,12 @@
 #hardware basics
 
-- o_C is a fairly straightforward DAC breakout board for the Arduino-compatible **Teensy 3.x** ARM development board (cortex M4), with an OLED display: somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision pitch CV** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
+- o_C is a fairly straightforward DAC breakout board for the Arduino-compatible **Teensy 3.x** ARM development board (cortex M4), with an OLED display: somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
 
-- the board features four **16 bit CV outputs** (range: -3V/6V), courtesy of a Texas Instruments [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf) chip. The outputs are "in-the-loop" compensated to ensure proper DC accuracy, ie. to prevent voltage "droop"/error when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
+- to this end, the board features four **16-bit CV outputs** (range: -3V/6V), courtesy of a Texas Instruments [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf) chip. The outputs are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent voltage "droop"/error when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
 
 - in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V), two encoders (w/ switch), and two tact switches.
 
-- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **it's less suitable for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc).** that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes** firmware, the update rate is 16.666kHz).
+- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **it's less suitable** for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes** firmware, the update rate is 16.666kHz).
 
 - the trigger-to-quantized-output latency is pretty decent (< 100us):
 
