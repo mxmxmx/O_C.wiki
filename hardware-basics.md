@@ -1,19 +1,19 @@
 #hardware basics
 
-- **o_C** is a fairly straightforward DAC breakout board for the Arduino-compatible **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
-somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
+- **o_C** is a fairly straightforward DAC breakout board for the (Arduino-compatible) **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
+somewhat like a pimped-up ["ardcore"](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
 
 - to this end, the board features four **16-bit CV outputs**, courtesy of [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf). The outputs (range: -3V/6V) are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent voltage "droop"/error when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
 
 - in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V), two encoders (w/ switch), and two tact switches.
 
-- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **it's less suitable** for devices that need to write to the DAC at audio-ish sample rates (LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes firmware**, the update rate is 16.666kHz).
+- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **the thing is less suitable** for applications that need to write to the DAC at audio (ish) sample rates (ie LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes firmware**, the update rate is 16.666kHz).
 
 - the trigger-to-quantized-output latency is pretty decent (< 100us), too:
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
-- (scope screenshot (ASR mode):  blue - trigger input; yellow - DAC output (one channel thereof); grid is 500us)
+- scope screenshot (from ASR mode):  blue - trigger input; yellow - DAC output (one channel thereof); grid is 500us.
 
 - the 8-pin header (OLED header) brings out MISO (Teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
 
@@ -27,7 +27,7 @@ somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), thou
 ============================================================================================
 
 ##disclaimer:
-- i drew the schematic **by hand** (which is to say, in pcb-view); the [schematic (rev 2d)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) is entirely **post-hoc**, though should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting; and here's the basics, more verbose (this pertains to rev 2c boards):
+- i drew the schematic **by hand** (which is to say, in pcb-view); the [schematic (rev 2d)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) is entirely **post-hoc**, though it should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting. here's the basics, more verbose (this pertains to rev 2c boards):
 
 ###output: 
 
