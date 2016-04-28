@@ -1,6 +1,6 @@
 #hardware basics
 
-- o_C is a fairly straightforward DAC breakout board for the Arduino-compatible **Teensy 3.x** ARM development board (cortex M4), with an OLED display: 
+- **o_C** is a fairly straightforward DAC breakout board for the Arduino-compatible **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
 somewhat like a pimped-up [ardcore](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
 
 - to this end, the board features four **16-bit CV outputs** (range: -3V/6V), courtesy of a Texas Instruments [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf) chip. The outputs are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent voltage "droop"/error when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
