@@ -1,4 +1,4 @@
-##NB: prior to version `2.c`, the input stage consisted of a TL074 (+BAT54s), _not_ a MCP6004. other than that, the differences are very minor. see [here](https://github.com/mxmxmx/O_C/wiki/BOM_legacy) for the legacy BOM.
+##NB: prior to version `2.c`, the input stage consisted of a TL074 (+BAT54s), _not_ a MCP6004. other than that, the differences are _very_ minor. see [here](https://github.com/mxmxmx/O_C/wiki/BOM_legacy) for the legacy BOM.
 
 
 #PCB versions:
@@ -9,7 +9,7 @@
 - make everything 0805
 - move 10n caps into feedback loop 
 - add CC-BY-SA licence
-- works with the current firmware
+- supported by current firmware
 
 ###rev 2.c (12/2015) 
 
@@ -19,21 +19,21 @@
 - ditch 78L33 regulator, use onboard 3v3 instead (3v3_D)
 - add 10k pull-up for OLED CS signal.
 - **replace TL074/bat54s with MCP6004**
-- works with the current firmware
+- supported by current firmware
 
 ###rev 2.b (07/2015)
 
 - colour: yellow, labelled `rev.2`
 - ditch the alternative (adafruit) OLED header
-- works with the current firmware
+- supported by current firmware
 
 ###rev 2.a (05/2015)
 
 - colour: yellow, labelled `rev.2`
-- change output stage (replace trimpot with divider).
-- works with the current firmware
+- simplify output stage (**replace** offset trimpot with divider).
+- supported by current firmware
 
 ###rev 1 (11/2014)
 
 - colour: yellow, labelled `rev.1`
-- output stage with offset trimpot: needs **modification** of the output stage to work with the current firmware.
+- needs **modification** of the output stage to work with the current firmware.
