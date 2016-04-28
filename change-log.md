@@ -35,8 +35,8 @@
 ###rev 1 (11/2014)
 
 - colour: yellow, labelled `rev.1`
-- simplify output stage (dual op amps) 
-- replace precision resistors with trimpots.
+- simplify output stage (4x single inverting op-amps) 
+- replace precision resistors with rheostats.
 - needs **modification** of the output stage to work with the current firmware.
 
 ###rev 0 (06/2014) 
