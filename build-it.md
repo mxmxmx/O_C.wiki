@@ -17,15 +17,21 @@
 - [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcbs)
 - [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcbs)
 
-### populate the board: 
+### notes:
 
-- should be fairly straightforward: you can follow the values printed on the board. typically, you'd do the SMD parts first, then the through-hole parts, and finally the mechanical stuff. **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
+- 1) populating the board is/should be fairly straightforward: you can follow the values printed on the board. no special precautions required but: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- ignore the 3-pin header adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen as a .pdf](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
+- 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen as a .pdf](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
-- before installing the through-hole parts, check your soldering, especially around the dual op amps. some of the passives around them are a bit tricky to reach once the trimpots are in place; that is, **if you use them** (as noted, you can use jumpers instead, and 0.1% resistors). this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
+- 3) as noted in the BOM, it's preferable to use 0.1% resistors, not 2k trimpots for the output stage (the stuff around the dual op amps).[^trimpots]
 
-![](https://c2.staticflickr.com/6/5694/23848072780_78413de4b7_b.jpg)
+## populate the board.
+ 
+### typically, you'd do the SMD parts first:
+
+![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
+
+### 
 
 ### jacks: 
 
@@ -55,3 +61,8 @@
 - you have to **cut one trace**:
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
+
+
+[^trimpots] this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
+
+![](https://c2.staticflickr.com/6/5694/23848072780_78413de4b7_b.jpg)
