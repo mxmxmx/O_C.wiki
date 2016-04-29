@@ -36,7 +36,13 @@
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
+- (don't forget the ADP150 and passives on the **top side** of the board!)
+
 ### ... followed by the through-hole and mechanical parts:
+
+![](https://c2.staticflickr.com/2/1665/26105993344_56e4313059_c.jpg)
+
+- inductor, 2x5 psu header, THT caps, the diodes. 
 
 ![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
 
