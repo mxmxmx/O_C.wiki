@@ -24,7 +24,7 @@
 
 - 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; **"Q"** is where the four NPN transistors go. 
 
-- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
+- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
 
 # populate the board.
  
