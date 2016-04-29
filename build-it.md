@@ -46,7 +46,7 @@
 
 ![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
 
-- note the four **jumpers** across the 3-pin pads! (the gap in question should be easily visible).
+- note the four **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
 
 ### jacks: 
 
