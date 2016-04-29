@@ -63,6 +63,6 @@
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
 
-[^trimpots] this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
+[^trimpots]: this is how things should look, with all the trimpots installed (pictured below is a rev2c pcb):
 
 ![](https://c2.staticflickr.com/6/5694/23848072780_78413de4b7_b.jpg)
