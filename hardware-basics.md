@@ -46,11 +46,11 @@ somewhat like a pimped-up ["ardcore"](http://snazzyfx.com/products/ardcore/), th
 
 - inverting op amp with negative offset, from AREF (LM4040-5) via trimpot:
 
-    <img src="https://c2.staticflickr.com/8/7564/15926519627_0a5f97d0e5_b.jpg" width="90%">.
+    <img src="https://c2.staticflickr.com/2/1483/25836385373_b902b6a124_b.jpg" width="90%">.
 
 - typically, the offset will be set (in the calibration menu) to about 6/9 of the ADC range (3.3v) or ~2.2v, so the inputs will match the DAC output range (-3v/6v). (so, alternatively, the trimpot could be left out and 75k resistors be used instead: `-(33k/75k * -5v) = 2.2v`).
-- note the inputs have to be (are) inverted again in the software:
-- NB: as of rev2c, a MCP6004 is used for the inputs. this runs off the 3v3 rail, so clamps the inputs to a sane range.
+- note: the inputs have to be (are) inverted again in the software.
+- also NB: **as of rev2c**, a MCP6004 is used for the inputs. this runs off the 3v3 rail, so clamps the inputs to a sane range.
 
 ###digital inputs: 
 
