@@ -20,11 +20,11 @@
 
 #### notes:
 
-- 1) populating the board is/should be fairly straightforward: you can follow the values printed on the board. no special precautions required but: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
+- 1) populating the board is/should be fairly straightforward: you can follow the values **printed on the board**. no special precautions required. except: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. 
+- 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; **"Q"** is where the four NPN transistors go. 
 
-- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, not 2k trimpots for the output stage (the stuff around the dual op amps). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
+- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (the stuff around the dual op amps). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
 
 # populate the board.
  
@@ -40,27 +40,27 @@
 
 ![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
 
-- note the 4x jumpers across the 3-pin pads! (the gap should be easily visible)
+- note the four **jumpers** across the 3-pin pads! (the gap in question should be easily visible).
 
 ### jacks: 
 
-- the jacks **share the ground pad**, facing each other:
+- the jacks **share the ground pad**, _facing_ each other:
 
   ![](https://c2.staticflickr.com/2/1608/24704249576_c4cff539ee_b.jpg)
 
 ### encoders: 
 
-- if using the bourns ones, they're **not tall enough**. don't try to push them in. you have to solder them onto the top side of the board, so that they line up with the jacks:
+- if using the Bourns ones, they're **not tall enough**. don't try to push them in. you have to solder them onto the top side of the board, so that they line up with the jacks:
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
 ### OLED: 
 
-- if using an aluminium panel, make sure **the OLED pins don't touch the panel!** (ie, cut them flush with the pcb).
+- if using an aluminium panel, make sure that **the OLED pins don't touch the panel!** (ie, cut them flush with the pcb).
 
-- the OLED (7 pins) goes in between the two `^` marks: **ignore the right-most signal** (pin 8), that's DIN/MISO, which isn't needed for the display. 
+- the OLED (7 pins) goes between pin 1 (ground) and the `^` mark: **ignore the right-most signal** (pin 8), that's DIN/MISO, which isn't needed for the display. 
 
-- also: **use a low profile socket!** you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- also: **use a low profile socket!** you'll have to trim the pins somewhat (or replace them) so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
@@ -71,6 +71,7 @@
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
+================================
 
 ### using trimpots:
 
