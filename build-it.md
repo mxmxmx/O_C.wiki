@@ -21,9 +21,9 @@
 
 - 1) populating the board is/should be fairly straightforward: you can follow the values printed on the board. no special precautions required but: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen as a .pdf](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
+- 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. 
 
-- 3) as noted in the BOM, it's preferable to use 0.1% resistors, not 2k trimpots for the output stage (the stuff around the dual op amps). see here re: [trimpots](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
+- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, not 2k trimpots for the output stage (the stuff around the dual op amps). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
 
 # populate the board.
  
