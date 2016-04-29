@@ -42,7 +42,7 @@
 
 ![](https://c2.staticflickr.com/2/1665/26105993344_56e4313059_c.jpg)
 
-- inductor, 2x5 psu header, THT caps, the diodes. 
+- inductor, 2x5 psu header, THT caps, the diodes, 50k trimpot, sockets for teensy and the OLED. 
 
 ![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
 
