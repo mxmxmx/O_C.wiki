@@ -23,15 +23,23 @@
 
 - 2) **ignore the 3-pin header** (= AREF) adjacent to the 2x14 teensy header, it's not needed; "Q" is where the four NPN transistors go. here is the [silkscreen as a .pdf](https://github.com/mxmxmx/O_C/blob/master/hardware/silkscreen_rev2c.pdf) (rev_2c).
 
-- 3) as noted in the BOM, it's preferable to use 0.1% resistors, not 2k trimpots for the output stage (the stuff around the dual op amps).[^trimpots]
+- 3) as noted in the BOM, it's preferable to use 0.1% resistors, not 2k trimpots for the output stage (the stuff around the dual op amps). see here re: [trimpots](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
 
-## populate the board.
+# populate the board.
  
-### typically, you'd do the SMD parts first:
+### typically, you'd do the ICs first:
 
 ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
-### 
+### ... followed by the passives:
+
+![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
+
+### ... followed by the through-hole and mechanical parts:
+
+![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
+
+- note the 4x jumpers across the 3-pin pads! (the gap should be easily visible)
 
 ### jacks: 
 
