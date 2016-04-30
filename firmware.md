@@ -38,7 +38,7 @@
 
 - you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). 
 
-- an easy way to do so is: download the .zip files from github and add them to the IDE: 
+- an easy way to do so is by downloading the two .zip files from github, then adding them via the "library manager": 
 
 `Sketch` > `Include Library` > `Add .ZIP Library`
 
