@@ -62,9 +62,9 @@
 
 ### OLED: 
 
-- if using an aluminium panel, make sure that **the OLED pins don't touch the panel!** (ie, cut them flush with the pcb; and/or insulate with a piece of tape).
-
 - the OLED (7 pins) goes between pin 1 (ground) and the `^` mark: **ignore the right-most signal** (pin 8), that's DIN/MISO, which isn't needed for the display. 
+
+- if using an aluminium panel, make sure that **the OLED pins don't touch the panel!** (ie, cut them flush with the pcb; and/or insulate with a piece of tape).
 
 - also: **use a low profile socket!** you'll have to trim the pins somewhat (or replace them) so as to make things fit / line up with the other components (ie jacks, encoders):
 
