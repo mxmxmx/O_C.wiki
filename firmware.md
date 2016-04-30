@@ -38,7 +38,9 @@
 
 - you then may have to install two additional libraries (if you don't have them already): **spi4teensy** ([here](https://github.com/xxxajk/spi4teensy3)) and **ADC** ([here](https://github.com/pedvide/ADC)). 
 
-- clone them (with git) or download the zip, put them in your libraries folder, and restart the arduino IDE. 
+- an easy way to do so is: download the .zip files from github and add them to the IDE: `Sketch` > `Include Library` > `Add .ZIP Library`
+
+- or clone them (with git) and put them in your libraries folder (+ remove the `-master` from the folder name).
 
 ### step 3): overclock
 
@@ -48,15 +50,17 @@
 
    `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
 
-- (the path will be slightly different on linux or windows systems, of course).
+  - (the path will be slightly different on linux or windows systems, of course).
 
-- now, **uncomment the line** that says: 
+  - now, **uncomment the line** that says: 
 
     `teensy31.menu.speed.120opt=120 MHz optimized (overclock)` 
 
-- (while you're at it, you may also want to change the optimization level: **-o2**)
+  - (while you're at it, you may also want to change the optimization level: **-o2**)
 
     `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
+
+- restart the arduino IDE.
 
 ### step 4): clone or download the firmware source code repository to your computer
 - clone from https://github.com/patrickdowling/O_C
