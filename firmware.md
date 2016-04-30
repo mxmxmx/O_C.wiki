@@ -40,7 +40,7 @@
 
 - an easy way to do so is: download the .zip files from github and add them to the IDE: `Sketch` > `Include Library` > `Add .ZIP Library`
 
-- or clone them (with git) and put them in your libraries folder (+ remove the `-master` from the folder name).
+- or clone them (with git) and put them in your libraries folder.
 
 ### step 3): overclock
 
