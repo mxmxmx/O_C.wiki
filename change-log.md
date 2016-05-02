@@ -29,13 +29,14 @@
 ###rev 2.a (05/2015)
 
 - colour: yellow, labelled `rev.2`
-- simplify output stage (**replace** offset trimpot with divider).
-- supported by current firmware
+- use LM1117, not 7805 regulator.
+- simplify output stage: **replace** offset trimpot with divider.
+- simplify output stage: 4x single inverting op-amps.
+- supported by current firmware.
 
 ###rev 1 (11/2014)
 
 - colour: yellow, labelled `rev.1`
-- simplify output stage (4x single inverting op-amps) 
 - replace precision resistors with rheostats.
 - needs **modification** of the output stage to work with the current firmware.
 
