@@ -24,17 +24,19 @@
 
 - colour: yellow, labelled `rev.2`
 - ditch the alternative (adafruit) OLED header
+- ditch alt. headers for CV signals
+- add holes (underneath the jacks)
 - supported by current firmware
 
 ###rev 2.a (05/2015)
 
 - colour: yellow, labelled `rev.2`
-- use LM1117, not 7805 regulator.
-- simplify output stage: **replace** offset trimpot with divider.
-- simplify output stage: 4x single inverting op-amps.
+- use LM1117, not 7805 regulator
+- simplify output stage: **replace** offset trimpot with divider
+- simplify output stage: 4x single inverting op-amps
 - supported by current firmware.
 
-###rev 1 (11/2014)
+###rev 1 (08/2014)
 
 - colour: yellow, labelled `rev.1`
 - replace precision resistors with rheostats.
