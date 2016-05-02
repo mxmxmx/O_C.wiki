@@ -32,6 +32,7 @@
 
 - colour: yellow, labelled `rev.2`
 - use LM1117, not 7805 regulator
+- use LM4040 voltage reference, not 79L05 regulator
 - simplify output stage: **replace** offset trimpot with divider
 - simplify output stage: 4x single inverting op-amps
 - supported by current firmware.
