@@ -5,7 +5,7 @@
 - The calibration procedure menu is entered by keeping the **left encoder** pushed down during start up (power-on).
 
 ### 1. default values:
-- The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your existing calibration settings, twist the right encoder ant-clockwise so that `No` appears and then click the right encoder.
+- The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder ant-clockwise so that `No` appears and then click the right encoder.
 
 ### 2. display offset:
 - The next screen is used to adjust the **display position**. Some OLED screens are offset by two pixels, some are not (SH1106 vs SSD1306, typically). You should see a complete rectangle around the perimeter of the screen. If not, twist the right encoder until you do, then click the right encoder to proceed.
@@ -21,8 +21,6 @@
 - The next screen will have a heading of `DAC A -3 volts`. Connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). If you push the the right encoder again,  you'll see `DAC A -2 volts` and so on. Pushing the left encoder will take you back one step; you should also see the CV output for that channel move up and down by approx. 1 volt. Ignore what else is being said on the display for the time being: **at this point, we'd like to adjust the gain, so that **1 volt steps** are seen at the outputs**. 
 
 - Calibrate one output at a time, **using the respective trimpot** on the back (see photo below). Go back and forth in the menu until the steps are close to being 1v apart. Don't worry if the distance isn't exactly 1.0000v and don't worry about offset (eg 2.0034v, 3.0042v,...), we'll take care of that later; at this stage we're interested in getting it **pretty much right**. Repeat for each of the four channels. It is rather tedious, which is why building with 0.1% resistor and no trimpots is to be preferred. When done, proceed to the Pass 2 steps below.
-
-       <img src="https://farm1.staticflickr.com/490/19885560256_8f1951cc40_b.jpg" width="55%">.
 
 - the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left).
 
