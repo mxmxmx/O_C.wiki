@@ -584,7 +584,7 @@ _Piqued_ presents quite a rich UI (user interface), which is harder to describe 
 |`Tr delay secs` | trigger delay in seconds (range 0 to 64 seconds) - see `Tr delay msecs` above`. |
 |`Eucl length`| sets the length of the Euclidean pattern (range 2 to 32 in "beats", where each beat is a received trigger/gate pulse) used to filter triggers for that channel. For a detailed explanation of Euclidean patterns and their use in rhythm generation, see [this paper](http://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf) by Godfried Toussaint, or for a brief explanation, see [this presentation}(http://www.maths.usyd.edu.au/u/joachimw/talk2.pdf).  `Eucl length` defaults to `Off`, which means there is no filtering of triggers.| 
 |`Eucl fill`| sets the number of beats in the pattern that let triggers through to "fire" the envelope. If the fill number is equal to or greater than the Euclidean pattern length number, then every incoming trigger will pass the Euclidean filter and fire the envelope for that channel. If the fill number is zero, then none shall pass.|
-|`Eucla offset`| sets the offset (or more accurately, the rotation) of the Euclidean pattern. The combination of pattern length (`Eucl length`) and number of active beats (`Eucl fill`) within that pattern length uniquely determines the Euclidean pattern, using the Bjorklund algorithm. For example, if `Eucl length` is set to 8 and `Eucl fill` is set to 5, and `Eucla offset` is set to the default of 0, then the pattern will be 10110110, where 1 is an active beat (triggers are allowed to pass) and 0 is inactive (triggers are blocked). By setting `Eucla offset` to 1, the pattern becomes 01101101, if set to 2 the pattern becomes 11011010 and so on.| 
+|`Eucl offset`| sets the offset (or more accurately, the rotation) of the Euclidean pattern. The combination of pattern length (`Eucl length`) and number of active beats (`Eucl fill`) within that pattern length uniquely determines the Euclidean pattern, using the Bjorklund algorithm. For example, if `Eucl length` is set to 8 and `Eucl fill` is set to 5, and `Eucla offset` is set to the default of 0, then the pattern will be 10110110, where 1 is an active beat (triggers are allowed to pass) and 0 is inactive (triggers are blocked). By setting `Eucl offset` to 1, the pattern becomes 01101101, if set to 2 the pattern becomes 11011010 and so on.| 
 |`CV1 ->` | sets the mapping from the CV1 input. The value on CV1 can be ignored (`None`) or sent to control the duration of one of: Att(ack), Dec(ay), Sus(tain) (level, not duration) and Rel(ease), or (in v1.1 or later) it can be set to control the Euclidean trigger filter parameters: `Eleng` (Euclidean pattern length), `Efill` (Euclidean pattern fill, `Eoffs` (Euclidean pattern offset/rotation), or the trigger delay time (`Delay`). Note that when set to `Eleng` or `Efill`, negative voltages can be used to block all triggers. The input CV values are added to whatever is set for the duration/level or Euclidean parameters or trigger delay time via the menu settings. |
 |`CV2 ->` | same as `CV1 ->`, but for the CV2 input |
 |`CV3 ->` | same as `CV1 ->`, but for the CV3 input |
@@ -648,6 +648,8 @@ The screen is divided into quadrants, each showing a rolling display of the outp
  - add some of the features from the ADDAC505 Mille Plateaux module, in particular: sustain time (i.e. internally generated gate duration - what a great idea!), and non-zero start and end amplitudes for each segment (also a great idea).
 
  - ~~add some trigger processors, such as a Euclidean pattern generator, so that a regular clock/trigger input signal can be "filtered" into a rhythmic pattern of generated envelopes.~~ - done!
+
+ - add "anti-Euclidean" (i.e. Golomb ruler) and "divided" Euclidean patterns as shown in [this video](https://www.youtube.com/watch?v=_h7bInSc4h4) about the Shakmat Knight's Gallop module.
 
 ***
 
@@ -868,7 +870,7 @@ We welcome contributions from others (ideally via _pull_ requests on GitHub) to 
 - ~~note names and input/output voltage may not match in Harrington 1200/Automatonnetz modes~~ => fixed!
 - ~~root quantization and output not verified yet~~ => verified!
 - ~~No chromatic scale in quantizer mode (see [roadmap](#roadmap))~~
-- More flexible quantizer implementation in 4x mode
+- More flexible quantiser implementation in 4x mode
  - ~~SCALA-style scale definitions~~ => using Braids' quantizer
  - ~~Check hysteresis/ADC jitter since I've been able to find settings where it's "stuck" between two steps in cont mode~~ => internally ADC sampling/smoothing improved, seems good enough
  - bit-mask or other way to choose which notes in scale are active
