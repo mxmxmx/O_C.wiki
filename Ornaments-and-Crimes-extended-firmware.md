@@ -299,7 +299,7 @@ If you wish to use the vector sequencer to play melodies, then set the TRFM (tra
 
 4 channel Quantiser, integrates the quantiser from the Mutable Instruments [Braids](https://github.com/pichenettes/eurorack/blob/master/braids/quantizer.h) module, but expands it with interactive **scale-edit** functionalities (48 editable preset scales are included, plus 4 fully user-definable scales (with additional finetune/microtonal edit options)).
 
-The output accuracy should be excellent (is fairly excellent) due to the use of a precision Texas Instruments 16-bit DAC; the input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes. The trigger-to-quantised-output latency is also very decent: < 100 us. 
+The output accuracy should be excellent (is fairly excellent) due to the use of a precision Texas Instruments 16-bit DAC; the input side uses the Teensy internal ADCs, with 12 bits of effective resolution, which should be more than enough for almost all purposes. The trigger-to-quantised-output latency is also very decent: < 100 microseconds. 
 
 ### Input/output assignment
 
@@ -351,14 +351,18 @@ If a Turing Machine has been selected as as the `CV Source`, then the following 
 |---|---|
 | `LFSR length` | Length of the linear feedback shift register, in bits, range 2 to 32 |
 | `LFSR p` | Probability that the least significant bit will be flipped when it to copied |
-| `LFSR range` | The range or span of notes available to the LFSR (Turing Machine) to select a note from |
+| `LFSR range` | The range or span of notes available to the LFSR (Turing Machine) from which a note is selected |
+| `LFSR p CV src` | (v1.1 or later only) The control voltage source (none, or CV1, CV2, CV3 or CV4 inputs) used to control the probability. The CV value is added to the probability value set via the `LFSR p` menu item (see above). |
+| `LFSR rng CV src` | (v1.1 or later only) The control voltage source (none, or CV1, CV2, CV3 or CV4 inputs) used to control the range or span of notes available to the LFSR (Turing Machine) from which a note is selected. The CV value is added to the range value set via the `LFSR range` menu item (see above). |
 
 If a Logistic Map has been selected as as the `CV Source`, then the following additional settings are made available:
 
 |Setting | Meaning |
 |---|---|
-| `Logistic r` | The r coefficient for the [logistic map equation](https://en.wikipedia.org/wiki/Logistic_map) |
-| `Logistic range` |  The range or span of notes available to the Logistic Map from which to select a note|
+| `Logistic r` | The **_r_** coefficient for the [logistic map equation](https://en.wikipedia.org/wiki/Logistic_map) |
+| `Logistic range` |  The range or span of notes available to the Logistic Map from which a note is selected.|
+| `Log r CV src` | (v1.1 or later only) The control voltage source (none, or CV1, CV2, CV3 or CV4 inputs) used to control the r coefficient for the [logistic map equation](https://en.wikipedia.org/wiki/Logistic_map). The CV value is added to the **_r_** value set via the `Logistic r` menu item (see above).|
+| `Log rng CV src` |   (v1.1 or later only) The control voltage source (none, or CV1, CV2, CV3 or CV4 inputs) used to control the range or span of notes available to the Logistic Map from which a note is selected. The CV value is added to the range value set via the `Logistic range` menu item (see above).|
 | `Logistic seed` | The seed value to initialise the logistic map (has very little effect, but different values result in different sequences) |
 
 Note that the Turing Machine and Logistic Map sources require clock inputs to make then step, and they do not operate when `Trigger source` is set to `cont`.  
