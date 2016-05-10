@@ -44,6 +44,8 @@
 
 - inductor, 2x5 header, 22uF caps, diodes, 50k trimpot, sockets for teensy and the OLED. 
 
+### ... 
+
 ![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
 
 - note the four **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
