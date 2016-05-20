@@ -22,7 +22,7 @@
 
 - 1) populating the board is/should be fairly straightforward: you can follow the values **printed on the board**. no special precautions required. except: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side).**"Q"** is where the four NPN transistors go. 
+- 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **"Q"** is where the four NPN transistors go. 
 
 - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). re: trimpots, see [here](https://github.com/mxmxmx/O_C/wiki/build-it#using-trimpots).
 
