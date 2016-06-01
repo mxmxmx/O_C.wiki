@@ -9,7 +9,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 - as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **the thing is less suitable** for applications that need to write to the DAC at audio (ish) sample rates (ie LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes firmware**, the update rate is 16.666kHz).
 
-- the trigger-to-quantized-output latency is pretty decent (< 100us), too:
+- the trigger-to-quantized-output **latency** is pretty decent (< 100us), too:
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
