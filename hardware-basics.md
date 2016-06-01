@@ -1,9 +1,9 @@
 #hardware basics
 
 - **o_C** is a fairly straightforward DAC breakout board for the (Arduino-compatible) **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
-somewhat like a pimped-up ["ardcore"](http://snazzyfx.com/products/ardcore/), though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
+somewhat like a pimped-up "ardcore", though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) and note re SPI below). 
 
-- to this end, the board features four **16-bit CV outputs**, courtesy of [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf). The outputs (range: -3V/6V) are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent voltage "droop"/error when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
+- to this end, the board features four **16-bit CV outputs**, courtesy of [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf). The outputs (range: -3V/6V) are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent any voltage errors when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0001V; ie **tracking shouldn't be half-bad**, at all.
 
 - in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V), two encoders (w/ switch), and two tact switches.
 
@@ -13,9 +13,9 @@ somewhat like a pimped-up ["ardcore"](http://snazzyfx.com/products/ardcore/), th
 
 ![](https://c2.staticflickr.com/2/1517/24481688162_261cea4a0b_b.jpg)
 
-- scope screenshot (from ASR mode):  blue - trigger input; yellow - DAC output (one channel thereof); grid is 500us.
+- scope screenshot (from ASR mode):  blue - trigger input; yellow - DAC channel #1 output; grid is 500us.
 
-- the 8-pin header (OLED header) brings out MISO (Teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as spi slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+- the 8-pin header (OLED header) brings out MISO (Teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as a SPI slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
 
 - the original firmware implemented a quantizing ASR; other possible uses would include: 
 
@@ -37,7 +37,7 @@ somewhat like a pimped-up ["ardcore"](http://snazzyfx.com/products/ardcore/), th
 
 - there's a trimpot per channel (2k) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4), though it is recommended to simply use **24k9** 0.1% resistors instead (see [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
 
-- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration. if you'd prefer a different range, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
+- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration. if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
    <img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="40%">.
 
