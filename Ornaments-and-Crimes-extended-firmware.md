@@ -416,7 +416,8 @@ Disabling quantisation when using a Turing Machine or Logistic map as a source a
 
 ### Example tracks
 
-  - [Verhulst's Map](https://soundcloud.com/bennelong-bicyclist/verhulsts-map-1) - a track composed and created in real-time entirely by the _Quantermain_ app, using the quantised output of the *Logistic map* source.
+  - [Verhulst's Map](https://soundcloud.com/bennelong-bicyclist/verhulsts-map-1) - a track composed and created in real-time entirely by the _Quantermain_ app, using the quantised output of the internal *Logistic map* source.
+  - [Equitable Equations](https://soundcloud.com/bennelong-bicyclist/equitable-equations) and [Melancholectomy](https://soundcloud.com/bennelong-bicyclist/melancholectomy)- are two trackscomposed and created in real-time entirely by the Quantermain_ app, using the quantised output of the internal *ByteB* (byte beats) source.
 
 ***
 
