@@ -329,7 +329,7 @@ The output accuracy should be excellent (is fairly excellent) due to the use of 
 |`scale`|Current scale|
 |`Root`|Root note for scale|
 |`Active notes` | "scale mask" / active note pattern in the selected scale |
-|`CV Source`| external CV source (CV1 to CV4) or internal value source (Turing Machine or Lgstc (logistic map) for the current channel|
+|`CV Source`| external CV source (CV1 to CV4) or internal value sources (Turing Machine or Lgstc (logistic map) or `ByteB` (byte beats) for the current channel|
 |`Trigger source`| Trigger input source (TR1 to TR4, or `cont` for continuous quantisation) for the current channel |
 |`Clock div`| Clock divider for the trigger input selected for the current channel (note: the same trigger source may have different clock dividers set in each channel)|
 |`Trigger delay`| is the delay between receiving a trigger (or gate rising-edge) on the chosen trigger input for the current channel, and the input voltage being sampled. It defaults to off (no delay beyond the normal latency, which is less than 100 microseconds), but available values span 60 to 480 microseconds in 60 microsecond steps. Setting a delay may help prevent jitter when quantising pitch voltage sources that take a little while to stabilise.|
@@ -365,7 +365,22 @@ If a Logistic Map has been selected as as the `CV Source`, then the following ad
 | `Log rng CV src` |   (v1.1 or later only) The control voltage source (none, or CV1, CV2, CV3 or CV4 inputs) used to control the range or span of notes available to the Logistic Map from which a note is selected. The CV value is added to the range value set via the `Logistic range` menu item (see above).|
 | `Logistic seed` | The seed value to initialise the logistic map (has very little effect, but different values result in different sequences) |
 
-Note that the Turing Machine and Logistic Map sources require clock inputs to make then step, and they do not operate when `Trigger source` is set to `cont`.  
+(v1.1 and later) If `ByteB` (byte beats) has been selected as as the `CV Source`, then the following additional settings are made available:
+
+|Setting | Meaning |
+|---|---|
+| `Bytebeat eqn` | sets the byte beat equation used as the source. See the `Viznutcracker. sweet!` app documentation for more details of the currently available equations. |
+| `Bytebeat range` |  The range or span of notes available to the byte beat equation source from which a note is selected.|
+| `Bytebeat P0` | Parameter 0 for the byte beat equation - see See the `Viznutcracker. sweet!` app documentation for more details.|
+| `Bytebeat P1` | Parameter 1 for the byte beat equation - see See the `Viznutcracker. sweet!` app documentation for more details.|
+| `Bytebeat P2` |  Parameter 2 for the byte beat equation - see See the `Viznutcracker. sweet!` app documentation for more details. |
+| `Bb eqn CV src` | The CV input source to vary the byte beat equation used. |
+| `Bb rng CV src` |  The CV input source to vary the byte beat range.|
+| `Bb P0 CV src` | The CV input source to vary byte beat equation parameter 0.|
+| `Bb P1 CV src` | The CV input source to vary byte beat equation parameter 1.|
+| `Bb P2 CV src` | The CV input source to vary byte beat equation parameter 2. |
+
+Note that the Turing Machine, Logistic Map and byte beat sources all require clock inputs to make then step, and they do not operate when `Trigger source` is set to `cont`.  
 
 ### Active note (scale mask) and scale editing
 
@@ -442,7 +457,7 @@ Setting | Meaning |
 |`Shape spread`| sets the difference in wavetable position between each channel (and thus the differences in the wave shape for chennels B, C and D.|
 |`Phase/frq spread`| sets the phase or frequency offset between each channel. Values greater than zero cause the phase to be offset incrementally in channels B, C and D wrt channel A. Values less than zero cause a progressive frequency shift (detune) across channels B, C and D wrt channel A.|
 |`Coupling`| sets the degree of phase-modulation “bleed” between each successive channel.|
-|`Freq range` (v1.1 and later)| sets the frequency range for the quadrature LFOs, with self-explanatory settings of "vslow", "slow", "med", "fast" and "vast". The faster settings extend into audio range. Note that Quadraturia does not, and is not intended to track 1V/octave.|
+|`Freq range` (v1.1 and later)| sets the frequency range for the quadrature LFOs, with self-explanatory settings of "vslow", "slow", "med", "fast" and "vfast". The faster settings extend into audio range. Note that Quadraturia does not, and is not intended to track 1V/octave.|
 | `B freq ratio` | sets the frequency ratio at which LFO2 (channel B) runs wrt the master LFO (LFO1, channel A). The default is `unity`, so that it runs at the same frequency as channel A. Available ratios are 4/5, 2/3, 3/5, 1/2, 2/5, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 1/10, 1/11, 1/12, 1/13, 1/14, 1/15 and 1/16.|
 | `C freq ratio` | does the same as `B freq ratio`, except for the channel C LFO.|
 | `D freq ratio` | _likewise_ |
