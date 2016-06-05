@@ -442,16 +442,13 @@ Setting | Meaning |
 |`Shape spread`| sets the difference in wavetable position between each channel (and thus the differences in the wave shape for chennels B, C and D.|
 |`Phase/frq spread`| sets the phase or frequency offset between each channel. Values greater than zero cause the phase to be offset incrementally in channels B, C and D wrt channel A. Values less than zero cause a progressive frequency shift (detune) across channels B, C and D wrt channel A.|
 |`Coupling`| sets the degree of phase-modulation “bleed” between each successive channel.|
+|`Freq range` (v1.1 and later)| sets the frequency range for the quadrature LFOs, with self-explanatory settings of "vslow", "slow", "med", "fast" and "vast". The faster settings extend into audio range. Note that Quadraturia does not, and is not intended to track 1V/octave.|
 | `B freq ratio` | sets the frequency ratio at which LFO2 (channel B) runs wrt the master LFO (LFO1, channel A). The default is `unity`, so that it runs at the same frequency as channel A. Available ratios are 4/5, 2/3, 3/5, 1/2, 2/5, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 1/10, 1/11, 1/12, 1/13, 1/14, 1/15 and 1/16.|
 | `C freq ratio` | does the same as `B freq ratio`, except for the channel C LFO.|
 | `D freq ratio` | _likewise_ |
 | `B XOR A` | if enabled causes the 16 bits of the channel B LFO current value to be bit-wise XORed with the bits of the channel A LFO current value before being output on channel B. Available settings are `Off`, or 1 to 8, where the number refers to the number of bit of right-shift that are carried out before bit-XORing. bit-XORing can create digital noise at audio rates, but at slower modulation rates, all sorts of interesting "toothed" or other geometric patterns may emerge - but with very sharp transitions in amplitude. Try feeding it into the cut-off of a LPF (a technique shown in a Bastl video). |
 | `C XOR A` |  if enabled causes the 16 bits of the channel C LFO current value to be bit-wise XORed with the bits of the channel A LFO current value.|
 | `D XOR A` |  if enabled causes the 16 bits of the channel D LFO current value to be bit-wise XORed with the 16 bits of the channel A LFO current value. |
-| `Ampl scaling A` |  sets output amplitude scaling for channel A. A setting of 255 gives full range (from about -3V to +6V (note, not symmetrical due to the hardware design), the default is 255. Smaller values reduce the amplitude, down to 0. This can be useful when using XORing (see above), or when mixing channels externally in a mixer with fixed gain (e.g. [Mutable Instruments Links](http://mutable-instruments.net/modules/links)), or when sending the output to a module that does not have an attenuator on its input. |
-| `Ampl scaling B` |  as for `Ampl scaling A`, except for channel B. |
-| `Ampl scaling C` |  as for `Ampl scaling A`, except for channel C. |
-| `Ampl scaling D` |  as for `Ampl scaling A`, except for channel D. |
 
 ### Screensaver display
 
@@ -466,6 +463,8 @@ Try mixing the some of the outputs with a DC-coupled mixer (such as the Mutable 
  - provide a cumulative internal channel mixing function, similar to the QUAD mode for the alternative firmware for the [XAOC Batumi](http://xaocdevices.com/main/batumi/) module. Possibly provide mappable voltage control over the mixing levels for each channel.
  
  - add a tap tempo facility, using the tap tempo synchronisation algorithm from the Mutable Instruments Peaks module.
+
+ - add 1V/octave pitch tracking
 
 ### Example tracks
 
