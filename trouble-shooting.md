@@ -3,7 +3,7 @@
 /* 
 * 
 * DAC output test. 
-* updates outputs every two seconds by ~ 1 volt increments (-3.75v, -2.75v, -1.75v, etc)
+* updates outputs every two seconds in ~ 1 volt increments (-3.75v, -2.75v, -1.75v, etc)
 * 
 */ 
 
