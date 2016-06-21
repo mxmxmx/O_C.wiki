@@ -10,13 +10,13 @@
 
 ### 0. setting encoder directions
 
-- Depending on the PCB revision and/or brand of encoder you've used, the encoders might turn in the wrong/reverse direction. If your encoders - left, right, or both encoders - happen to turn in the **reverse direction**, this can be easily fixed by pressing the **lower tact switch** once (or repeatedly) while in calibration mode. The effect is immediate and will cycle through the following options:
+- Depending on the PCB revision and/or brand of encoder you've used, the encoders might turn in the wrong/reverse direction. If your encoders - left, right, or both encoders - happen to turn in the **reverse direction**, this can be easily fixed by pressing the **lower tact switch** once (or twice, or thrice) while in calibration mode. The effect is immediate and will cycle through the following options:
 
     `"normal", "R reversed", "L reversed", "LR reversed"`
 
-- If in doubt, keep pressing the lower button (in calibration mode) and then test the direction of the encoders until you find the right setting for your hardware (there are only four choices, as listed above).
+- Keep pressing the lower button until you find the right setting for your hardware (there are only four possible permutations, as listed above).
 
-- Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is persistent - you should never need to set it again unless you revert to the default calibration settings at some stage.
+- Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is **persistent** - you should never need to set it again unless you revert to the default calibration settings at some stage.
 
 ### 1. use default values?
 - The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder ant-clockwise so that `No` appears and then click the right encoder.
