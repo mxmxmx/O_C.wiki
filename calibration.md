@@ -1,22 +1,22 @@
 # Calibration
 
-- To adjust the gain, DAC code and CV offset, you'll need a **good multimeter**; ideally, 40000 counts or better (often described as 4 3/4 digits or better).
+- Calibration mode lets you fine-tune the **CV outputs** and **inputs** as well as adjust some basic settings (display offset, encoder direction).
 
-- The calibration procedure menu is entered by keeping the **left encoder** pushed down during start up (power-on).
+- The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
+
+- To adjust the gain, DAC code and CV offset, you'll need a **good multimeter**; ideally, 40000 counts or better (often described as 4 3/4 digits or better).
 
 - Note that at each step, you click the **right encoder** to proceed, or click the left encoder to go back one step. Rotating the **left encoder** clockwise also advances through the calibration steps, and anticlockwise steps back through the calibration steps.
 
 ### 0. setting encoder directions
 
-If your O&C module was built using a version 2c PCB or later and Bourns (or equivalent) encoders, then the default setting for encoder direction should be correct. However, if your O&C module was built using a version of the PCB earlier than v.2c (e.g. PCBs marked just "v.2"), then the direction for the right encoder will be reversed. This can be fixed by pressing the lower button once while in calibration mode. The effect is immediate: both encoders should then work in the correct direction (i.e. clockwise rotation increases values or advances the cursor/page).
+- Depending on the pcb revision and/or brand of encoder you've used, the encoders might turn in the wrong direction. If your encoders -- the left, right, or both encoders -- happen to be turn in the **wrong direction**, this can be fixed by pressing the **lower tact switch** once (or repeatedly) while in calibration mode. The effect is immediate and will cycle through the following options:
 
-If your O&C module was built with a pre-v.2c PCB and uses encoders which work in the opposite direction to the Bourns encoders (e.g. ALPS encoders, and some Panasonic encoders), then you will need to press the lower button twice while in calibration mode to set the correct direction on both encoders.
+    `"normal", "R reversed", "L reversed", "LR reversed"`
 
-If your O&C module was built with a v.2c or later PCB and uses encoders which work in the opposite direction to the Bourns encoders (e.g. ALPS encoders, and some Panasonic encoders), then you will need to press the lower button thrice while in calibration mode to set the correct direction on both encoders.
+- If in doubt, keep pressing the lower button (in calibration mode) and then test the direction of the encoders until you find the right setting for your hardware (there are only four choices, as listed above).
 
-If in doubt, keep pressing the lower button (in calibration mode) and then test the direction of the encoders until you find the right setting for your hardware (there are only four choices, as listed above).
-
-Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is persistent - you should never need to set it again unless you revert to the default calibration settings at some stage.
+- Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is persistent - you should never need to set it again unless you revert to the default calibration settings at some stage.
 
 ### 1. use default values?
 - The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder ant-clockwise so that `No` appears and then click the right encoder.
