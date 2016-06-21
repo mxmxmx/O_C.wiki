@@ -19,7 +19,7 @@
 - Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is **persistent** - you should never need to set it again unless you revert to the default calibration settings at some stage.
 
 ### 1. use default values?
-- The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder ant-clockwise so that `No` appears and then click the right encoder.
+- The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder anti-clockwise so that `No` appears and then click the right encoder.
 
 ### 2. correct display offset?
 - The next screen allows you to adjust the **display position**: some OLED screens are offset by two pixels, some are not (SH1106 vs SSD1306, typically). You should see a **complete rectangle** around the perimeter of the screen. If not, twist the right encoder until you do, then click the right encoder to proceed.
