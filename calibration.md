@@ -10,7 +10,7 @@
 
 ### 0. setting encoder directions
 
-- Depending on the PCB revision and/or brand of encoder you've used, the encoders might turn in the wrong direction. If your encoders - left, right, or both encoders - happen to be turn in the **wrong direction**, this can be easily fixed by pressing the **lower tact switch** once (or repeatedly) while in calibration mode. The effect is immediate and will cycle through the following options:
+- Depending on the PCB revision and/or brand of encoder you've used, the encoders might turn in the wrong/reverse direction. If your encoders - left, right, or both encoders - happen to turn in the **reverse direction**, this can be easily fixed by pressing the **lower tact switch** once (or repeatedly) while in calibration mode. The effect is immediate and will cycle through the following options:
 
     `"normal", "R reversed", "L reversed", "LR reversed"`
 
