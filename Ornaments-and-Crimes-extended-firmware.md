@@ -33,7 +33,7 @@ For information about the O+C module **hardware**, including DIY build details, 
 - +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
 
 ### Appendices
- - [CHANGELOG](#CHANGELOG)
+ - [CHANGELOG](#changelog)
  - [credits, thanks, acknowledgements, and sources of inspiration](#credits-thanks-acknowledgements-and-sources-of-inspiration)
  - [known issues and things to be checked and improved](#known-issues-and-things-to-be-checked-or-improved)
  - [implementation notes](Implementation-Notes) regarding the Ornament + Crime module hardware and the Ornaments & Crimes firmware
@@ -827,24 +827,24 @@ The screen is divided into four channel lanes (columns), with the same layout as
 
 ## Changes between v1.0 and v1.1
 
-* removable of some redundant code and unused libraries
+* removal of some redundant code and unused libraries
 * changes to the encoder direction setting when in calibration mode to accomodate the swap in GPIO pin assignment for the right encoder introduced in version 2c and later of the O&C PCBs - see .
  
-* Quantermain
-  * mappable input CV sources to control the built-in LFSR (Turing machine) probability and range parameters have been added, so now the built-in Turing Machines can be voltage-controlled.
+* _Quantermain_
+  * mappable input CV sources to control the built-in LFSR (Turing Machine) probability and range parameters have been added - yes, voltage-controlled Turing Machines!
   * mappable CV input sources to control the built-in Logistic Map R and range parameters have been added, so now the Logistic Map can also be voltage-controlled.
-  * byte beat equations have been added as a third internal source for the quantiser, with a range of parameters that can be voltage controlled. Thus, rather than creating audio output using byte betas (which is still possible using the Viznutcracker, sweet! app), uniquely, the Quantermain app can create 4 independent channels of quantised pitch voltage streams driven by clocked byte beat equations. We believe this is completely novel application of the byte be a, and one which produces musically interesting results ([here is an example](https://soundcloud.com/bennelong-bicyclist/equitable-equations)).
+  * byte beat equations have been added as a third internal source for the quantiser, with a range of parameters that can be voltage controlled. Thus, rather than creating audio output using byte beats (which is still possible using the _Viznutcracker, sweet!_ app), uniquely, the Quantermain app can create four independent channels of quantised pitch voltage streams driven by clocked byte beat equations. We believe this is a completely novel application of byte beat equations, and one which produces surprisingly musically interesting results ([here is an example](https://soundcloud.com/bennelong-bicyclist/equitable-equations)).
 
-* Quadraturia
-  * a frequency range parameter for the quadrature LFOs has been added, with self-explanatory settings of "vslow", "slow", "med", "fast" and "vfast". The faster settings extend into audio range. Note that Quadraturia does not, and is not intended to track 1V/octave.
-  * output amplitude parameters for each channel have been removed (they weren't much use, could be done in an external mixer anyway, and they wasted precious settings storage space).
+* _Quadraturia_
+  * a frequency range parameter for the quadrature LFOs has been added, with self-explanatory settings of "vslow", "slow", "med", "fast" and "vfast". The faster settings extend into audio range. Note that Quadraturia does not, and is not intended to, track 1V/octave.
+  * output amplitude parameters for each channel have been removed (they weren't much use, it could be done in an external mixer anyway, and they wasted precious settings storage space).
 
-* Piqued 
+* _Piqued_ 
   * voltage control over the Euclidean trigger filter parameters and the trigger delay time is now possible. Input CVs can be mapped to control the Euclidean trigger filter parameters: Eleng (Euclidean pattern length), Efill (Euclidean pattern fill, Eoffs (Euclidean pattern offset/rotation), or the trigger delay time (Delay).
   * added an new envelope type: Gate. This can be used when gate outputs are desired. The value rises immediately to maximum in the attack segment, and the value falls immediately to minimum in the decay and release segments. In other words, a gate pulse is output.
 
-* Viznutcracker, sweet!
-  * eight new byte beat equations have been added, bringing the total to 16. These new equations are also available as sources in the _Quantermain_ quantiser app.
+* _Viznutcracker, sweet!_
+  * eight new byte beat equations have been added, bringing the total to 16. These new equations are also available as sources in the _Quantermain_ quantiser app (see above).
  
 ***
 
