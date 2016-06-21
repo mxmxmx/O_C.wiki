@@ -14,7 +14,7 @@ If your O&C module was built with a pre-v.2c PCB and uses encoders which work in
 
 If your O&C module was built with a v.2c or later PCB and uses encoders which work in the opposite direction to the Bourns encoders (e.g. ALPS encoders, and some Panasonic encoders), then you will need to press the lower button thrice while in calibration mode to set the correct direction on both encoders.
 
-If in doubt, keep pressing the lower button (in calibration mode) and then test the direction of the encoders until you find the right setting for your hardware (there are only three choices, as listed above).
+If in doubt, keep pressing the lower button (in calibration mode) and then test the direction of the encoders until you find the right setting for your hardware (there are only four choices, as listed above).
 
 Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is persistent - you should never need to set it again unless you revert to the default calibration settings at some stage.
 
