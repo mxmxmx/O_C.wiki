@@ -34,15 +34,15 @@
 
 - if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.28/1.29, respectively). 
 
-- with an eye on step #2 below, when prompted during installation procedure, choose to install the optional teensy library called **ADC**.
+- with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
 ### step 2): install ADC library
 
-- if you don't have it already (it comes with teensyduino), you have to install this additional ([library](https://github.com/pedvide/ADC)). 
+- if you don't have it already (see above - it comes with teensyduino), you have to install this additional [library](https://github.com/pedvide/ADC). 
 
 - an easy way to do so is by downloading the .zip file from github, then add it via the "library manager": 
 
-`Sketch` > `Include Library` > `Add .ZIP Library`
+  `Sketch` > `Include Library` > `Add .ZIP Library`
 
 - or clone the repo (with git) and put the folder in your libraries folder.
 
