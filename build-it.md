@@ -20,7 +20,7 @@
 
 #### notes:
 
-- 1) populating the board is/should be fairly straightforward: you can follow the values **printed on the board**. no special precautions required. except: **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
+- 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), you can follow the values **printed on the board**. no special precautions required. **make sure to take a look** though at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
 - 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **"Q"** is where the four NPN transistors go. 
 
@@ -40,9 +40,9 @@
 
 ### ... followed by the through-hole and mechanical parts:
 
-![](https://c2.staticflickr.com/2/1665/26105993344_56e4313059_c.jpg)
+![](https://c2.staticflickr.com/8/7312/27238854354_87399a09ed_k.jpg)
 
-- inductor, 2x5 header, 22uF caps, diodes, 50k trimpot, sockets for teensy and the OLED. 
+- inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
 
 ### NB: ... jumpers
 
