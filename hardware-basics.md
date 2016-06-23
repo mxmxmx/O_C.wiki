@@ -51,9 +51,10 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
     <img src="https://c2.staticflickr.com/8/7430/27750156762_8db51a7904_b.jpg" width="90%">.
 
 - the offset is ~ 6/9 of the ADC range (3.3v) or ~2.2v, so the inputs will match the DAC output range (-3v/6v).
-- (so, alternatively, a LM1010-10 (AREF = -10v) and 150k resistors could be used instead: `-(33k/75k * -5v) = -(33k/150k * -10v). note the silkscreen has `49k9` where is should say `75k`.
-- NB: the inputs have to be (are) inverted again in the software.
-- also NB: **as of rev2c**, a MCP6004 is used for the inputs. this runs off the 3v3 rail, so clamps the inputs to a sane range.
+- (so, alternatively, a LM1010-10 (AREF = -10v) and 150k resistors could be used instead: 
+    `-(33k/75k * -5v) = -(33k/150k * -10v)`. 
+- note: the silkscreen (wrongly) says `49k9` where is should say `75k`.
+
 
 ###digital inputs: 
 
