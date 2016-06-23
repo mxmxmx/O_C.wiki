@@ -46,9 +46,9 @@
 
 ### NB: ... jumpers
 
-![](https://c2.staticflickr.com/2/1628/26645916411_4213068893_c.jpg)
+![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
-- note the four **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
+- note the five **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
 
 ### jacks: 
 
