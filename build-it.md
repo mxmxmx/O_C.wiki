@@ -3,7 +3,7 @@
 #### bill of materials (BOM)
 
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2d) (2d) (red pcbs)
-- see [here](https://github.com/mxmxmx/O_C/blob/master/B_O_M.md) (2c) (yellow pcbs)
+- see [here](https://github.com/mxmxmx/O_C/wiki/bom_2c) (2c) (yellow pcbs)
 
 #### schematic:
 
