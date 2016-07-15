@@ -36,7 +36,7 @@
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
-- **note**: use 75k where it says 49k9!
+- **note**: use 75k where it says 49k9! and ideally, 560p - 1n where it says 10n.
 - (and don't forget the ADP150 and passives on the **top side** of the board!)
 
 ### ... followed by the through-hole and mechanical parts:
