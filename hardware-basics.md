@@ -48,7 +48,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 - inverting op amp with negative offset, from AREF (LM4040-5) via trimpot:
 
-    <img src="https://c2.staticflickr.com/8/7430/27750156762_8db51a7904_b.jpg" width="90%">.
+    <img src="https://c2.staticflickr.com/8/7430/27750156762_e7855b10cb_o.png" width="90%">.
 
 - the offset is ~ 6/9 of the ADC range (3.3v) or ~2.2v, so the inputs will match the DAC output range (-3v/6v).
 - (so, alternatively, a LM1010-10 (AREF = -10v) and 150k resistors could be used instead: 
