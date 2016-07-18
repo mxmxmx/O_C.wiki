@@ -50,7 +50,7 @@
 
 ### 3. calibrate CV inputs:
 
-- After channel D adjustments have been completed, the next step is to **adjust the CV input trimpot**. Ensure nothing is connected to the module, and adjust the CV input trimpot until the pair of numbers displayed are **equal** (they might jump around by +/- 1 - that's fine, just get them as close to equal as possible). 
+- After channel D adjustments have been completed, the next step is to **adjust the CV input trimpot**: Skip this step (there's no trimpot, if you followed the build guide...), but ensure nothing is connected to said inputs:
 
 - The next step adjusts the **CV input offsets for each channel**. With no inputs connected, twist the right encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. **Repeat this for all four CV inputs.**
 
