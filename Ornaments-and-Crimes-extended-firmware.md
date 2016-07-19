@@ -723,7 +723,7 @@ Perhaps uniquely amongst byte beat generator modules, the _Viznutcracker, sweet!
 |Setting | Meaning |
 | --- | --- |
 |`Equation` | Byte beat equation (see table below)|
-|`Speed` | 0 to 255. 255 equates to a 16.6 kHz sample rate (i.e. the phase accumulator advances 16,666 times per second). There is a rough quadratic scaling of lower rates, eaning that 0 is quite slow.|
+|`Speed` | 0 to 255. 255 equates to a 16.6 kHz sample rate (i.e. the phase accumulator advances 16,666 times per second). There is a rough quadratic scaling of lower rates, meaning that 0 is quite slow.|
 |`Parameter 0`| The first adjustable parameter in the chosen equation. Range 0 to 255, but some parameter settings in some equations do not produce any output, or do not produce output for all values of the phase accumulator (be patient!)|
 |`Parameter 1`| ditto for the second adjustable parameter in the equation|
 |`Parameter 2`| ditto for the third adjustable parameter in the equation|
