@@ -31,3 +31,13 @@ Some rather less professional videos by Tim Churches...
 [![Alt text](https://img.youtube.com/vi/KLHr1a1wbjg/0.jpg)](https://www.youtube.com/watch?v=KLHr1a1wbjg)
 
 [![Alt text](https://img.youtube.com/vi/S5hLcSRJEbc/0.jpg)](https://www.youtube.com/watch?v=S5hLcSRJEbc)
+
+### Other patch videos
+
+The _CopierMaschine_ ASR app in O&C, channelling KFW, by _das wirdschon_
+
+[![Alt text](https://img.youtube.com/vi/9YAf5QNBeoI/0.jpg)](https://www.youtube.com/watch?v=9YAf5QNBeoI)
+
+Testing the O&C v.2d PCB with the _Quantermain_ quad channel quantiser app running, by _das wirdschon_
+
+[![Alt text](https://img.youtube.com/vi/wocMgb3Vjtw/0.jpg)](https://www.youtube.com/watch?v=wocMgb3Vjtw)
