@@ -2,8 +2,22 @@ Here are some videos about or featuring Ornament(s) & Crime(s).
 
 ## Overview and expository videos
 
+### Voltage Control Lab videos
+
+Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control Lab) in LA for making these excellent videos.
+
+[![Alt text](https://img.youtube.com/vi/K8OdNJ7fQ-o/0.jpg)](https://www.youtube.com/watch?v=K8OdNJ7fQ-o)
+
+[![Alt text](https://img.youtube.com/vi/MQ8gkdjC5JY/0.jpg)](https://www.youtube.com/watch?v=MQ8gkdjC5JY)
+
 [![Alt text](https://img.youtube.com/vi/5rAFBHCOZzQ/0.jpg)](https://www.youtube.com/watch?v=5rAFBHCOZzQ)
 
 
-## Patches featuring O&C
+## Patch and track videos featuring O&C
+
+### Voltage Control Lab patch notes
+
+[![Alt text](https://img.youtube.com/vi/KLHr1a1wbjg/0.jpg)](https://www.youtube.com/watch?v=KLHr1a1wbjg)
+
+[![Alt text](https://img.youtube.com/vi/S5hLcSRJEbc/0.jpg)](https://www.youtube.com/watch?v=S5hLcSRJEbc)
 
