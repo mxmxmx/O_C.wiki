@@ -8,3 +8,4 @@
 
 [Ornaments & Crimes extended firmware documentation](https://github.com/mxmxmx/O_C/wiki/Ornaments-and-Crimes-extended-firmware)
 
+[Videos about or which feature Ornament(s) & Crime(s)](https://github.com/mxmxmx/O_C/wiki/Ornament(s)-&-Crime(s)-videos)
