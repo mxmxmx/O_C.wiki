@@ -14,9 +14,15 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 
 ### Other videos
 
-A much less professional video...
+Some rather less professional videos by Tim Churches...
 
 [![Alt text](https://img.youtube.com/vi/jhSJKcBU56w/0.jpg)](https://www.youtube.com/watch?v=jhSJKcBU56w&vq=hd1080)
+
+[![Alt text](https://img.youtube.com/vi/lhrQYDdsifM/0.jpg)](https://www.youtube.com/watch?v=lhrQYDdsifM&vq=hd1080)
+
+[![Alt text](https://img.youtube.com/vi/MwYCEdLcpWA/0.jpg)](https://www.youtube.com/watch?v=MwYCEdLcpWA&vq=hd1080)
+
+[![Alt text](https://img.youtube.com/vi/yEFw419Nbg8/0.jpg)](https://www.youtube.com/watch?v=yEFw419Nbg8&vq=hd1080)
 
 ## Patch and track videos featuring O&C
 
