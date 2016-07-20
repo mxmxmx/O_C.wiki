@@ -12,6 +12,11 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 
 [![Alt text](https://img.youtube.com/vi/5rAFBHCOZzQ/0.jpg)](https://www.youtube.com/watch?v=5rAFBHCOZzQ)
 
+### Other videos
+
+A much less professional video...
+
+[![Alt text](https://img.youtube.com/vi/jhSJKcBU56w/0.jpg)](https://www.youtube.com/watch?v=jhSJKcBU56w&vq=hd1080)
 
 ## Patch and track videos featuring O&C
 
@@ -20,4 +25,3 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 [![Alt text](https://img.youtube.com/vi/KLHr1a1wbjg/0.jpg)](https://www.youtube.com/watch?v=KLHr1a1wbjg)
 
 [![Alt text](https://img.youtube.com/vi/S5hLcSRJEbc/0.jpg)](https://www.youtube.com/watch?v=S5hLcSRJEbc)
-
