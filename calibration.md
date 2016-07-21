@@ -58,4 +58,6 @@
 
 - Repeat this for the 3V reference point (at this point +3.0000V will be output on channels A to D).
 
-- Finally, save the results, and you're finished!
+- Finally, **save** the results. 
+
+- Power-cycle, and you're set.
