@@ -59,9 +59,14 @@
 
 ### encoders: 
 
-- if using the Bourns ones, they're **not tall enough**. don't try to push them in. you have to solder them onto the top side of the board, so that they line up with the jacks:
+- if using the Bourns ones, their lugs are **too wide**. don't try to push them into the holes! you have to either a) solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
+
+- or b), just snip off the lugs; in that case, you'll need a bunch of washers and/or an additional spacer, so that things line up nicely -- see the upper build below: 
+
+  ![](https://c1.staticflickr.com/9/8844/27850523143_dc8a704b29_b.jpg)
+
 
 ### OLED: 
 
