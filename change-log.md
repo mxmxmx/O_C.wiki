@@ -3,6 +3,13 @@
 
 #PCB versions:
 
+###rev 2.e (07/2016)
+
+- colour: red, labelled `rev 2.e`
+- silkscreen corrections (75k, 560p)
+- trimpots removed
+- supported by current firmware
+
 ###rev 2.d (04/2016) 
 
 - colour: red, labelled `rev 2.d`
