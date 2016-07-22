@@ -67,6 +67,8 @@
 
   ![](https://c1.staticflickr.com/9/8844/27850523143_dc8a704b29_b.jpg)
 
+- top: encoder lugs snipped off; bottom: encoder soldered to top side.
+
 
 ### OLED: 
 
