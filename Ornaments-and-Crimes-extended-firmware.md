@@ -17,7 +17,7 @@
 - [_Viznutcracker, sweet!_](#viznutcracker-sweet) is a quad "byte beat" equation generator, which can be used as an audio source to generate curious but often interesting 8-bit noises and tunes, or which can be clocked by an external source to produce "byte beat" control voltage sequences.
 - [_References_](#references) is a simple utility app that outputs specific reference voltages on each channel to help tune or calibrate VCOs and other modules.
 
-Videos about or which feature Ornaments & Crimes are [listed here](https://github.com/mxmxmx/O_C/wiki/Ornament(s)-&-Crime(s)-videos).
+Videos and sound tracks about or which feature Ornaments & Crimes are [listed here](https://github.com/mxmxmx/O_C/wiki/Ornament-and-Crime-videos-and-tracks).
 
 For information about the O+C module **hardware**, including DIY build details, please start [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics). In brief, the hardware specs are as follows:
 
