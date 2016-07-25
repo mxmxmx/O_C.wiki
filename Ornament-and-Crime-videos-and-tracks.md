@@ -44,6 +44,10 @@ Testing the O&C v.2d PCB with the _Quantermain_ quad channel quantiser app runni
 
 [![Alt text](https://img.youtube.com/vi/wocMgb3Vjtw/0.jpg)](https://www.youtube.com/watch?v=wocMgb3Vjtw)
 
+Demonstration of the _CopierMaschine_ ASR and _Quadraturia_ LFO apps in two O&Cs, by Tim Churches.
+
+[![Alt text](https://img.youtube.com/vi/yQ5yrbRWDpo/0.jpg)](https://www.youtube.com/watch?v=yQ5yrbRWDpo)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
