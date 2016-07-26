@@ -14,6 +14,8 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 
 [![Alt text](https://img.youtube.com/vi/5rAFBHCOZzQ/0.jpg)](https://www.youtube.com/watch?v=5rAFBHCOZzQ)
 
+[![Alt text](https://img.youtube.com/vi/l4z_ULDUGx8/0.jpg)](https://www.youtube.com/watch?v=l4z_ULDUGx8)
+
 ### Other videos
 
 Some rather less professional videos by Tim Churches...
