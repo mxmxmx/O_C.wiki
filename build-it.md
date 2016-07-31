@@ -32,6 +32,11 @@
 
 ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
+
+### make sure to place the dual op amps the right way. this is pin 1:
+
+![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
+
 ### ... followed by the passives:
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
