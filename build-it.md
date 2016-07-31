@@ -88,3 +88,18 @@
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
 ### done.
+
+
+----------
+
+###trouble shooting
+
+- if things don't work as expected, here's a few things you might want to check:
+
+    - if you've use a panel made from conducting material (e.g. aluminium), does your OLED touch the panel?
+    - op amps oriented correctly?
+    - any solder bridges? 
+    - forgot to solder the components on the top side of the board (ADP150 etc)?
+    - power rails doing ok? -- here's a few points to test:
+ 
+   ![](https://c1.staticflickr.com/9/8701/28030347874_aba8712eb5_o.png)
