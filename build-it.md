@@ -94,11 +94,11 @@
 
 ###trouble shooting
 
-- if things don't work as expected, here's a few things you might want to check:
+- if things don't work out as expected/intended, here's a few things that you might want to check:
 
-    - if you've use a panel made from conducting material (e.g. aluminium), does your OLED touch the panel?
-    - op amps oriented correctly?
-    - any solder bridges? 
+    - if you've used a panel made from conducting material (e.g. aluminium), does the OLED touch the panel? (it shouldn't)
+    - op amps oriented correctly? (check the component overlay linked above)
+    - any solder bridges? (reflow tricky parts, just to make sure)
     - forgot to solder the components on the top side of the board (ADP150 etc)?
     - power rails and reference voltages doing ok? -- here's a few points to test:
 
