@@ -32,11 +32,6 @@
 
 ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
-
-### make sure to place the dual op amps the right way. this is pin 1:
-
-![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
-
 ### ... followed by the passives:
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
@@ -102,9 +97,13 @@
 - if things don't work out as expected/intended, here's a few things that you might want to check:
 
     - if you've used a panel made from conducting material (e.g. aluminium), does the OLED touch the panel? (it shouldn't)
-    - op amps oriented correctly? (check the component overlay linked above)
+    - op amps oriented correctly? (check the component overlay linked above and see pic below*)
     - any solder bridges? (reflow tricky parts, just to make sure)
     - forgot to solder the components on the top side of the board (ADP150 etc)?
     - power rails and reference voltages doing ok? -- here's a few points to test:
 
 ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
+
+### * dual op-amps must be oriented like so; this is pin 1:
+
+![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
