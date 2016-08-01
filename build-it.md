@@ -32,7 +32,7 @@
 
 ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
-- be careful with the orientation of the ICs (if in doubt, see [here](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png))
+- be careful with the orientation of the OPA2172s (if in doubt, see [here](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png))
 
 ### ... followed by the passives:
 
