@@ -15,7 +15,7 @@
 | 510R | 2x | e.g. mouser # 603-RC0805JR-07510RL | 1-5% |
 | 2k   | 1x | e.g. mouser # 660-RK73H2ATTE2001F | 1% |
 | 10k  | 1x | e.g. mouser # 660-RK73H2ATTD1002F | 1-5% |
-| **24k9**  | 4x | e.g. mouser # 756-PCF0805R-24K9BT1 | **0.1%**  (‡)|
+| **24k9**  | 4x | e.g. mouser # 756-PCF0805R-24K9BT1 | **0.1%** |
 | 33k | 8x | e.g. mouser # 660-RK73H2ATTD3302F | 1% |
 | 47k | 2x | e.g. mouser # 660-RK73H2ATTD4702F | 1% |
 | **75k** | 4x | e.g. mouser # 660-RK73H2ATTD7502F | 1% (silkscreen says 49k9: ignore) |
