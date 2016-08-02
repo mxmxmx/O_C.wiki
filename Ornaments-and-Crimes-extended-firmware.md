@@ -73,7 +73,7 @@ The two buttons to the right of the display (the Up and Down buttons) either tra
 
 Works much the same as the original quantising ASR firmware. Except, it now incorporates some of the new/improved quantiser features, including a larger selection of (editable) preset scales as well as advanced user-scale-edit options (for details, see the [Quantermain](#quantermain) "app" below). 
 
-In essence, then, ASR mode works as a four-stage sample-and-hold module. Feed a pulse into the left-most digital input (**TR1**), and some CV signal (LFO, ADSR, etc) into the leftmost CV input (**CV1**): on receiving a/the clock, the DAC outputs will be updated, ASR-style: the current sample (`S(0)`) will be present at output A, the previous samples shifted down the remaining outputs (`S(-1) > B, S(-2) > C, S(-3) > D`). The ASR mode features additional parameters, including a rudimentary "delay"; "hold" ("freeze" the pattern: internally, it's a ring buffer); and transposition by semitones. 
+In essence, then, ASR mode works as a four-stage sample-and-hold module. Feed a pulse into the left-most digital input (**TR1**), and some CV signal (LFO, ADSR, etc) into the leftmost CV input (**CV1**): on receiving a/the clock, the DAC outputs will be updated, ASR-style: the sampled value will be present at output A, the previous sample values shifted down the remaining outputs B, C, and D. The ASR mode features additional parameters, including a rudimentary **"delay"** (= controlled via the index parameter); **"hold"** ("freeze" the pattern: internally, it's a ring buffer); and **transposition** by octaves. The `index` parameter works as a delay, sort of: it outputs the sampled value stored at the buffer location 'index' * 4, ie `A = S[i*1], B = S[i*2], C = S[i*3], D = S[i*4]`. The default behaviour is `i = 1`, so things boil down to standard ASR behaviour `A = S[1], B = S[2], C = S[3], D = S[4]`; if the index parameter was set to say 8, it’ll output the values stored in the buffer at locations: `A =S[8], B =S[16], C = S[24], D = S[32]` and so on. so it doesn’t just delay but create a different pattern. The size of the buffer is 256.
 
 Please see the discussion of the `Trigger delay` menu selection in the _Quantermain_ app documentation below - the same considerations apply to the `Trigger delay` setting in _CopierMaschine_.
 
@@ -102,6 +102,17 @@ A brief video demonstration of the _CopierMaschine_ in action, with live audio, 
 |Right encoder (long press)|App selection menu|
 |Up button|Transpose up: one octave|
 |Down button|Transpose down: one octave|
+
+### Available settings (per-channel)
+|Setting | Meaning |
+|---|---|
+|`scale`|Current scale|
+|`Root`|Root note for scale|
+|`Active notes` | "scale mask" / active note pattern in the selected scale |
+|`Index`| ring buffer index (= "delay") amount |
+|`Mult/att`| CV "gain", multiplies incoming CV sample value by selected value (range: 0.1 - 2.0) |
+|`Trigger delay`| sets the delay between receiving a trigger (for details see QQ below)
+
 
 ### Scale edit: 
 
