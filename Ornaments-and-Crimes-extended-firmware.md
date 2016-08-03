@@ -73,7 +73,7 @@ The two buttons to the right of the display (the Up and Down buttons) either tra
 
 Works much the same as the original o_C / quantising **ASR** firmware. Except, the mode now incorporates some of the new/improved quantiser features, including a larger selection of **(editable) preset scales** as well as advanced user-scale-edit options (for details, see the [Quantermain](#quantermain) "app" below). 
 
-In essence, then, ASR mode works as a four-stage sample-and-hold module (see [here](http://www.cyndustries.com/synapse/synapse.cfm?pc=35&folder=sept1976&pic=19) for a classic exposition). Feed a pulse into the left-most digital input (**TR1**), and some CV signal (LFO, ADSR, etc) into the leftmost CV input (**CV1**): on receiving a/the clock, the DAC outputs will be updated, **ASR-style**: the sampled value will be present at output A, the previous sample values shifted down the remaining outputs B, C, and D. 
+In essence, then, ASR mode works as a cascaded, four-stage sample-and-hold module (see [here](http://www.cyndustries.com/synapse/synapse.cfm?pc=35&folder=sept1976&pic=19) for a classic exposition). Feed a pulse into the left-most digital input (**TR1**), and some CV signal (LFO, ADSR, etc) into the leftmost CV input (**CV1**): on receiving a/the clock, the DAC outputs will be updated, **ASR-style**: the sampled value will be present at output A, the previous sample values shifted down the remaining outputs B, C, and D. 
 
 The ASR mode features additional parameters, including 
 
