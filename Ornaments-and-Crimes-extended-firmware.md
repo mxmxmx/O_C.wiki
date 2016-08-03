@@ -82,7 +82,7 @@ The ASR mode features additional parameters, including
  - **hold** (= "freeze" the sample buffer) (TR2), and 
  - **transposition** (in octaves) (TR3, TR4, CV4) 
 
-The `index` parameter works as a delay, sort of: the ASR outputs the sampled values stored at the buffer locations `index * #output`, ie `A = S[i*1]`, `B = S[i*2]`, `C = S[i*3]`, `D = S[i*4]`. The default setting or increment is `i = 1`, in which case things boil down to standard ASR behaviour: 
+The `index` parameter works as a delay, sort of: the ASR outputs the sampled values S[x] stored at the buffer locations `index * output-stage`, ie `A = S[i*1]`, `B = S[i*2]`, `C = S[i*3]`, `D = S[i*4]`. The default setting or increment is `i = 1`, in which case things boil down to standard ASR behaviour: 
 
  `A = S[1]`, `B = S[2]`, `C = S[3]`, `D = S[4]`
 
