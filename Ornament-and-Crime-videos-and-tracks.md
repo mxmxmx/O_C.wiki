@@ -38,6 +38,8 @@ Some rather less professional videos by Tim Churches...
 
 [![Alt text](https://img.youtube.com/vi/S5hLcSRJEbc/0.jpg)](https://www.youtube.com/watch?v=S5hLcSRJEbc)
 
+[![Alt text](https://img.youtube.com/vi/_dXWHvkVkaw/0.jpg)](https://www.youtube.com/watch?v=_dXWHvkVkaw)
+
 ### Other patch videos
 
 The _CopierMaschine_ ASR app in O&C, channelling KFW, by _das wirdschon_
