@@ -1,10 +1,10 @@
-#/* BOM for O+C (rev 2d) */
+#/* BOM for O+C (rev 2d, 2e) */
 
-- if your board is is labelled rev.2d (on top of the board, underneath the 'ornament and crime' label), that's rev 2d. previous versions differ only slightly.
+- if your board is is labelled 2e (on top of the board, underneath the 'ornament and crime' label), that's rev 2e. previous versions differ only slightly.
 
 - the footprint for passives is **0805 throughout**. using 0603 everywhere will work just as fine, of course.
 
-- there's five 3-pin pads for trimpots (input/output calibration): **simply omit the trimpots**; the calibration can be done entirely in software. use five **jumper wires** instead and, ideally, **0.1% resistors** for the output stage (the "wiki" has more details): it's cheaper and makes calibration easier.
+- versions prior to 2e: there's five 3-pin pads for trimpots (input/output calibration): **simply omit the trimpots**; the calibration can be done entirely in software. use five **jumper wires** instead and, ideally, **0.1% resistors** for the output stage (the "wiki" has more details): it's cheaper and makes calibration easier.
 
 
 ### SMD resistors (0805):
@@ -18,14 +18,14 @@
 | **24k9**  | 4x | e.g. mouser # 756-PCF0805R-24K9BT1 | **0.1%** |
 | 33k | 8x | e.g. mouser # 660-RK73H2ATTD3302F | 1% |
 | 47k | 2x | e.g. mouser # 660-RK73H2ATTD4702F | 1% |
-| **75k** | 4x | e.g. mouser # 660-RK73H2ATTD7502F | 1% (silkscreen says 49k9: ignore) |
+| 75k | 4x | e.g. mouser # 660-RK73H2ATTD7502F | 1% |
 | **100k** | 4x | e.g. mouser # 279-CPF0805B100KE | **0.1%** |
 | 100k | 8x | e.g. mouser # 660-RK73H2ATTD1003F| 1% (or simply get 12 x 0.1%) |
 
 ### SMD caps (0805) (25V or better):
 | value | #| type | note |
 | --- | ---: | :---: | --- |
-| 18p-22p | 4x | **C0G/NP0** (!) | e.g. mouser # 77-VJ0805A220GXAPBC |
+| 18p-22p | 4x | **C0G/NP0** (!) | e.g. mouser # 77-VJ0805A180GXACBC |
 | 330p-560p | 4x | C0G/NP0 | e.g. mouser # 77-VJ0805A561JXAAC |
 | 100n  | 12x | ceramic | e.g. mouser # 80-C0805C104K5R |
 | 470n  | 3x  | ceramic | e.g. mouser # 77-VJ0805Y474JXJTBC |
