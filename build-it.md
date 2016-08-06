@@ -15,16 +15,22 @@
 
 #### component overlay:
 
+- [rev.2e](https://c1.staticflickr.com/9/8717/28183612163_3f82e0ba23_k.jpg) (red pcbs)
 - [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcbs)
 - [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcbs)
 
 #### notes:
 
-- 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. (10n will be ok, too; but use something smaller, if you have). no special precautions required otherwise. **make sure though to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **"Q"** is where the four NPN transistors go. 
+- **make sure though to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but 75k resistors. 
+- NB: versions prior to 2e: 
+
+  - 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. (10n will be ok, too; but use something smaller, if you have). no special precautions required otherwise. 
+
+  - 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **"Q"** is where the four NPN transistors go. 
+
+  - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but 75k resistors. 
 
 # populate the board.
  
@@ -38,7 +44,7 @@
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
-- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n.
+- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (fixed in 2e)
 - (and don't forget the ADP150 and passives on the **top side** of the board!)
 
 ### ... followed by the through-hole and mechanical parts:
@@ -47,7 +53,7 @@
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
 
-### NB: ... jumpers
+### NB: ... jumpers 
 
 ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
