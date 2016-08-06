@@ -2,12 +2,12 @@
 
 #### bill of materials (BOM)
 
-- see [here](https://github.com/mxmxmx/O_C/wiki/bom_2d) (2d) (red pcbs)
+- see [here](https://github.com/mxmxmx/O_C/wiki/bom_2d) (2d, 2e) (red pcbs)
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2c) (2c) (yellow pcbs)
 
 #### schematic:
 
-- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2d_schematic.pdf) (2d) (red pcbs)
+- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) (2e) (red pcbs)
 
 #### board revision change log: 
 
