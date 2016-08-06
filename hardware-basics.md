@@ -35,7 +35,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
       <img src="https://c2.staticflickr.com/4/3751/19361616220_a54178d320_c.jpg" width="75%">.
 
-- there's a trimpot per channel (2k) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4), though it is recommended to simply use **24k9** 0.1% resistors instead (see [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
+- versions prior to 2e: there's a trimpot per channel (2k) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4): ignore those, and simply use **24k9** 0.1% resistors instead (see [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
 
 - Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration. if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
