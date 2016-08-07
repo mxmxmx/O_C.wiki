@@ -15,7 +15,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 - scope screenshot (from ASR mode):  blue - trigger input; yellow - DAC channel #1 output; grid is 500us.
 
-- the 8-pin header (OLED header) brings out MISO (Teensy pin #12), too, so with some hardware hacking other/any SPI device(s) might be used (ie other than the OLED): ADCs, port expanders etc; as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as a SPI slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+- the 8-pin header (OLED header) brings out MISO (Teensy pin #12), which isn't needed for the display and DAC; in theory though, any other/any SPI device(s) might thus be attached instead (ie other than the OLED): ADCs, port expanders, etc., as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as a SPI slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
 
 - the original firmware implemented a quantizing ASR; other possible uses would include: 
 
@@ -31,13 +31,13 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 ###output: 
 
-- non-inverting op amp, - 4x gain and bias (Vref = 2.5v):
+- non-inverting op amp, - 4x gain and offset (V_bias = 1.25v):
 
       <img src="https://c1.staticflickr.com/9/8631/28192735124_a3b27861b8_b.jpg" width="75%">.
 
 - versions **prior** to 2e: there's a trimpot per channel (labelled `2k`) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4): ignore those, and simply use **24k9** 0.1% resistors instead (details [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
 
-- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration. if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
+- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration (`V_out = - 4 * V_in + 5 * V_bias`). if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
    <img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="40%">.
 
@@ -53,8 +53,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 - the offset is ~ 6/9 of the ADC range (3.3v) or ~2.2v, so the inputs will match the DAC output range (-3v/6v).
 - (so, alternatively, a LM1010-10 (AREF = -10v) and 150k resistors could be used instead: 
     `-(33k/75k * -5v) = -(33k/150k * -10v)`. 
-- note: the silkscreen (wrongly) says `49k9` where is should say `75k`.
-
+- note: the silkscreen (wrongly) says `49k9` where is should say `75k`. (fixed in 2e)
 
 ###digital inputs: 
 
