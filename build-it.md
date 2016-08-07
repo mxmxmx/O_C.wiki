@@ -7,7 +7,7 @@
 
 #### schematic:
 
-- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) (2e) (red pcbs)
+- see [here](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) (2e) (2d, 2c is basically identical)
 
 #### board revision change log: 
 
