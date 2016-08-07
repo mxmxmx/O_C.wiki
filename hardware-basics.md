@@ -35,14 +35,17 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
       <img src="https://c1.staticflickr.com/9/8631/28192735124_a3b27861b8_b.jpg" width="75%">.
 
-- versions **prior** to 2e: there's a trimpot per channel (labelled `2k`) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4): ignore those, and simply use **24k9** 0.1% resistors instead (details [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
+- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration: 
 
-- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration (`V_out = - 4 * V_in + 5 * V_bias`). if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
+  `V_out = - 4 * V_in + 5 * V_bias` 
+
+- if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
    <img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="40%">.
 
 - you can shift up (or down) the output range by changing the divider.
 
+- versions **prior** to 2e: there's a trimpot per channel (labelled `2k`) in series with a 24k input resistor (to adjust the gain, ie 100/25 = 4): ignore those, and simply use **24k9** 0.1% resistors instead (details [here](https://github.com/mxmxmx/O_C/wiki/build-it#nb--jumpers)).
 
 ###CV inputs: 
 
