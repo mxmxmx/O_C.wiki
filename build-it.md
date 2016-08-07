@@ -89,7 +89,7 @@
 
 - if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
 
- ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
+![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
 ### finally. prepare the teensy. 
 
