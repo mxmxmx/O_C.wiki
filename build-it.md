@@ -22,9 +22,9 @@
 #### notes:
 
 
-- **make sure though to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
+- **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
-- NB: versions prior to 2e: 
+- NB: versions **prior** to 2e: 
 
   - 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. (10n will be ok, too; but use something smaller, if you have). no special precautions required otherwise. 
 
