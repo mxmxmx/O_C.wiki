@@ -55,7 +55,7 @@
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
 
-### NB: ... jumpers
+### NB: ... jumpers (2d and earlier):
 
 ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
