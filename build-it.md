@@ -75,6 +75,8 @@
 
   ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
+- keep in mind the shaft length is finite, so the preferred solution will somewhat depend on choice of encoder and panel thickness.
+
 ### OLED: 
 
 - the OLED (7 pins) goes between pin 1 (ground) and the `^` mark: **ignore the right-most signal** (pin 8), that's DIN/MISO, which isn't needed for the display. 
