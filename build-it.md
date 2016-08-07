@@ -32,7 +32,7 @@
 
   - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but 75k resistors. 
 
-# populate the board.
+# populating the board:
  
 ### typically, you'd do the ICs first:
 
