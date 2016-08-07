@@ -44,7 +44,7 @@
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
-- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (fixed in 2e)
+- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (silkscreen fixed in 2e)
 - (and don't forget the ADP150 and passives on the **top side** of the board!)
 
 ### ... followed by the through-hole and mechanical parts:
@@ -53,7 +53,7 @@
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
 
-### NB: ... jumpers 
+### NB: ... jumpers
 
 ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
@@ -71,9 +71,9 @@
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- or b), just snip off the lugs; in that case, you'll need a bunch of washers and/or an additional spacer, so that things line up nicely -- see the upper build below: 
+- or b), just snip off the lugs; in that case, you'll need a bunch of washers so that things line up nicely: 
 
-  ![](https://c1.staticflickr.com/9/8844/27850523143_dc8a704b29_b.jpg)
+  ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - top: encoder lugs snipped off; bottom: encoder soldered to top side.
 
