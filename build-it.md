@@ -26,7 +26,7 @@
 
 - NB: versions **prior** to 2e: 
 
-  - 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. (10n will be ok, too; but use something smaller, if you have). no special precautions required otherwise. 
+  - 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. no special precautions required otherwise. 
 
   - 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **`Q`** is where the four NPN transistors go. 
 
