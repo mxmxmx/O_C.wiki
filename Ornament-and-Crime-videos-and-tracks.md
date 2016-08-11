@@ -58,7 +58,7 @@ Short Instagram clip of an O&C patch using the _CopierMaschine_ by matos/oldmanr
 
 [https://instagram.com/p/BIn0_3fgI6k/](https://instagram.com/p/BIn0_3fgI6k/)
 
-Sinamsis using a O&C with a gorgeously calligraphed cellulose panel to channel [The Residents](https://en.wikipedia.org/wiki/The_Residents) in three videoed patch tracks:
+Dimitrios Novas Sismanis using a O&C with a gorgeously calligraphed cellulose panel to channel [The Residents](https://en.wikipedia.org/wiki/The_Residents) in three videoed patch tracks:
 
 [![Alt text](https://img.youtube.com/vi/Nw7va2OwmUo/0.jpg)](https://www.youtube.com/watch?v=Nw7va2OwmUo)
 
