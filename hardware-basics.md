@@ -55,7 +55,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
   `V_out = - 4 * V_dac + 5 * V_bias` 
 
-- if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v. should you prefer a fully positive output range (0v-9v), a voltage divider formed from 56k/15k should do the job: V_bias ~ 1.972v. (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
+- if you'd prefer a **different range**, you'll have to change the bias voltage, or the divider, for that matter. for instance, changing the input resistor (see below: the yellow one) to 22k results in Vbias = 1.703v (= 47/(47+22)*2.5v). the resulting range will be more like -1.5v to 8.5v, or -1v to 8v. should you prefer a fully positive output range (0v-9v), a voltage divider formed from 47k and 15k should do the job: V_bias ~ 1.896v. (the calibration procedure won't know, of course, and not reflect those shifted ranges; it can still be used or if that's confusing, you'd just have to hack the displayed values. easy.).
 
    <img src="https://c1.staticflickr.com/1/679/23174597339_866f04521d_o.png" width="40%">.
 
