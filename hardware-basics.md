@@ -43,7 +43,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 ============================================================================================
 
 ##disclaimer:
-- i drew the schematic **by hand** (which is to say, in pcb-view); the [schematic (rev 2e)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) is entirely **post-hoc**, though it should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting. here's the basics, more verbose (this pertains to 2d, 2e boards):
+- i drew the circuit **by hand** (which is to say, in pcb-view); the [schematic (rev 2e)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) is entirely **post-hoc**, though it should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting. here's the basics, more verbose (this pertains to 2d, 2e boards):
 
 ###output: 
 
