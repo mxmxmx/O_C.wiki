@@ -1,5 +1,20 @@
 #hardware basics
 
+##in brief:
+
+- [Teensy 3.1 / 3.2 dev board](https://www.pjrc.com/teensy/) (Freescale MK20DX256 / 32-bit ARM Cortex M4).
+- 4x precision CV outputs, 16-bit (TI DAC8565), output range: -3v / +6v, "in-the-loop" compensated, for best DC accuracy, with 9 calibration points at -3v to +6V per channel settable in firmware to ensure excellent linearity (+/- 1mV accuracy across a 9 octave pitch CV range is achievable). 
+- 4x CV inputs, -3.5v / +6.5v, 12bit, 100k input impedance.
+- 4x trigger/gate inputs, threshold ~ 2.5v, 100k input impedance.
+- two rotary encoders, with built-in push switches.
+- two push buttons.
+- 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip - see the [build instructions]((https://github.com/mxmxmx/O_C/wiki/hardware-basics))).
+- trigger-to-quantised-output latency < 100 microseconds
+- apps use a 16.7kHz internal timer (CPU overclocked to 120MHz), therefore the DAC update (sample) rate is 16.7kHz on each of the 4 channels. ADCs are also read at 16.7kHz but in many of the "apps" running on O+C, 16 values are averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. Digital (gate/trigger) inputs are read at 16.7 KHz - this ensures very low latency.
+- +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
+
+##more verbose:
+
 - **o_C** is a fairly straightforward DAC breakout board for the (Arduino-compatible) **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
 somewhat like a pimped-up "ardcore", though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) and note re SPI below). 
 
