@@ -5,7 +5,7 @@
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2d) (2d, 2e) (red pcbs)
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2c) (2c) (yellow pcbs)
 
-### shopping:
+#### shopping:
 - for your convenience, here's a mouser [cart](https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=d2683e5a97) (2d, 2e). note: this has 20mm D-shaft encoders and includes the teensy 3.2 (which can be had cheaper at oshpark); it doesn't include the 2x14 header/sockets, thonkiconn jacks, and the OLED display. 
 
 #### schematic:
