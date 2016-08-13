@@ -3,7 +3,7 @@
 ##in brief:
 
 - [Teensy 3.1 / 3.2 dev board](https://www.pjrc.com/teensy/) (Freescale MK20DX256 / 32-bit ARM Cortex M4).
-- 4x precision CV outputs, 16-bit (TI [DAC8565]((http://www.ti.com/lit/ds/symlink/dac8565.pdf))). 
+- 4x precision CV outputs, 16-bit (TI [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf)). 
 - output range: -3v / +6v, "in-the-loop" compensated, for best DC accuracy (+ 9 calibration points per channel, settable in firmware); +/- 0.2mV accuracy across a 9 octave pitch CV range is achievable.
 - 4x CV inputs, -3.5v / +6.5v, 12bit, 100k input impedance.
 - 4x trigger/gate inputs, threshold ~ 2.5v, 100k input impedance.
