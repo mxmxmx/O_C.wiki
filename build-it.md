@@ -115,7 +115,7 @@
 
 - if things don't work out as expected/intended, here's a few things that you might want to check:
 
-    - if you've used a panel made from conducting material (e.g. aluminium), does the OLED touch the panel? (it shouldn't)
+    - if you've used a panel made from conducting material (e.g. aluminium), do the OLED pins touch the panel? (they shouldn't)
     - op amps oriented correctly? (check the component overlay linked above and see pic below*)
     - any solder bridges? (reflow tricky parts, just to make sure)
     - forgot to solder the components on the top side of the board (ADP150 etc)?
