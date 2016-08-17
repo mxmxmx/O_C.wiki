@@ -102,6 +102,10 @@
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
+- and solder the pin headers, which look like so:
+
+![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
+
 ### done.
 
 
