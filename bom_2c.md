@@ -69,7 +69,7 @@
 | 3mm spacer | 1x | ∅ 3M, 10mm | - |  
 
 - (†)  rotary encoder w/ switch: for instance: mouser # 652-PEC11R-4215F-S24 (15 mm, 'D' shaft); 652-PEC11R-4215K-S24 (15 mm shaft, knurled); 652-PEC11R-4220F-S24 (20 mm, 'D'), 652-PEC11R-4220K-S24 (20 mm, knurled), etc).
-- (††) best to **use "machined pin" ones** (also called "round" or "precision"): the pcb holes are small.
+- (††) best to **use "machined pin" ones** (also called "round" or "precision"): the pcb holes are small. Or these sockets from RS-Online are a good alternative and will accept standard square-pin 0.1 inch pitch headers:  http://au.rs-online.com/web/p/products/2304893/?sra=p&r=t 
 - (†††) much cheaper is [sos](http://www.soselectronic.com/?str=371&artnum=102165&name=mec-5gth935).
 
 
