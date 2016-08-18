@@ -57,6 +57,8 @@
 ![](https://c2.staticflickr.com/8/7312/27238854354_87399a09ed_k.jpg)
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
+- note: 2x14 sockets w/ **round** pins (as pictured): because the PCB holes are **small** and won't fit most standard (square) sockets.
+- 1x7 (or 1x8) socket for the OLED: standard square holes, but **low profile**: see the note on OLEDs below.
 
 ### NB: ... jumpers (2d and earlier):
 
