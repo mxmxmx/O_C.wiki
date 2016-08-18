@@ -6,7 +6,7 @@
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2c) (2c) (yellow pcbs)
 
 #### shopping:
-- for your convenience, here's a mouser [cart](https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=d2683e5a97) (2d, 2e). note: this has 20mm D-shaft encoders and includes the teensy 3.2 (which can be had cheaper at [oshpark](http://store.oshpark.com/products/teensy-3-1)); it doesn't include the 2x14 [header](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572)/[sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399), [thonkiconn](https://www.thonk.co.uk/shop/3-5mm-jacks/) jacks, and the OLED display. 
+- for your convenience, here's a mouser [cart](https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=d2683e5a97) (2d, 2e). note: this has 20mm D-shaft encoders and includes the teensy 3.2 (which can be had cheaper at [oshpark](http://store.oshpark.com/products/teensy-3-1)); it doesn't include the 2x14 [header](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572)/[sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399), [thonkiconn](https://www.thonk.co.uk/shop/3-5mm-jacks/) jacks, and the OLED display. and knobs: options include [sifam](https://www.thonk.co.uk/shop/intellijel-style-knobs/) (w/ "encoder caps"), [rogan](https://www.thonk.co.uk/shop/make-noise-mutable-style-knobs/), and [cliff K85](https://www.google.com/search?q=CL17094) (+ suitable cap).
 
 #### schematic:
 
