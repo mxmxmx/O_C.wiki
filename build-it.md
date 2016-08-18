@@ -6,7 +6,7 @@
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2c) (2c) (yellow pcbs)
 
 #### shopping:
-- for your convenience, here's a mouser [cart](https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=d2683e5a97) (2d, 2e). note: this has 20mm D-shaft encoders and includes the teensy 3.2 (which can be had cheaper at oshpark); it doesn't include the 2x14 header/sockets, thonkiconn jacks, and the OLED display. 
+- for your convenience, here's a mouser [cart](https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=d2683e5a97) (2d, 2e). note: this has 20mm D-shaft encoders and includes the teensy 3.2 (which can be had cheaper at oshpark); it doesn't include the 2x14 [header](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572)/[sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399), thonkiconn jacks, and the OLED display. 
 
 #### schematic:
 
@@ -57,8 +57,8 @@
 ![](https://c2.staticflickr.com/8/7312/27238854354_87399a09ed_k.jpg)
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
-- note: 2x14 sockets w/ **round** pins (as pictured): because the PCB holes are **small** and won't fit most standard (square) sockets.
-- 1x7 (or 1x8) socket for the OLED: standard square holes, but **low profile**: see the note on OLEDs below.
+- note: 2x14 sockets w/ **round** pins (as pictured): because the PCB holes are **small**.
+- 1x7 (or 1x8) socket for the OLED: standard **square** holes, but **low profile**: see the note re: OLEDs below.
 
 ### NB: ... jumpers (2d and earlier):
 
