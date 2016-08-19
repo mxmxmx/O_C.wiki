@@ -62,7 +62,7 @@
 
 ![](https://c1.staticflickr.com/9/8521/29004348081_ebb0248e82_h.jpg)
 
-- use either a 7 or 8 pin header, the OLED goes between the square pin and the one marked with `^` (pin 7); the rightmost signal is pin 12/MISO which is unused.
+- use either a 7 or 8 pin header, the OLED goes between the square pin (pin 1) and the one marked with `^` (pin 7); the rightmost signal (pin 8 =  teensy pin 12) is unused.
 
 ### NB: ... jumpers (2d and earlier):
 
