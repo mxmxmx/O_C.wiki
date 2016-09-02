@@ -1,6 +1,6 @@
 # Licensing provisions
 
-The following licensing provisions apply the the Ornament + Crime hardware design, the Ornaments + Crimes firmware and its source code, and to the associated documentation for both the hardware and the firmware.
+The following licensing provisions apply to the Ornament + Crime hardware design, the Ornaments + Crimes firmware and its source code, and to the associated documentation for both the hardware and the firmware.
 
 ## PCB files
 
