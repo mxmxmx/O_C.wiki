@@ -29,4 +29,4 @@ For anyone wishing to use or adapt O+C code in other products or modules, you ar
 
 ## Documentation
 
-The O+C build guides and the firmware manual are all licensed under the 
+The O+C build guides and the firmware manual are all licensed under the [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/) license. Please observe the provisions of this license if you copy or re-use the documentation.
