@@ -14,6 +14,7 @@ The Ornaments + Crimes firmware bundle comprises all the source code contained i
 
 * https://github.com/mxmxmx/O_C/
 * https://github.com/patrickdowling/O_C/
+* https://github.com/timchurches/O_C/
 
 Most of the individual source code files in the O_C firmware bundle (repository) have MIT license headers, and the copyright holders for them are shown in that header. A few files lack such headers, in which case, the files are copyright M.Stadler and P. Dowling, 2015, 2016, and should be considered to have an MIT license attached to them.
 
