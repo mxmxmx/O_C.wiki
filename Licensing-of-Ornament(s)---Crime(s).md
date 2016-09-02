@@ -1,10 +1,10 @@
 # Licensing provisions
 
-The following licensing provisions apply to the Ornament + Crime hardware design, the Ornaments + Crimes firmware and its source code, and to the associated documentation for both the hardware and the firmware.
+The following licensing provisions apply to the Ornament + Crime (O+C) hardware design, the Ornaments + Crimes firmware and its source code bundle (repository), and to the associated documentation for both the hardware and the firmware and its source code.
 
 ## PCB files
 
-The Gerber files for the PCB are copyright M. Stadler and are released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0) license. 
+The Gerber files for the various versions of the O+C PCBs are copyright M. Stadler and are released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0) license. 
 
 Anyone wishing to build O + C modules using PCBs produced from the PCB files is welcome to do so. If you are making copies of the PCBs for personal use or on behalf of a small group of people, there are no other considerations - please proceed. If you are making copies of the PCBs for commercial sale or as part of a large group-buy, please consult the _Considerations for licensees_ section of [this Creative Commons document](https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensees) and note the request to comply with non-binding licensor preferences. For the Ornament + Crime PCB files, the licensor (M. Stadler) requests that anyone intending to undertake a large-scale (say, 20 or more) group-buy purchase of O+C PCBs or anyone intending to offer them for sale on a commercial basis informs him of such intentions via email.
 
