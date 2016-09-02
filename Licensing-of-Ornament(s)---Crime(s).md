@@ -1,0 +1,32 @@
+# Licensing provisions
+
+The following licensing provisions apply the the Ornament + Crime hardware design, the Ornaments + Crimes firmware and its source code, and to the associated documentation for both the hardware and the firmware.
+
+## PCB files
+
+The Gerber files for the PCB are copyright M. Stadler and are released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0) license. 
+
+Anyone wishing to build O + C modules using PCBs produced from the PCB files is welcome to do so. If you are making copies of the PCBs for personal use or on behalf of a small group of people, there are no other considerations - please proceed. If you are making copies of the PCBs for commercial sale or as part of a large group-buy, please consult the _Considerations for licensees_ section of [this Creative Commons document](https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensees) and note the request to comply with non-binding licensor preferences. For the Ornament + Crime PCB files, the licensor (M. Stadler) requests that anyone intending to undertake a large-scale (say, 20 or more) group-buy purchase of O+C PCBs or anyone intending to offer them for sale on a commercial basis informs him of such intentions via email.
+
+## Ornaments + Crimes (the firmware bundle for the Ornament + Crime hardware module)
+
+The Ornaments + Crimes firmware bundle comprises all the source code contained in the O_C GitHub repositories at the following URLs, and any clones or copies of those repositories: 
+
+* https://github.com/mxmxmx/O_C/
+* https://github.com/patrickdowling/O_C/
+
+Most of the individual source code files in the O_C firmware bundle (repository) have MIT license headers, and the copyright holders for them are shown in that header. A few files lack such headers, in which case, the files are copyright M.Stadler and P. Dowling, 2015, 2016, and should be considered to have an MIT license attached to them.
+
+Some of the source code files have been written by third parties, and the relevant copyrights are shown in the license headers in those files. In particular, quite a few of the files are copyright O. Gillet 2013-2015, or are copyright P.  Stoffregen (PJRC.COM LLC) 2012-2016, and have been released by their authors under an MIT license which permits their re-use and adaption in the O_C firmware.
+
+However, at least one source code file used in the O_C firmware bundle is licensed under the GNU Public License v3.0 (GPL3) - see [drivers/SH1106_128x64_driver.cpp](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/drivers/SH1106_128x64_driver.cpp). Due to the "copyleft" provisions of the GPL3 license, the necessary inclusion of this file in the O_C firmware bundle means that **all** the source code contained in the O_C firmware bundle (i.e. in the O_C repositories), and any binary files derived from it, are all  subject to the provisions of the GPLv3 license, due to the well-known "viral" properties of that license. Note that this only applies to the source code contained in the O_C bundle (and copies and clones thereof) used to create the O+C firmware binaries. Copies of third party code obtained from other sources are not subject to the GPLv3 provisions. 
+
+For end-users of the O+C module, this has no implications at all: you are free to load and use the firmware in your O+C modules. You are also free to modify the code as you see fit, provided that if you distribute that code to others, you must do so under the terms of the GPLv3 i.e. the source code must be made available. 
+
+For anyone wishing to use or adapt O+C code in other products or modules, you are permitted to do so, but **only** if you observe the provisions of the GPLv3, which requires you to make the entire source code for your product or module freely available under the same licensing provisions. If that is not acceptable to you, then you have two options available to you:
+* do not use the O+C code in your module or product
+* contact the O+C copyright holders to discuss alternative licensing arrangements for that code.
+
+## Documentation
+
+The O+C build guides and the firmware manual are all licensed under the 
