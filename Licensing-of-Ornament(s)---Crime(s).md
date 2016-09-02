@@ -24,9 +24,9 @@ However, at least one source code file used in the O_C firmware bundle is licens
 
 For end-users of the O+C module, this has no implications at all: you are free to load and use the firmware in your O+C modules. You are also free to modify the code as you see fit, provided that if you distribute that code to others, you must do so under the terms of the GPLv3 i.e. the source code must be made available. 
 
-For anyone wishing to use or adapt O+C code in other products or modules, you are permitted to do so, but **only** if you observe the provisions of the GPLv3, which requires you to make the entire source code for your product or module freely available under the same licensing provisions. If that is not acceptable to you, then you have two options available to you:
-* do not use the O+C code in your module or product
-* contact the O+C copyright holders to discuss alternative licensing arrangements for that code.
+For anyone wishing to use or adapt O+C code in other products or modules, you are permitted to do so, but **only** if you observe the provisions of the GPLv3, which requires you to make the entire source code for your product or module freely available under the same licensing provisions. If that is not acceptable to you, then there are two options available to you:
+* do not use the O+C code in your module or product; or
+* contact the O+C copyright holders to discuss alternative licensing arrangements for the code you wish to re-use.
 
 ## Documentation
 
