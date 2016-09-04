@@ -1,5 +1,3 @@
-# Licensing provisions
-
 The following licensing provisions apply to the Ornament + Crime (O+C) hardware design, the Ornaments + Crimes firmware and its source code bundle (repository), and to the associated documentation for both the hardware and the firmware and its source code.
 
 ## PCB files
@@ -20,7 +18,17 @@ Most of the individual source code files in the O_C firmware bundle (repository)
 
 Some of the source code files have been written by third parties, and the relevant copyrights are shown in the license headers in those files. In particular, quite a few of the files are copyright O. Gillet 2013-2015, or are copyright P.  Stoffregen (PJRC.COM LLC) 2012-2016, and have been released by their authors under an MIT license which permits their re-use and adaption as part of the O_C firmware bundle.
 
-However, at least one source code file used in the O_C firmware bundle is licensed under the GNU Public License v3.0 (GPL3) - see [drivers/SH1106_128x64_driver.cpp](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/drivers/SH1106_128x64_driver.cpp). Due to the "copyleft" provisions of the GPL3 license, the necessary inclusion of this file in the O_C firmware bundle means that **all** the source code contained in the O_C firmware bundle (i.e. in the O_C repositories), and any binary files derived from it, are all  subject to the provisions of the GPLv3 license, due to the well-known "viral" properties of that license. Note that this only applies to the source code contained in the O_C bundle (and copies and clones thereof) used to create the O+C firmware binaries. Copies of third party code obtained from their original third party sources are not subject to the GPLv3 provisions which apply to the source code in the O_C bundle.
+However, at least one source code file used in the O_C firmware bundle is licensed under the GNU Public License v3.0 (GPL3) - see [drivers/SH1106_128x64_driver.cpp](https://github.com/mxmxmx/O_C/blob/master/software/o_c_REV/drivers/SH1106_128x64_driver.cpp), because it is served from code that was itself released under the GPLv3 license. Due to the "copyleft" provisions of the GPL3 license, the necessary inclusion of this file in the O_C firmware bundle means that **all** the source code contained in the O_C firmware bundle (i.e. in the O_C repositories), and any binary files derived from it, are all implicitly subject to the provisions of the GPLv3 license. Note that this only applies to the source code contained in the O_C bundle (and copies and clones thereof) used to create the O+C firmware binaries. Copies of third-party code obtained from their original third-party sources (e.g. source code from Olivier Gillet's GitHub repository for the Mutable Instruments modules) are not subject to the GPLv3 provisions which apply to that source code as used and adapted in the O_C bundle.
+
+### Implications of the MIT and GPLv3 licenses
+
+For DIY makers and end users of the O&C module, these licensing arrangements do not impose any additional burden or duties on you: you are free to build the module, use it, modify the firmware, and sell modules to others. If you sell modules to others (which means you are providing a copy of the firmware), please make sure the buyer is aware of this documentation here on GitHub - that will be sufficient to satisfy the following clause in the MIT license:
+
+> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+For third-party module manufacturers wishing to re-use O+C code, which the licenses permit you to do, there are some additional considerations:
+* the GPLv3 license requires you to release under the GPLv3 license all the source code for any module in which you use GPLv3 O+C code
+* the MIT license requires you to include the various copyright notices in the O+C source code headers and the MIT license permission notice in all copies or substantial portions of the Software. The "Software" includes any binaries compiled from code which includes any O+C source code i.e. the firmware flashed to module MPUs. Therefore, these copyright assertions and permission notices must be included in any manual or other documentation for your module, including printed documentation provided with the module. 
 
 ## Documentation
 
