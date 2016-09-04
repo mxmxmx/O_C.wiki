@@ -26,7 +26,7 @@ For information about the O+C module **hardware**, including DIY build details, 
 ### Appendices
  - [CHANGELOG](#changelog)
  - [credits, thanks, acknowledgements, and sources of inspiration](#credits-thanks-acknowledgements-and-sources-of-inspiration)
- - [Licensing of PCB design files and of firmware and its source code](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s))
+ - [licensing of PCB design files and of firmware and its source code](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s))
  - [known issues and things to be checked and improved](#known-issues-and-things-to-be-checked-or-improved)
  - [implementation notes](Implementation-Notes) regarding the Ornament + Crime module hardware and the Ornaments & Crimes firmware
  - the [poem-mascot](https://web.cs.dal.ca/~johnston/poetry/pitmonster.html) for this module and its firmware
