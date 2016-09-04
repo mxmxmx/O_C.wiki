@@ -27,7 +27,7 @@ For DIY makers and end users of the O&C module, these licensing arrangements do 
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 For third-party module manufacturers wishing to re-use O+C code in your products, the licenses permit you to do so, but they also impose some additional duties on you:
-* the GPLv3 license requires you to release, also under the GPLv3 license, all the source code for any module in which you use GPLv3 O+C code
+* the GPLv3 license requires you to release, also under the GPLv3 or some other compatible open-source license, all the source code for any module in which you have used GPLv3-licensed O+C code
 * the MIT license requires you to include the various copyright notices in the O+C source code headers and the MIT license permission notice in all copies or substantial portions of "the Software". The "Software" includes any binaries compiled from code which includes any O+C source code i.e. the firmware flashed to module MPUs. Therefore, these copyright assertions and permission notices must be included in any manual or other documentation for your module, including printed documentation provided with the module. 
 
 If you feel that you cannot comply with these licensing requirements, then please do not re-use O+C code in your products.
