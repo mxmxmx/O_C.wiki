@@ -114,6 +114,11 @@
 
 ### done.
 
+----------
+
+### An illustrated log of the build process
+
+A comprehensively documented build log has kindly been contributed by justin3am, and is [available on the KVR forum](https://www.kvraudio.com/forum/viewtopic.php?p=6557958#p6557958). 
 
 ----------
 
