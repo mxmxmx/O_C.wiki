@@ -114,6 +114,8 @@
 
 ### done.
 
+![](https://c1.staticflickr.com/9/8016/29538793842_6a1f8160bd_c.jpg)
+
 ----------
 
 ### an illustrated log of the build process
