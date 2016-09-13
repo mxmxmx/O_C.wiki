@@ -74,17 +74,17 @@
 
 - the jacks **share the ground pad**, _facing_ each other:
 
-  ![](https://c2.staticflickr.com/2/1608/24704249576_c4cff539ee_b.jpg)
+![](https://c1.staticflickr.com/9/8172/29614771526_2c62a90864_c.jpg)
 
 ### encoders: 
 
 - if using the Bourns ones, their lugs are **too wide**. don't try to push them into the holes! you either have to **a)** solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
 
-  ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
+![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
 - **or b)**, just snip off the lugs; in that case, you'll need a bunch of washers so that things line up nicely: 
 
-  ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
+![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - keep in mind the threaded part is finite, so the preferred solution will somewhat depend on choice of encoder and panel thickness.
 
