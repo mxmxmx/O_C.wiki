@@ -102,6 +102,14 @@
 
 ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
+### spacer:
+
+- the spacer (10mm, ⌀ 3M) goes right next to the tactile buttons:
+
+ ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
+
+- (in the picture, i cheated, because i ran out of 10mm spacers; but you get the idea).
+
 ### finally. prepare the teensy. 
 
 - you have to **cut one trace**:
