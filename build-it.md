@@ -106,9 +106,7 @@
 
 - the spacer (10mm, ⌀ 3M) goes right next to the tactile buttons:
 
- ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
-
-- (in the picture, i cheated, because i ran out of 10mm spacers; but you get the idea).
+ ![](https://c1.staticflickr.com/9/8640/29045338993_1742d4cff3_c.jpg)
 
 ### finally. prepare the teensy. 
 
