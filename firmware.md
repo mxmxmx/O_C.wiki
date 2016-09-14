@@ -34,7 +34,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 ### step 1): get the IDE
 
-- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.28/1.29, respectively). 
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.30, respectively). 
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
