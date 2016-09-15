@@ -32,7 +32,7 @@ For information about the O+C module **hardware**, including DIY build details, 
  - [known issues and things to be checked and improved](#known-issues-and-things-to-be-checked-or-improved)
  - [implementation notes](Implementation-Notes) regarding the Ornament + Crime module hardware and the Ornaments & Crimes firmware
  - the [poem-mascot](https://web.cs.dal.ca/~johnston/poetry/pitmonster.html) for this module and its firmware
- - Gedanken Affe, the [organism-mascot](https://scontent-sjc2-1.xx.fbcdn.net/v/t1.0-9/14344712_10211125934092188_7011003688783017761_n.jpg?oh=a17a4d1ac1978fda1f65c558e62069df&oe=587D09E8)
+ - Gedanken Affe, the [organism-mascot](https://scontent-sjc2-1.xx.fbcdn.net/v/t1.0-9/14344712_10211125934092188_7011003688783017761_n.jpg?oh=a17a4d1ac1978fda1f65c558e62069df&oe=587D09E8) for this module and its firmware
 
 ## Startup
 
