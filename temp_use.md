@@ -51,8 +51,9 @@ dual quantized sequencer
 |`--> edit `| edit sequence |
 |`playmode`| chain sequences, and/or advance by trigger |
 |`mult/div`| clock multiplier / divider |
-|`pulse-width` | pulse-width of triggers at C/D outputs |
-| `mode` | aux channel output: gate, copy (CV output of main channel) |
+| `mode` | aux channel output: gate, copy |
+|`--> pulsewidth` | pulse-width of triggers at C/D outputs (gate mode) |
+|`--> aux +/0` |  offset at C/D outputs (in octaves) (copy mode) |
 | `reset/mute` | select reset/mute source (mute being more like 'pause') |
 | `clock src` | choose channel clock source (TR1 or TR3) |
 
