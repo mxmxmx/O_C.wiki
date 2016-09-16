@@ -1,4 +1,4 @@
-## dual sequence
+## dual sequencer
 
 dual quantized sequencer
 
@@ -45,14 +45,14 @@ dual quantized sequencer
 ### Available settings (per-channel)
 |Setting | Meaning |
 |---|---|
-|`scale`| current scale|
+|`scale`| current scale |  
 |`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
 |`sequence #` | select sequence #1 - #4|
 |`--> edit `| edit sequence |
 |`playmode`| chain sequences, and/or advance by trigger |
 |`mult/div`| clock multiplier / divider |
 |`pulse-width` | pulse-width of triggers at C/D outputs |
-| `mode` | gate, ... |
+| `mode` | aux channel output: gate, copy (CV output of main channel) |
 | `reset/mute` | select reset/mute source (mute being more like 'pause') |
 | `clock src` | choose channel clock source (TR1 or TR3) |
 
