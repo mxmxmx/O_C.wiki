@@ -22,7 +22,7 @@ dual quantized sequencer
 |Control|Function|
 |---|---|
 |Left encoder (turn)| select channel |
-|Left encoder (press)| sync channels (reset)|
+|Left encoder (press)| re-sync channels (reset)|
 |Right encoder (turn)| Navigation mode: move up and down through the menu items. Edit mode: increase or decrease the value being edited |
 |Right encoder (press)| Toggle between menu navigation (selection) mode and value editing mode |
 |Right encoder (long press)| app selection menu|
