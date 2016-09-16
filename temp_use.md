@@ -35,13 +35,14 @@ dual quantized sequencer
 |---|---|
 |Left encoder (turn)| select step |
 |Left encoder (press)| activate/de-active step |
-|Right encoder (turn)| adjust pitch in semitones; hold left encoder to fine-tune; adjust sequence length |
+|Left encoder (long press)| **copy** pattern |
+|Right encoder (turn)| adjust pitch in semitones; **hold left encoder** while turning to fine-tune; adjust sequence length by pointing the cursor to the far right, then turn |
 |Right encoder (press)| exit editor |
 |Right encoder (long press)| app selection menu |
 |Up button| go to next sequence |
 |Down button| go to previous sequence |
 |Up button long press | screensaver |
-|Down button long press | clear sequence |
+|Down button long press | **paste** sequence |
 
 ### Available settings (per-channel)
 |Setting | Meaning |
