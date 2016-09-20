@@ -45,6 +45,8 @@
 
 ![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
 
+- that's also where the 0.1% resistors should go; the `100k` (0.1%) ones are the ones in parallel to `24k9`.
+
 ### ... followed by the passives:
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
