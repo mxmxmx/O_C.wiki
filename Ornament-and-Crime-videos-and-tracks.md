@@ -78,6 +78,10 @@ A nice demonstration of the quantised built-in Turing Machines in the _Quanterma
 
 [![Alt text](https://img.youtube.com/vi/igiLc85H33M/0.jpg)](https://www.youtube.com/watch?v=igiLc85H33M)
 
+A feedback patch using the _Quantermain_ quantiser, by _timoka_:
+
+[![Alt text](https://img.youtube.com/vi/PgynKs0aGA4/0.jpg)](https://www.youtube.com/watch?v=PgynKs0aGA4)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
