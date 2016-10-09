@@ -84,6 +84,10 @@ A feedback patch using the _Quantermain_ quantiser, by _timoka_:
 
 [![Alt text](https://img.youtube.com/vi/PgynKs0aGA4/0.jpg)](https://www.youtube.com/watch?v=PgynKs0aGA4)
 
+A patch using two O&Cs by Oren Levy:
+
+[![Alt text](https://img.youtube.com/vi/5Qg265seiSY/0.jpg)](https://www.youtube.com/watch?v=5Qg265seiSY)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
