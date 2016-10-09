@@ -20,7 +20,6 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 
 [![Alt text](https://img.youtube.com/vi/MhUjti1WZwo/0.jpg)](https://www.youtube.com/watch?v=MhUjti1WZwo)
 
-[![Alt text](https://img.youtube.com/vi/pg-ERqB_-YQ/0.jpg)](https://www.youtube.com/watch?v=pg-ERqB_-YQ)
 ### Other videos
 
 Some rather less professional videos by Tim Churches...
@@ -42,6 +41,8 @@ Some rather less professional videos by Tim Churches...
 [![Alt text](https://img.youtube.com/vi/S5hLcSRJEbc/0.jpg)](https://www.youtube.com/watch?v=S5hLcSRJEbc)
 
 [![Alt text](https://img.youtube.com/vi/_dXWHvkVkaw/0.jpg)](https://www.youtube.com/watch?v=_dXWHvkVkaw)
+
+[![Alt text](https://img.youtube.com/vi/pg-ERqB_-YQ/0.jpg)](https://www.youtube.com/watch?v=pg-ERqB_-YQ)
 
 ### Other patch videos
 
