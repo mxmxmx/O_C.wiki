@@ -90,6 +90,10 @@ A patch using two O&Cs by Oren Levy:
 
 [![Alt text](https://img.youtube.com/vi/5Qg265seiSY/0.jpg)](https://www.youtube.com/watch?v=5Qg265seiSY)
 
+O&C plus a thermionic tube out of a MIG 19, by Matrix Modulator:
+
+[![Alt text](https://img.youtube.com/vi/olKypB3gsTc/0.jpg)](https://www.youtube.com/watch?v=olKypB3gsTc)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
