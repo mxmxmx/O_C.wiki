@@ -1,4 +1,6 @@
-# overclock. instructions for teensyduino versions prior to 1.30:
+# overclock. 
+
+###instructions for teensyduino versions prior to 1.30:
 
 
 - overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly.
