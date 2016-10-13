@@ -52,9 +52,10 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 - NB: as of teensyduino 1.30, the option `120 MHz optimized (overclock)` is enabled by default; so the edits to boards.txt described below are no longer necessary.
 
-- now, prepare to **overclock**. (overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly). 
+- instructions for pre 1.30
+  - now, prepare to **overclock**. (overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly). 
 
-- to do so, find the file called **boards.txt**. on OSX, it lives in your Arduino.app folder: 
+  - to do so, find the file called **boards.txt**. on OSX, it lives in your Arduino.app folder: 
 
    `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
 
@@ -68,7 +69,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
     `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
 
-- restart the arduino IDE.
+  - restart the arduino IDE.
 
 ### step 4): clone or download the firmware source code repository to your computer
 - clone from https://github.com/patrickdowling/O_C
