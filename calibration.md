@@ -1,6 +1,6 @@
 # Calibration
 
-- Calibration mode lets you fine-tune the **CV outputs** and **inputs** as well as adjust some basic settings (display offset, encoder direction).
+- Calibration mode lets you fine-tune the **CV outputs** and **inputs** as well as adjust some basic settings (display offset, encoder direction, screensaver timeout period).
 
 - The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
 
