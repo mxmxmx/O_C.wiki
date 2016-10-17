@@ -123,3 +123,11 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 * [Deus ex macchiato](https://soundcloud.com/bennelong-bicyclist/deus-ex-macchiato) - Further experimentation with the Harrington 1200 neo-Riemannian firmware for the Ornament + Crime eurorack synth module. This track was recorded live and is composed entirely in the modular, no MIDI tracks or other pre-scripting on the computer was used. Three Mutable Instruments Braids modules, running Bees-in-the-Trees firmware (with the meta-sequencer in Bees-in-the-Trees used to automatically create the voice changes throughout the track), plus two Mutable Instruments Peaks modules running Dead Man's Catch firmware were used. Mutable Instruments Grids module provides the percussion rhythms and clocks the Harrington 1200. No post-processing except light reverb added.
 
 * [La petite souris](https://soundcloud.com/bennelong-bicyclist/harrington-1200-petite-souris) - the first track ever recorded using the _Harrington 1200_ app in O&C.
+
+## The Art of Sound
+
+* [A nice slowly evolving ambient track using _CopierMaschine_](https://soundcloud.com/the-art-of-sound-1/slow-ambient-oc-copier-test-1)
+
+## _satori
+
+* [Ping Computer I - a chaotic Harrington 1200 track](https://soundcloud.com/_satori/ping-computer-i)
