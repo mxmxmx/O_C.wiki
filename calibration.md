@@ -58,6 +58,12 @@
 
 - Repeat this for the 3V reference point (at this point +3.0000V will be output on channels A to D).
 
+### 4. screensaver timeout period:
+
+- adjust to your liking
+
+### 5. save 
+
 - Finally, **save** the results (by clicking the right encoder). 
 
 - Power-cycle, and you're set.
