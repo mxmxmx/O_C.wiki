@@ -2,7 +2,9 @@
 
 ![welcome](https://c1.staticflickr.com/9/8081/29067972953_84e42ba7ac_k.jpg)
 
-- **Ornaments & Crimes** is a collaborative project by Patrick Dowling (aka pld), mxmxmx and Tim Churches (aka bennelong.bicyclist). It (considerably) extends the original firmware for the Ornament & Crime (O+C) DIY eurorack module, designed by mxmxmx. There is still a **quantising ASR** (analogue shift register) function in Ornaments & Crimes, now named _CopierMaschine_, **but several other "apps" have been added**. These apps are selectable **on-the-fly**, without having to reboot the module or toggle the power. Several of these apps are experimental, or perhaps, quirky, in nature, which is not an accident: O+C makes an ideal platform for (relatively) quickly prototyping of ideas and testing them in the eurorack modular synth context. That said, none of the apps are intended to be just toys, and some provide cutting-edge performance and/or capabilities not currently found in any other eurorack module. 
+- **Ornaments & Crimes** is a collaborative project by Patrick Dowling (aka pld), mxmxmx and Tim Churches (aka bennelong.bicyclist). It (considerably) extends the original firmware for the Ornament & Crime (O+C) DIY eurorack module, designed by mxmxmx. 
+
+- There is still a **quantising ASR** (analogue shift register) function in Ornaments & Crimes, now named _CopierMaschine_, **but several other "apps" have been added**. These apps are selectable **on-the-fly**, without having to reboot the module or toggle the power. Several of these apps are experimental, or perhaps, quirky, in nature, which is not an accident: O+C makes an ideal platform for (relatively) quickly prototyping of ideas and testing them in the eurorack modular synth context. That said, none of the apps are intended to be just toys, and some provide cutting-edge performance and/or capabilities not currently found in any other eurorack module. 
 
 - The O+C module, and the Ornaments & Crimes firmware for it, also break new ground as a **polymorphic module**: a generic set of inputs and outputs are provided, and the textual OLED display is used to permit re-mapping of these inputs and outputs for each app, and in some cases, for each of the four channels within each app. Further refinement of this polymorphic design pattern is planned. Hard-wired, analogue modules are necessarily single-purpose, but the same is not true of digital modules, in the same way that (say) a modern smartphone can be used for a great deal more than just telephony. We believe that a single, somewhat generic module can serve as an adequate platform for many different purposes and functions. The O+C module does not purport to be the paradigmatic pinnacle of polymorphism - in fact, it was originally designed to fulfil just one purpose (= ASR) - but together with the Ornaments & Crimes firmware suite for it, we hope it provides an interesting and useful early step in the evolution of such multi-purpose modules. 
 
@@ -21,11 +23,10 @@
 - [_Viznutcracker, sweet!_](#viznutcracker-sweet) is a quad "byte beat" equation generator, which can be used as an audio source to generate curious but often interesting 8-bit noises and tunes, or which can be clocked by an external source to produce "byte beat" control voltage sequences.
 - [_References_](#references) is a simple utility app that outputs specific reference voltages on each channel to help tune or calibrate VCOs and other modules.
 
-Videos and sound tracks about or which feature Ornaments & Crimes are [listed here](https://github.com/mxmxmx/O_C/wiki/Ornament-and-Crime-videos-and-tracks).
-
 For information about the O+C module **hardware**, including DIY build details, please start [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics).
 
 ### Appendices
+ - [VIDEOS](https://github.com/mxmxmx/O_C/wiki/Ornament-and-Crime-videos-and-tracks).
  - [CHANGELOG](#changelog)
  - [credits, thanks, acknowledgements, and sources of inspiration](#credits-thanks-acknowledgements-and-sources-of-inspiration)
  - [licensing of PCB design files and of firmware and its source code](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s))
@@ -41,14 +42,16 @@ Immediately after power-on, the start-up phase is indicated by a line at the bot
 - hold down the Right encoder: Enter the app selection menu
 
 ## App Selection
-The app selection menu can be reached either when the module is first powered on, as described above, or by depressing the right encoder for two seconds or longer (a long press) during normal use.
+The **app selection menu** can be reached either when the module is first powered on, as described above, or by depressing the right encoder for two seconds or longer (a long press) during normal use.
 
 - Turn the right encoder to select an app
 - Press the right encoder to switch to the selected app
-- Long press the right encoder (>2s) to save the module state and make the selected app the default at the next boot. This also saves all the current settings of all apps.
 - Pressing the Up button (the upper button to the right of the display) while the App Selection screen is displayed toggles encoder acceleration on and off (there is no visual indication of this). Encoder acceleration increases the amount by which values are incremented or decremented on each encoder rotational click when you are rapidly spinning the encoder in value edit mode, rather than advancing it slowly one click at a time. This speeds up sweeping across the full range of values, while still retaining full precision when moving the encoder one step at a time.
 
-The settings are saved permanently in the Teensy EEPROM storage. (The settings storage uses a basic form of wear-levelling. EEPROM memory can only be written to a certain number of times before it becomes unreliable. The EEPROM storage on the Teensy 3.x used in O+C is good for at least 100,000 write cycles, and probably a lot more. Meaning, you are very unlikely to wear out the EEPROM memory in the Teensy processor in your O+C module with normal use.)
+## Save Settings / Module State
+Settings aren't saved automagically. To save the current state/settings, enter the **app selection menu** (see above), then **long press** the right encoder (>2s) **again** to save the module state and make the selected app the default at the next boot. This also saves all the current settings of **all apps**.
+
+- The settings are saved permanently in the Teensy EEPROM storage. (The settings storage uses a basic form of wear-levelling. EEPROM memory can only be written to a certain number of times before it becomes unreliable. The EEPROM storage on the Teensy 3.2 used in O+C is good for at least 100,000 write cycles, and probably a lot more. Meaning, you are very unlikely to wear out the EEPROM memory in the Teensy processor in your O+C module with normal use.)
 
 ## General operation of the apps
 
