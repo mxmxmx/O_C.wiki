@@ -55,7 +55,7 @@ Settings aren't saved automagically. To save the current state/settings, enter t
 
 ## General operation of the apps
 
-Each app has two display pages, a settings mode and a "screensaver" mode. The apps drop into screensaver mode after a short period of inactivity (that is, if no settings have been changed over the last short while); the timeout period can be set in the [calibration menu](https://github.com/mxmxmx/O_C/wiki/calibration#4-screensaver-timeout-period). Alternatively, **long press** (> ~ 1.5 sec) the `up button` to preview the screensaver. 
+Each app has two display pages, a settings mode and a "screensaver" mode. The apps drop into screensaver mode after a short period of inactivity (that is, no user interaction); the timeout period can be set in the [calibration menu](https://github.com/mxmxmx/O_C/wiki/calibration#4-screensaver-timeout-period). Alternatively, **long press** (> ~ 1.5 sec) the `up button` to **preview** the screensaver. 
 
 - In the background, the module functions the same regardless of whether settings are displayed or the screensaver is displayed. When the screensaver is displayed, clicking or rotating either of the two encoders, or pressing the Up or Down buttons will immediately swap to the settings display.
 
@@ -82,7 +82,7 @@ The ASR mode features additional parameters, including
  - **hold** (= "freeze" the sample buffer) (TR2), and 
  - **transposition** (in octaves) (TR3, TR4, CV4) 
 
-The `index` parameter works as a delay, sort of: the ASR outputs the sampled values `S[x]` stored at the buffer locations `index * output-stage`, ie `A = S[i*1]`, `B = S[i*2]`, `C = S[i*3]`, `D = S[i*4]`. The default setting or increment is `i = 1`, in which case things boil down to standard ASR behaviour: 
+The `index` parameter works as a delay, sort of: the ASR outputs the sampled values `S[x]` stored at the buffer locations `index * output-stage`, ie `A = S[i*1]`, `B = S[i*2]`, `C = S[i*3]`, `D = S[i*4]`. The default setting or increment is 0 (internally `i = 1`), in which case things boil down to standard ASR behaviour: 
 
  `A = S[1]`, `B = S[2]`, `C = S[3]`, `D = S[4]`
 
