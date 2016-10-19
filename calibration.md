@@ -27,23 +27,13 @@
 ### 2. correct display offset?
 - The next screen allows you to adjust the **display position**: some OLED screens are offset by two pixels, some are not (SH1106 vs SSD1306, typically). You should see a **complete rectangle** around the perimeter of the screen. If not, twist the right encoder until you do, then click the right encoder to proceed.
 
-### 3. calibrate DAC channels A-D:
+### 3. calibrate DAC channels A-D (= fine-tune the DAC code):
 
-- the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left).
+NB: the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left). If you happen to have a module with **trimpots**, first follow the steps described [here](https://github.com/mxmxmx/O_C/wiki/trimpots). 
 
-- If you have built you module with **trimpots** for the output voltages, first follow the steps below (skip them and proceed to the **Pass 2** steps if you have built without trimpots but have used **0.1% resistors** instead).
+- First, calibrate channel A: connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). 
 
-#### Pass 1: trimpots
-
-- The next screen will have a heading of `DAC A -3 volts`. Connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). If you push the the right encoder again,  you'll see `DAC A -2 volts` and so on. Pushing the left encoder will take you back one step; you should also see the CV output for that channel move up and down by approx. 1 volt. Ignore what else is being said on the display for the time being: **at this point**, we'd like to adjust the gain, so that **1 volt steps** are seen at the **outputs**. 
-
-- Calibrate one output at a time, **using the respective trimpot** on the back. Go back and forth in the menu until the steps are close to being 1v apart. Don't worry if the distance isn't exactly 1.0000v and don't worry about offset (eg 2.0034v, 3.0042v,...), we'll take care of that later; at this stage we're interested in getting it **pretty much right**. Repeat for each of the four channels. It is rather tedious, which is why building with 0.1% resistor and no trimpots is to be preferred. When done, proceed to the Pass 2 steps below.
-
-#### Pass 2: tune DAC code
-
-- Now repeat the procedure, but this time **use the encoder** to adjust the voltages, rather than the trimpots. For modules without trimpots, start at this point.
-
-- The next screen (or the first calibration screen, if you have already gone through this once to adjust the trimpots) will have a heading of `DAC A -3 volts`. Connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement), and twist the right encoder until you see exactly -3.0000 volts on the A output. The display on your multimeter (make sure it is set to high resolution mode) might jump around between -2.9999 and 3.0000, or between -3.0000 and -3.0001. That's fine, just get it as close to -3.0000V as possible. Click the right encoder to proceed.
+- The next screen (or the first calibration screen) will have a heading saying `DAC A -3 volts`; twist the right encoder until you see exactly -3.0000 volts on the A output. The display on your multimeter (make sure it is set to high resolution mode) might jump around between -2.9999 and 3.0000, or between -3.0000 and -3.0001. That's fine, just get it as close to -3.0000V as possible. Click the right encoder to proceed.
 
 - The next screen will be similar, but the heading will have changed to `DAC A -2 volts`. Once again, twist the right encoder until the output of channel A is as close to -2.0000V as possible. Click the right encoder to proceed.
 
@@ -53,9 +43,7 @@
 
 ### 3. calibrate CV inputs:
 
-- After channel D adjustments have been completed, the next step is to **adjust the CV input trimpot**: Skip this step (there's no trimpot, if you followed the build guide...), but ensure nothing is connected to said inputs:
-
-- The next step adjusts the **CV input offsets for each channel**. With no inputs connected, twist the right encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. **Repeat this for all four CV inputs.**
+- After the DAC channel D adjustments have been completed, the next step adjusts the **CV input offsets for each channel**. With no inputs connected, twist the right encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. **Repeat this for all four CV inputs.**
 
 - Next, you need to adjust the **CV input scaling** at 1 volt. To do this, you need a reference voltage of *exactly* 1 volt. Luckily, we have already calibrated the module outputs by this stage, so we can just use those. Exactly 1.0000V should now be output on channels A to D (check this with your meter, and choose the channel with the voltage nearest 1.0000V). **Connect this channel output to the CV1 input** using a patch cable, and long-press the right encoder to record the offset value.
 
@@ -63,7 +51,7 @@
 
 ### 4. screensaver timeout period:
 
-- adjust to your liking
+- adjust to your liking.
 
 ### 5. save 
 
