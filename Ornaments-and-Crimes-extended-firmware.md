@@ -55,7 +55,7 @@ Settings aren't saved automagically. To save the current state/settings, enter t
 
 ## General operation of the apps
 
-Each app has two display pages, a settings mode and a "screensaver" mode. The apps drop into screensaver mode after a short period of inactivity (that is, if no settings have been changed over the last short while); alternatively, **long press** (> ~ 1.5 sec) the `up button` to preview the screensaver. 
+Each app has two display pages, a settings mode and a "screensaver" mode. The apps drop into screensaver mode after a short period of inactivity (that is, if no settings have been changed over the last short while); the timeout period can be set in the [calibration menu](https://github.com/mxmxmx/O_C/wiki/calibration#4-screensaver-timeout-period). Alternatively, **long press** (> ~ 1.5 sec) the `up button` to preview the screensaver. 
 
 - In the background, the module functions the same regardless of whether settings are displayed or the screensaver is displayed. When the screensaver is displayed, clicking or rotating either of the two encoders, or pressing the Up or Down buttons will immediately swap to the settings display.
 
