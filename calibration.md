@@ -31,7 +31,7 @@
 
 NB: the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left). If you happen to have a module with **trimpots**, first follow the steps described [here](https://github.com/mxmxmx/O_C/wiki/trimpots). 
 
-- First, calibrate channel A: connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). 
+- Start with **channel A**: connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). 
 
 - The next screen (or the first calibration screen) will have a heading saying `DAC A -3 volts`; twist the right encoder until you see exactly -3.0000 volts on the A output. The display on your multimeter (make sure it is set to high resolution mode) might jump around between -2.9999 and 3.0000, or between -3.0000 and -3.0001. That's fine, just get it as close to -3.0000V as possible. Click the right encoder to proceed.
 
