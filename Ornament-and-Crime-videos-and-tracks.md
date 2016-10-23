@@ -131,3 +131,12 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 ## _satori
 
 * [Ping Computer I - a chaotic Harrington 1200 track](https://soundcloud.com/_satori/ping-computer-i)
+
+## Brandon Logic
+
+* [A stunning Silver Apples of the Moon-like track using the Harrington 1200](https://soundcloud.com/brandon-logic/10-22-16a) - an instant electronic music classic!
+
+## sym.bi.otism [franman69]
+
+* [Timbral sequencing using the Turing Machines in the Quantermain app](https://soundcloud.com/franman69/oc-machine)
+* [All four Turing Machines in Quantermain sequencing Mutable Rings and Clouds](https://soundcloud.com/franman69/exotic-turing-ornaments-crimes)
