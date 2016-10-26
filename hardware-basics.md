@@ -47,7 +47,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 ###output: 
 
-- non-inverting op amp, - 4x gain and offset (V_bias = 1.25v):
+- inverting op amp, - 4x gain and offset (V_bias = 1.25v):
 
       <img src="https://c1.staticflickr.com/9/8631/28192735124_a3b27861b8_b.jpg" width="75%">.
 
