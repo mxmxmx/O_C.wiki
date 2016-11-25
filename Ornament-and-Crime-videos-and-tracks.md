@@ -110,6 +110,12 @@ O&C plus a thermionic tube out of a MIG 19, by Matrix Modulator:
 
 [![Alt text](https://img.youtube.com/vi/olKypB3gsTc/0.jpg)](https://www.youtube.com/watch?v=olKypB3gsTc)
 
+Two tracks/patches using O&C by nectar, aka nectarios:
+
+[![Alt text](https://img.youtube.com/vi/3xlzd1J07ks/0.jpg)](https://www.youtube.com/watch?v=3xlzd1J07ks)
+
+[![Alt text](https://img.youtube.com/vi/bDhI57UcvdA/0.jpg)](https://www.youtube.com/watch?v=bDhI57UcvdA)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
