@@ -83,7 +83,7 @@
 
 ### encoders: 
 
-- if using the Bourns ones, their lugs are **too wide**. don't try to push them into the holes! you either have to **a)** solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
+- NB: previous PCB revisions had holes that were too small for the lugs; in you have such a PCB, you either have to **a)** solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
