@@ -33,9 +33,9 @@ dual quantized sequencer
 |Down button (long press) | CV menu |
 
 ### CV menu
-- enter CV menu by holding down the `down` button for > 2 seconds. 
-- use the right encoder to assign CV channels 1-4 to parameter (where applicable)
-- return to main menu by either pressing the `up` or `down` button, or by moving the cursor to an empty field and pressing the `right` encoder button.
+- **enter** the CV menu by holding down the `down` button for > 2 seconds. 
+- use the `right` encoder to assign CV input channels 1-4 to a channel parameter (currently available parameters are: `transposition` (in octaves), `scale mask`, `sequence number` (1-4), `pulsewidth`, and `multiplier/divisor`.
+- **return** to the main menu by either pressing the `up` or `down` buttons, or by moving the cursor to an empty field and then pressing the `right` encoder button.
 - clear all mappings (per channel) by long pressing the `down` button (in CV menu)
 
 |Control|Function|
@@ -80,4 +80,3 @@ dual quantized sequencer
 |`--> aux +/-` |  offset at C/D outputs (in octaves) (copy mode) |
 | `reset/mute` | select reset/mute source (mute being more like 'pause') |
 | `clock src` | choose channel clock source (TR1 or TR3) |
-
