@@ -60,7 +60,7 @@ Some rather less professional videos by Tim Churches...
 
 [![Alt text](https://img.youtube.com/vi/pg-ERqB_-YQ/0.jpg)](https://www.youtube.com/watch?v=pg-ERqB_-YQ)
 
-[![Alt text](https://img.youtube.com/vi/pVZkEMfYoKVw/0.jpg)](https://www.youtube.com/watch?v=VZkEMfYoKVw)
+[![Alt text](https://img.youtube.com/vi/VZkEMfYoKVw/0.jpg)](https://www.youtube.com/watch?v=VZkEMfYoKVw)
 
 ### Other patch videos
 
