@@ -31,6 +31,14 @@ A very nice entry by Franman Corvette:
 An innovative entry by Joe Computo at Voltage Control Lab in LA:
 
 [![Alt text](https://img.youtube.com/vi/bcU-kOxJPls/0.jpg)](https://www.youtube.com/watch?v=bcU-kOxJPls&vq=hd1080)
+
+An entry using Quantermain in Turing Machine mode by Ross Anderton:
+
+[![Alt text](https://img.youtube.com/vi/tZdxb0s7AAo/0.jpg)](https://www.youtube.com/watch?v=tZdxb0s7AAo&vq=hd1080)
+
+neutron7's entry, using O&C, Maths and, of course, an Organ Accumulator:
+
+[![Alt text](https://img.youtube.com/vi/gzQnBTdByVY/0.jpg)](https://www.youtube.com/watch?v=gzQnBTdByVY&vq=hd1080)
  
 ### Other videos
 
