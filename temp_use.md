@@ -9,10 +9,10 @@ dual quantized sequencer
 |TR2|reset/mute #1| - |
 |TR3|clock input #2| - |
 |TR4|reset/mute #2| - |
-|CV1| - | - |
-|CV2| - | - |
-|CV3| - | - |
-|CV4| - | - |
+|CV1| (mappable) | - |
+|CV2| (mappable) | - |
+|CV3| (mappable) | - |
+|CV4| (mappable) | - |
 |A, B| CV outputs #1, #2| - |
 |C, D| aux outputs #1, #2 (default to gate output)| - |
 
@@ -27,8 +27,29 @@ dual quantized sequencer
 |Right encoder (turn)| Navigation mode: move up and down through the menu items. Edit mode: increase or decrease the value being edited |
 |Right encoder (press)| Toggle between menu navigation (selection) mode and value editing mode |
 |Right encoder (long press)| app selection menu|
-|Up button|Transpose up: one octave|
-|Down button|Transpose down: one octave|
+|Up button| Transpose up: one octave (parameter menu)|
+|Down button | Transpose down: one octave (parameter menu)|
+|Up button (long press)| screensaver |
+|Down button (long press) | CV menu |
+
+### CV menu
+- enter CV menu by holding down the `down` button for > 2 seconds. 
+- use the right encoder to assign CV channels 1-4 to parameter (where applicable)
+- return to main menu by either pressing the `up` or `down` button, or by moving the cursor to an empty field and pressing the `right` encoder button.
+- clear all mappings (per channel) by long pressing the `down` button (in CV menu)
+
+|Control|Function|
+|---|---|
+|Left encoder (turn)| select channel |
+|Left encoder (press)| re-sync channels (reset)|
+|Left encoder (long press)| copy selected scale to other channel |
+|Right encoder (turn)| Navigation mode: move up and down through the menu items. Edit mode: increase or decrease the value being edited |
+|Right encoder (press)| toggle editing mode, if applicable; return to main menu otherwise |
+|Right encoder (long press)| app selection menu|
+|Up button| return to main menu |
+|Down button | return to main menu |
+|Up button (long press)| screensaver |
+|Down button (long press) | clear CV mappings |
 
 #### sequence editor
 |Control|Function|
