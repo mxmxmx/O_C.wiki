@@ -2,7 +2,7 @@
 
 ![welcome](https://c1.staticflickr.com/9/8081/29067972953_84e42ba7ac_k.jpg)
 
-- **Ornaments & Crimes** is a collaborative [open-source](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s)] project by Patrick Dowling (aka pld), mxmxmx and Tim Churches (aka bennelong.bicyclist). It (considerably) extends the original firmware for the Ornament & Crime (O+C) DIY eurorack module, designed by mxmxmx. 
+- **Ornaments & Crimes** is a collaborative [open-source](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s)) project by Patrick Dowling (aka pld), mxmxmx and Tim Churches (aka bennelong.bicyclist). It (considerably) extends the original firmware for the Ornament & Crime (O+C) DIY eurorack module, designed by mxmxmx. 
 
 - There is still a **quantising ASR** (analogue shift register) function in Ornaments & Crimes, now named _CopierMaschine_, **but several other "apps" have been added**. These apps are selectable **on-the-fly**, without having to reboot the module or toggle the power. Several of these apps are experimental, or perhaps, quirky, in nature, which is not an accident: O+C makes an ideal platform for (relatively) quickly prototyping of ideas and testing them in the eurorack modular synth context. That said, none of the apps are intended to be just toys, and some provide cutting-edge performance and/or capabilities not currently found in any other eurorack module. 
 
