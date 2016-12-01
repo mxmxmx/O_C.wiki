@@ -126,6 +126,10 @@ Two tracks/patches using O&C by nectar, aka nectarios:
 
 [![Alt text](https://img.youtube.com/vi/bDhI57UcvdA/0.jpg)](https://www.youtube.com/watch?v=bDhI57UcvdA)
 
+Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued app in O&C to provide three envelopes.
+
+[![Alt text](https://img.youtube.com/vi/Yjy8RH6Z6zk/0.jpg)](https://www.youtube.com/watch?v=Yjy8RH6Z6zk)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
