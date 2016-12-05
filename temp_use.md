@@ -24,7 +24,7 @@
 |---|---|
 |`scale`| current scale |  
 |`scale #`| selected scale slot (`#1` - `#4`) |  
-|`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
+|`--> edit` | edit scale mask (for details see QQ) |
 |`seq mode`| advance scale slots via trigger input (`TR2` or `TR4`) |
 |`root`| root note |
 |`CV source`| sample input |
