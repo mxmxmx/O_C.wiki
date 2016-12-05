@@ -6,6 +6,10 @@
 - setting `CV aux.` to `scl#` allows to modulate the scale slot parameter via CV; alternatively, `CV aux.` can be routed to `root`, `mask` (= scale mask), `trns` (= transpose/semitones), or `oct` (transpose/octaves).  
 - when `trigger source` = `TR1` - `TR4`, the outputs simply pass on the main trigger input (see `--> pw` settings); when set to `continuous`, the aux. output goes high if/when the note **changes** (= trigger-on-note-change).      
 
+- here's the mapping (channel #1 = read, channel #2 = blue):
+
+  <img src="https://c2.staticflickr.com/6/5808/31064395430_8af7338534_o.png" width="70%">
+
 ### Inputs and outputs
 |I/O|Function| - |
 |---|---|---|
