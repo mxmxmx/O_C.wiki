@@ -1,4 +1,75 @@
-## dual sequencer
+# dual quantizer
+
+- works mostly similar to QQ mode, except there's only two channels. channel #1 defaults to: TR1 (main clock), CV1 (sample in), output A (quantizer #1 out), output C (gate #1 out). channel #2 defaults to: output B (quantizer #2 out), output D (gate #2 out).
+- the main difference to QQ is: there are four scale 'slots' per channel available in DQ, which can be sequenced. each slot can be assigned a scale and/or mask' the four slots can then be sequenced by using either a clock signal (see the `seq mode` parameter) or CV inputs `CV2` and `CV4`, respectively (see the `CV aux.` parameter). (atm `TR2` and `CV2` are hardcoded to service channel #1, `TR4` and `CV4` to service channel #2)
+- TR2 and TR4 can be used to cycle through either 2, 3, or 4 scale slots (= `seq mode` settings `TR+1`, `TR+2`, `TR+3`)
+- setting `CV aux.` to `scl#` allows to modulate the scale slot parameter; alternatively, `CV aux.` can be routed to `root`, `mask` (= scale mask), `trns` (= transpose/semitones), or `oct` (transpose/octaves).     
+
+### Inputs and outputs
+|I/O|Function| - |
+|---|---|---|
+|TR1|clock input #1| - |
+|TR2|scale sequencer clock #1| - |
+|TR3|clock input #2| - |
+|TR4|scale sequencer clock #2| - |
+|CV1| sample in # 1| - |
+|CV2| (mappable) | - |
+|CV3| sample in # 2 | - |
+|CV4| (mappable) | - |
+|A, B| CV outputs #1, #2| - |
+|C, D| aux outputs #1, #2 (default to gate output)| - |
+
+### Available settings (per-channel)
+|Setting | Meaning |
+|---|---|
+|`scale`| current scale |  
+|`scale #`| selected scale slot (#1 - #4) |  
+|`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
+|`seq mode`| advance scale slots by trigger input (TR2 or TR4) |
+|`root`| root note |
+|`CV source`| sample input |
+|`CV aux.`| aux CV input destination: `scale #`, `root`, `transpose`, `octave`, `mask` |
+|`trigger source`| main trigger source: TR1-TR4 |
+|`--> latency`| quantization latency (default: 60 us)|
+|`octave`| offset in octaves |
+|`transpose`| offset in semitones |
+| `aux.output` | aux channel output: `gate`, `copy`, `asr` |
+|`--> pw` | pulse-width of triggers at C/D outputs (gate mode) |
+|`--> aux +/-` |  offset at C/D outputs (in octaves) (copy and asr modes) |
+
+### Controls:
+
+#### main menu
+|Control|Function|
+|---|---|
+|Left encoder (turn)| select channel |
+|Left encoder (press)| toggle channel |
+|Left encoder (long press)| copy selected scale/mask to _all_ channels/slots |
+|Right encoder (turn)| Navigation mode: move up and down through the menu items. Edit mode: increase or decrease the value being edited |
+|Right encoder (press)| Toggle between menu navigation (selection) mode and value editing mode |
+|Right encoder (long press)| app selection menu |
+|Up button| Transpose up: one octave (parameter menu)|
+|Down button | Transpose down: one octave (parameter menu)|
+|Up button (long press)| screensaver |
+|Down button (long press) | - |
+
+#### scale editor
+
+- works **mostly** as in the other modes. notably, the up and down buttons behave differently (= cycle through scale slots), as does the right encoder (= scale select).
+
+|Control|Function|
+|---|---|
+|Left encoder (turn)| select note |
+|Left encoder (press)| activate/de-active note |
+|Right encoder (turn)| **select scale** |
+|Right encoder (press)| exit editor |
+|Up button| go to next scale slot (edit 'offline') |
+|Down button| go to previous scale slot (edit 'offline') |
+|Right encoder (long press)| -- (app selection menu) |
+|Up button long press | -- (screensaver) |
+
+
+# dual sequencer
 
 dual quantized sequencer
 
@@ -15,6 +86,21 @@ dual quantized sequencer
 |CV4| (mappable) | - |
 |A, B| CV outputs #1, #2| - |
 |C, D| aux outputs #1, #2 (default to gate output)| - |
+
+### Available settings (per-channel)
+|Setting | Meaning |
+|---|---|
+|`scale`| current scale |  
+|`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
+|`sequence #` | select sequence #1 - #4|
+|`--> edit `| edit sequence |
+|`playmode`| chain sequences, and/or advance by trigger |
+|`mult/div`| clock multiplier / divider |
+| `mode` | aux channel output: gate, copy |
+|`--> pw` | pulse-width of triggers at C/D outputs (gate mode) |
+|`--> aux +/-` |  offset at C/D outputs (in octaves) (copy mode) |
+| `reset/mute` | select reset/mute source (mute being more like 'pause') |
+| `clock src` | choose channel clock source (TR1 or TR3) |
 
 ### Controls:
 
@@ -65,18 +151,3 @@ dual quantized sequencer
 |Down button **and** Left encoder long press | **clear** sequence |
 |Right encoder (long press)| -- (app selection menu) |
 |Up button long press | -- (screensaver) |
-
-### Available settings (per-channel)
-|Setting | Meaning |
-|---|---|
-|`scale`| current scale |  
-|`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
-|`sequence #` | select sequence #1 - #4|
-|`--> edit `| edit sequence |
-|`playmode`| chain sequences, and/or advance by trigger |
-|`mult/div`| clock multiplier / divider |
-| `mode` | aux channel output: gate, copy |
-|`--> pw` | pulse-width of triggers at C/D outputs (gate mode) |
-|`--> aux +/-` |  offset at C/D outputs (in octaves) (copy mode) |
-| `reset/mute` | select reset/mute source (mute being more like 'pause') |
-| `clock src` | choose channel clock source (TR1 or TR3) |
