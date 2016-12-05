@@ -23,19 +23,19 @@
 |Setting | Meaning |
 |---|---|
 |`scale`| current scale |  
-|`scale #`| selected scale slot (#1 - #4) |  
+|`scale #`| selected scale slot (`#1` - `#4`) |  
 |`--> edit` | edit scale mask (for details see [here](#active-note-scale-mask-and-scale-editing)) |
-|`seq mode`| advance scale slots by trigger input (TR2 or TR4) |
+|`seq mode`| advance scale slots via trigger input (`TR2` or `TR4`) |
 |`root`| root note |
 |`CV source`| sample input |
 |`CV aux.`| aux CV input destination: `scale #`, `root`, `transpose`, `octave`, `mask` |
-|`trigger source`| main trigger source: TR1-TR4 |
+|`trigger source`| main trigger source: `TR1` - `TR4 `|
 |`--> latency`| quantization latency (default: 60 us)|
 |`octave`| offset in octaves |
 |`transpose`| offset in semitones |
 | `aux.output` | aux channel output: `gate`, `copy`, `asr` |
-|`--> pw` | pulse-width of triggers at C/D outputs (gate mode) |
-|`--> aux +/-` |  offset at C/D outputs (in octaves) (copy and asr modes) |
+|`--> pw` | pulse-width of triggers at C/D outputs (`gate` mode) |
+|`--> aux +/-` |  offset at C/D outputs (in octaves) (`copy` and `asr` modes) |
 
 ### Controls:
 
