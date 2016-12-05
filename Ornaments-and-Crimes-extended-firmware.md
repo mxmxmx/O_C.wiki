@@ -204,7 +204,9 @@ Tip: for a pretty display, patch the output of an LFO into CV1 in order to rapid
 |TR2|P transform|
 |TR3|L transform|
 |TR4|R transform|
-|CV1|Root note transposition|
+|CV1|Root note transposition, quantised to +/- 24 semitones|
+|CV2|Octave transposition|
+|CV3|Post-transformation transposition, quantised to semitones|
 |CV4|Chord inversion|
 |A | Quantised root|
 |B, C, D| Transformed & inverted triad (also quantised)|
