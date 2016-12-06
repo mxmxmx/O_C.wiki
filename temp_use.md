@@ -1,12 +1,12 @@
 # dual quantizer
 
-- works mostly similar to QQ mode, except there's only **two channels**. channel #1 defaults to: `TR1` (main clock), `CV1` (sample in), `output A` (quantizer #1 out), `output C` (gate #1 out). channel #2 defaults to: `output B` (quantizer #2 out), `output D` (gate #2 out).
-- the main difference to QQ is: there are **four scale 'slots'** (per channel) available in DQ (= `scale #`), which can be **sequenced**. each slot can be assigned to a scale and/or mask; the four slots can then be sequenced by using either a clock signal (see the `seq mode` parameter) or by using CV inputs `CV2` and `CV4`, respectively (see the `CV aux.` parameter). (as things are, `TR2` and `CV2` are hardcoded to service channel #1, `TR4` and `CV4` to service channel #2).
+- works mostly similar to QQ mode, except there's only **two channels**. channel #1 defaults to: `TR1` (main clock), `CV1` (sample in), `output A` (quantizer #1 out), `output C` (trigger out #1). channel #2 defaults to: `output B` (quantizer #2 out), `output D` (trigger out #2).
+- the main difference to QQ is: there are **four scale 'slots'** (per channel) available in DQ (= `scale #`), which can be **sequenced**. each slot can be assigned to a scale and/or scale mask; the four slots can then be sequenced by using either a clock signal (see the `seq mode` parameter) or by using CV inputs `CV2` and `CV4`, respectively (see the `CV aux.` parameter). (as things are, `TR2` and `CV2` are hardcoded to service channel #1, `TR4` and `CV4` to service channel #2).
 - `TR2` and `TR4` can be used to **cycle** through either 2, 3, or 4 scale slots (= `seq mode` settings `TR+1`, `TR+2`, `TR+3`)
-- setting `CV aux.` to `scl#` allows to modulate the scale slot parameter via CV; alternatively, `CV aux.` can be routed to `root`, `mask` (= scale mask), `trns` (= transpose/semitones), or `oct` (transpose/octaves).  
-- when `trigger source` = `TR1` - `TR4`, the outputs simply pass on the main trigger input (see `--> pw` settings); when set to `continuous`, the aux. output goes high if/when the note **changes** (= trigger-on-note-change).      
+- setting the `CV aux.` parameter to `scl#` (= scale #) allows to modulate the scale slot parameter with a CV signal applied to `CV2` (channel #1) or `CV4` (channel #2); alternatively, `CV aux.` can be routed to `root`, `mask` (= scale mask), `trns` (= transpose/semitones), or `oct` (transpose/octaves).  
+- when `trigger source` = `TR1` - `TR4`, the outputs simply pass through the main trigger signal (see `--> pw` settings); when set to `continuous`, the aux. output goes high if/when the note **changes** (= trigger-on-note-change).      
 
-- here's the i/o mapping (channel `#2` = blue, with labels, channel `#1` = red (w/ symmetrical layout)):
+- here's the i/o mapping (shown in blue is channel `#2` (with labels); channel `#1` (red) comes with symmetrical layout):
 
   <img src="https://c2.staticflickr.com/6/5808/31064395430_8af7338534_o.png" width="70%">
 
@@ -60,7 +60,7 @@
 
 #### scale editor
 
-- works **mostly** as in the other modes. notably, the up and down buttons behave differently (= cycle through scale slots), as does the right encoder (= scale select).
+- works **mostly** the same (as in the other quantizing modes). notably, the up and down buttons behave differently (= cycle through scale slots), as does the right encoder (= scale select).
 
 |Control|Function|
 |---|---|
@@ -68,15 +68,13 @@
 |Left encoder (press)| activate/de-active note |
 |Right encoder (turn)| **select scale** |
 |Right encoder (press)| exit editor |
-|Up button| go to next scale slot (edit 'offline') |
-|Down button| go to previous scale slot (edit 'offline') |
+|Up button| **go to next scale slot** (edit 'offline') |
+|Down button| **go to previous scale slot** (edit 'offline') |
 |Right encoder (long press)| -- (app selection menu) |
 |Up button long press | -- (screensaver) |
 
 
-# dual sequencer
-
-dual quantized sequencer
+# dual quantizing sequencer
 
 ### Inputs and outputs
 |I/O|Function| - |
