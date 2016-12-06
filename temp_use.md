@@ -8,7 +8,7 @@
 - the main difference to QQ is: there are **four scale 'slots'** (per channel) available in DQ (= `scale #`), which can be **sequenced**. each slot can be assigned to a scale and/or scale mask; the four slots can then be sequenced by using either a clock signal (see the `seq mode` parameter) or by using CV inputs `CV2` and `CV4`, respectively (see the `CV aux.` parameter). (as things are, `TR2` and `CV2` are hardcoded to service channel #1, `TR4` and `CV4` to service channel #2).
 - `TR2` and `TR4` can be used to **cycle** through either 2, 3, or 4 scale slots (= `seq mode` settings `TR+1`, `TR+2`, `TR+3`)
 - setting the `CV aux.` parameter to `scl#` (= scale #) allows to modulate the scale slot parameter with a CV signal applied to `CV2` (channel #1) or `CV4` (channel #2); alternatively, `CV aux.` can be routed to `root`, `mask` (= scale mask), `trns` (= transpose/semitones), or `oct` (transpose/octaves).
-- when `trigger source` = `TR1` - `TR4`, the outputs simply pass through the main trigger signal (see `--> pw` settings); when set to `continuous`, the aux. output goes high if/when the note **changes** (= trigger-on-note-change).      
+- when `trigger source` = `TR1` - `TR4`, the aux. outputs (C, D) simply pass through the main trigger signal (see `--> pw` settings); when set to `continuous`, the aux. output goes high if/when the note **changes** (= trigger-on-note-change). the aux. outputs can alternatively output a transposed copy of the main channel CV (`aux.output` = `copy`), or output said CV, delayed by one clock (`aux.output` = `asr`).     
 
 ### Inputs and outputs
 |I/O|Function| - |
@@ -34,7 +34,7 @@
 |`root`| root note |
 |`CV source`| sample input |
 |`CV aux.`| aux CV input destination: `scale #`, `root`, `transpose`, `octave`, `mask` |
-|`trigger source`| main trigger source: `TR1` - `TR4 `|
+|`trigger source`| main trigger source: `TR1` - `TR4 `, `continuous`|
 |`--> latency`| quantization latency (default: 60 us)|
 |`octave`| offset in octaves |
 |`transpose`| offset in semitones |
