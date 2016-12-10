@@ -136,6 +136,29 @@ Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued 
 
 [![Alt text](https://img.youtube.com/vi/5cXcueyY8GA/0.jpg)](https://www.youtube.com/watch?v=5cXcueyY8GA)
 
+All Creatures Festival, a four-part suite performed live on a modular synthesizer and mixed in Ableton Live, by Lightbath.
+
+Detailed patch notes [here](https://goo.gl/fSvQbU).
+
+
+
+
+1. While Everyone Sleeps, Tiny Creatures Decorate (Extended)
+
+[![Alt text](https://img.youtube.com/vi/Z_zG5LAmPvQ/0.jpg)](https://www.youtube.com/watch?v=Z_zG5LAmPvQ)
+
+2. Arise for Celebration! (Extended)
+
+[![Alt text](https://img.youtube.com/vi/juFrDL2TVV4/0.jpg)](https://www.youtube.com/watch?v=juFrDL2TVV4)
+
+3. Welcome the Larger Beasts (Extended)
+
+[![Alt text](https://img.youtube.com/vi/Lvhv8K2Aj7Y/0.jpg)](https://www.youtube.com/watch?v=Lvhv8K2Aj7Y)
+
+4. And They All Rejoice ‘Til Dawn (Extended)
+
+[![Alt text](https://img.youtube.com/vi/rAXbsqRKLjY/0.jpg)](https://www.youtube.com/watch?v=rAXbsqRKLjY)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
