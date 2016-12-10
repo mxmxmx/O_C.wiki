@@ -130,6 +130,10 @@ Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued 
 
 [![Alt text](https://img.youtube.com/vi/Yjy8RH6Z6zk/0.jpg)](https://www.youtube.com/watch?v=Yjy8RH6Z6zk)
 
+"_Bison Chemo - 14th Problem_" by meta-onto-oncologist extraordinaire, _Dongkläder_ aka _Daisuk_ on MW, featuring two O&Cs, one running the _Low-rents_ app, the other running _Quantermain_.
+
+[![Alt text](https://img.youtube.com/vi/5cXcueyY8GA/0.jpg)](https://www.youtube.com/watch?v=5cXcueyY8GA)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
