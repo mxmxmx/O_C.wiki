@@ -6,24 +6,24 @@
 - 4x precision CV outputs, 16-bit (TI [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf)). 
 - output range: -3v / +6v, "in-the-loop" compensated, for proper DC accuracy (+ 9 calibration points per channel, settable in firmware); +/- 0.2mV error across a 9 octave pitch CV range is achievable.
 - 4x CV inputs, -3.5v / +6.5v, 12bit, 100k input impedance.
-- 4x trigger/gate inputs, threshold ~ 2.5v, 100k input impedance.
+- 4x trigger/gate inputs, threshold ~ 2.5v, > 100k input impedance.
 - two rotary encoders, with built-in push switches.
 - two push buttons.
 - 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip).
 - trigger-to-quantised-output latency < 100 microseconds
-- 16.67kHz internal timer (CPU overclocked to 120MHz), which is also the DAC update rate. the ADC is also read at 16.67kHz but in several of the o_C "apps", 16 values are averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. Digital (gate/trigger) inputs are read at 16.7 KHz - this ensures very low latency.
+- 16.67kHz internal timer (CPU overclocked to 120MHz), which is also the DAC update rate. the ADC is also read at 16.67kHz but in several of the o_C "apps", 16 values are averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. Digital (gate/trigger) inputs are read at 16.67 KHz - this ensures very low latency.
 - +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
 
 ##more verbose:
 
-- **o_C** is a fairly straightforward DAC breakout board for the (Arduino-compatible) **teensy 3.x** ARM development board (cortex M4), with an OLED display: 
+- **o_C** is a fairly straightforward DAC breakout board for the (Arduino-compatible) **teensy 3.1/3.2** ARM development board (cortex M4), with an OLED display: 
 somewhat like a pimped-up "ardcore", though its focus is on generating **precision control voltages** rather than being (entirely) general purpose (see the [schematic](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) and note re SPI below). 
 
 - to this end, the board features four **16-bit CV outputs**, courtesy of [DAC8565](http://www.ti.com/lit/ds/symlink/dac8565.pdf). The outputs (range: -3V/6V) are "in-the-loop" compensated to ensure proper **DC accuracy**, ie. to prevent any voltage errors when connected to (the usual) 100k input impedances downstream. with suitable equipment, it's feasible to tune the calibration points (9 per channel) accurate to +/- 0.0002V; ie **tracking shouldn't be half-bad**, at all (that's an error for pitch CVs of well under 1 cent, where a cent is one-hundredth of a standard semitone (1200 cents per octave) - the limit of human pitch difference detection is about 4 cents, thus the pitch CV tracking in O+C can be calibrated to be more accurate than your ear, or your VCOs).
 
-- in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (100k input impedance, threshold ~2.5V), two encoders (w/ switch), and two tact switches.
+- in addition, there are four CV inputs (~12 bit, -3V/6V range, 100k input impedance) as well as four digital inputs (> 100k input impedance, threshold ~2.5V), two encoders (w/ switch), and two tact switches.
 
-- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.x only has one such port), **the thing is less suitable** for applications that need to write to the DAC at audio (ish) sample rates (ie LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes firmware**, the update rate is 16.666kHz).
+- as the DAC shares the SPI port with the 128x64 **OLED display** (teensy 3.1/3.2 only has one such port), **the thing is less suitable** for applications that need to write to the DAC at audio (ish) sample rates (ie LFOs, ADSRs, etc). that said, with some DMA trickery, usable results are possible even in that direction (in fact, with pld's interleaved OLED/DAC driver, in the **ornaments & crimes firmware**, the update rate is 16.666kHz).
 
 - the trigger-to-quantized-output **latency** is pretty decent (< 100us), too:
 
@@ -31,11 +31,11 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
 - scope screenshot (from ASR mode):  blue - trigger input; yellow - DAC channel #1 output; grid is 500us.
 
-- the 8-pin header (OLED header) brings out MISO (Teensy pin #12), which isn't needed for the display and DAC; in theory though, any other/any SPI device(s) might thus be attached instead (ie other than the OLED): ADCs, port expanders, etc., as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as a SPI slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
+- the 8-pin header (OLED header) brings out the full set of SPI signals, ie incl. MISO/DIN (Teensy pin #12), which isn't needed for the display and DAC; in theory though, any other/any SPI device(s) might thus be attached instead (ie other than the OLED): ADCs, port expanders, etc., as happened, for example, [here](https://farm6.staticflickr.com/5597/15384902927_303c42cd7d_b.jpg), using an atmega328 as a SPI slave. a variation of this uses two MCP23S17s and illuminated tact switches. or pots be used instead of the encoders (more details re available pins below). the board could also be mounted vertically, as a 4-6HP module: there's two mounting holes.
 
 - the original firmware implemented a quantizing ASR; other possible uses would include: 
 
-  * dual sequencer (abusing two outputs for gates) 
+  * ~~dual sequencer (abusing two outputs for gates)~~ -- implemented.
   * ~~quad S+H/quantizer~~ -- implemented in the ornaments & crimes firmware
   * ~~pitch CV generators~~ -- implemented in the ornaments & crimes firmware
   * usb-midi to CV stuff (teensies are easily turned into class compliant USB devices; though there's no socket on the panel, of course). 
@@ -43,7 +43,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 ============================================================================================
 
 ##disclaimer:
-- i drew the circuit **by hand** (which is to say, in pcb-view); the [schematic (rev 2e)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) is entirely **post-hoc**, though it should be a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting. here's the basics, more verbose (this pertains to 2d, 2e boards):
+- i drew the circuit **by hand** (which is to say, in pcb-view); the [schematic (rev 2e)](https://github.com/mxmxmx/O_C/blob/master/hardware/o_c_rev2e_schematic.pdf) is entirely **post-hoc**, though it should be (is) a fairly accurate reflection of what's going on. anyways, it's all generic digital module stuff, so fairly unexciting. here's the basics, more verbose (this pertains to 2d, 2e boards):
 
 ###output: 
 
@@ -51,7 +51,7 @@ somewhat like a pimped-up "ardcore", though its focus is on generating **precisi
 
       <img src="https://c1.staticflickr.com/9/8631/28192735124_a3b27861b8_b.jpg" width="75%">.
 
-- Vref/2 is formed by a voltage divider from the DAC reference (the two 47k resistors marked with a `*`), so Vbias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the actual range used after calibration: 
+- V_ref/2 is formed by a voltage divider (the two 47k resistors marked with a `*`) and the DAC reference (2.5v), so V_bias = 1.25v. this will result in an output range from -3.75v (min) to 6.25v (max), or -3v to 6v in terms of the calibration points:
 
   `V_out = - 4 * V_dac + 5 * V_bias` 
 
