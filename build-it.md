@@ -54,7 +54,7 @@
 
 ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
-- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (silkscreen fixed in 2e)
+- **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (if it says so, silkscreen fixed in 2e)
 - (and don't forget the ADP150 and passives on the **top side** of the board!)
 
 ### ... followed by the through-hole and mechanical parts:
@@ -83,7 +83,7 @@
 
 ### encoders: 
 
-- NB: previous PCB revisions had holes that were too small for the lugs; in you have such a PCB, you either have to **a)** solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
+- NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, you either have to **a)** solder them onto the **top side** of the board, so that they line up with the jacks (they're quite not tall enough otherwise):
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
