@@ -136,11 +136,9 @@ Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued 
 
 [![Alt text](https://img.youtube.com/vi/5cXcueyY8GA/0.jpg)](https://www.youtube.com/watch?v=5cXcueyY8GA)
 
-All Creatures Festival, a four-part suite performed live on a modular synthesizer and mixed in Ableton Live, by Lightbath.
+All Creatures Festival, a four-part suite performed live on a modular synthesizer and mixed in Ableton Live, by _Lightbath_ (aka Fourhexagons, aka Bryan Noll).
 
 Detailed patch notes [here](https://goo.gl/fSvQbU).
-
-
 
 
 1. While Everyone Sleeps, Tiny Creatures Decorate (Extended)
