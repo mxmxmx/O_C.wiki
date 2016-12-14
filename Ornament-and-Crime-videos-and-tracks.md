@@ -132,9 +132,13 @@ Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued 
 
 [![Alt text](https://img.youtube.com/vi/Yjy8RH6Z6zk/0.jpg)](https://www.youtube.com/watch?v=Yjy8RH6Z6zk)
 
-"_Bison Chemo - 14th Problem_" by meta-onto-oncologist extraordinaire, _Dongkläder_ aka _Daisuk_ on MW, featuring two O&Cs, one running the _Low-rents_ app, the other running _Quantermain_.
+"_14th Problem_" by _Bison Chemo_, aka meta-onto-oncologist extraordinaire, _Dongkläder_ aka _Daisuk_ on MW, featuring two O&Cs, one running the _Low-rents_ app, the other running _Quantermain_.
 
 [![Alt text](https://img.youtube.com/vi/5cXcueyY8GA/0.jpg)](https://www.youtube.com/watch?v=5cXcueyY8GA)
+
+...and another _Bison Chemo_ track featuring O&C action, "_Sepia donkeys tax (ouch!)_":
+ 
+[![Alt text](https://img.youtube.com/vi/tuDiMF7krtM/0.jpg)](https://www.youtube.com/watch?v=tuDiMF7krtM)
 
 All Creatures Festival, a four-part suite performed live on a modular synthesizer and mixed in Ableton Live, by _Lightbath_ (aka Fourhexagons, aka Bryan Noll).
 
@@ -205,3 +209,7 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 ## azalea (aka timoka on MW)
 
 * [Lovely track using Quantermain](https://soundcloud.com/uzala/kauai-oo)
+
+## aster (aka aster raster on MW, or Dominic van Horn in real life)
+
+* [Very pretty tinkly/strummed ambient track](https://soundcloud.com/asterlovesyou)
