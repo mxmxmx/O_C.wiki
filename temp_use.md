@@ -34,13 +34,17 @@
 |`root`| root note |
 |`CV source`| sample input |
 |`CV aux.`| aux CV input destination: `scale #`, `root`, `transpose`, `octave`, `mask` |
-|`trigger source`| main trigger source: `TR1` - `TR4 `, `continuous`|
+|`trigger source`| main trigger source: `TR1` - `TR4 `, `cnt+`, `cnt-` (†)|
 |`--> latency`| quantization latency (default: 60 us)|
 |`octave`| offset in octaves |
 |`transpose`| offset in semitones |
-| `aux.output` | aux channel output: `gate`, `copy`, `asr` |
+| `aux.output` | aux channel output: `gate`, `copy`, `asr` (††) |
 |`--> pw` | pulse-width of triggers at C/D outputs (`gate` mode) |
 |`--> aux +/-` |  offset at C/D outputs (in octaves) (`copy` and `asr` modes) |
+
+- notes:
+  - (†) `cnt+` and `cnt-`= continuous quantization; in this case, a gate applied to `TR1` resp. `TR3` will shift the pitch up (`cnt+`) or down (`cnt-`) by one octave. 
+  - (††) `copy` simply copies the main channel output to the aux channel output. `asr` does the same, but delayed by one clock.
 
 ### Controls:
 
