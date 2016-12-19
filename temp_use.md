@@ -44,7 +44,7 @@
 
 - notes:
   - (†) `cnt+` and `cnt-`= continuous quantization; in this case, a gate applied to `TR1` resp. `TR3` will shift the pitch up (`cnt+`) or down (`cnt-`) by one octave. 
-  - (††) `copy` simply copies the main channel output to the aux channel output. `asr` does the same, but delayed by one clock.
+  - (††) `copy` simply duplicates the main channel output to the aux channel output. `asr` does the same, but delayed by one clock.
 
 ### Controls:
 
