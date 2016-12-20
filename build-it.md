@@ -117,7 +117,7 @@
 
 - you have to **cut one trace**:
 
-![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
+![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
 
 - and solder the pin headers, which look like so:
 
