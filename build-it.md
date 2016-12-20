@@ -149,4 +149,4 @@ A comprehensively documented build log has kindly been contributed by justin3am,
 
 ### * dual op-amps must be oriented like so; this is pin 1:
 
-![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
+ ![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
