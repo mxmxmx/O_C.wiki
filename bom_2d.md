@@ -38,7 +38,7 @@
 | --- | --- | ---: | --- |
 | MCP6004 | 1x | (SOIC-14) | mouser # 579-MCP6004T-I/SL |
 | OPA2172 | 2x | (SOIC-8) | mouser # 595-OPA2172IDR, and see note (†) below |
-| DAC8565 |  1x | (TSSOP-16) | mouser # 595-DAC8565IAPW, 595-DAC8565ICPW |
+| DAC8565 |  1x | (TSSOP-16) | mouser # 595-DAC8565IAPW, 595-DAC8565ICPW, 595-DAC8565IBPW, 595-DAC8565IDPW (††) |
 | MMBT3904 (NPN) | 4x | (SOT-23) |  mouser # 512-MMBT3904 |
 | 1N5817 (diode) | 2x | (DO-41) | e.g. mouser # 621-1N5817 |
 | LM4040 5v0 | 1x | (SOT-23) | e.g. mouser # 926-LM4040DIM350NOPB |
@@ -46,6 +46,7 @@
 | LM1117-50 | 1x | (SOT-223) |  mouser # 511-LD1117S50 |
 
 - (†) something fancier (= more suitable, $$) than TL072 should be used for the DAC output stage; using TL072 will be ok, but ideally, you want something with (very) **low offset/noise/drift**. for example: OPA2172, OPA2277 
+- (††) they'll all work. (grades C and D have slightly better specs (temperature stability), but it won't really matter here)
 
 ## misc through-hole:
 
