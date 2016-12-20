@@ -46,7 +46,7 @@
 | LM1117-50 | 1x | (SOT-223) |  mouser # 511-LD1117S50 |
 
 - (†) something fancier (= more suitable, $$) than TL072 should be used for the DAC output stage; using TL072 will be ok, but ideally, you want something with (very) **low offset/noise/drift**. for example: OPA2172, OPA2277 
-- (††) they'll all work. (grades C and D have slightly better specs (temperature stability), but it won't really matter here)
+- (††) they'll all work. (grades C and D have slightly better specs (re temperature stability), but it won't really matter here)
 
 ## misc through-hole:
 
