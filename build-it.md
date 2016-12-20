@@ -117,15 +117,15 @@
 
 - you have to **cut one trace**:
 
-![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
+ ![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
 
 - and solder the pin headers, which look like so:
 
-![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
+ ![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
 
 ### done.
 
-![](https://c1.staticflickr.com/9/8016/29538793842_6a1f8160bd_c.jpg)
+ ![](https://c1.staticflickr.com/9/8016/29538793842_6a1f8160bd_c.jpg)
 
 ----------
 
