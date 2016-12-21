@@ -29,7 +29,7 @@
 
 ### 3. calibrate DAC channels A-D (= fine-tune the DAC code):
 
-NB: the channels map to the panel as follows: A (top left), B (top right), C (bottom right), D (bottom left). If you happen to have a module with **trimpots**, first follow the steps described [here](https://github.com/mxmxmx/O_C/wiki/trimpots). 
+NB: the channels map to the panel as follows: A (top left), B (top right), C (bottom left), D (bottom right).  
 
 - Start with **channel A**: connect your multimeter to the channel A output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement). 
 
