@@ -120,7 +120,7 @@ O&C plus a thermionic tube out of a MIG 19, by Matrix Modulator:
 
 [![Alt text](https://img.youtube.com/vi/olKypB3gsTc/0.jpg)](https://www.youtube.com/watch?v=olKypB3gsTc)
 
-Four tracks/patches using O&C in various ways, by nectar, aka nectarios:
+Lots of tracks/patches using O&C in various ways, by nectar, aka nectarios:
 
 [![Alt text](https://img.youtube.com/vi/3xlzd1J07ks/0.jpg)](https://www.youtube.com/watch?v=3xlzd1J07ks)
 
@@ -129,6 +129,8 @@ Four tracks/patches using O&C in various ways, by nectar, aka nectarios:
 [![Alt text](https://img.youtube.com/vi/LaEuylQU3wk/0.jpg)](https://www.youtube.com/watch?v=LaEuylQU3wk)
 
 [![Alt text](https://img.youtube.com/vi/6A4bZFb19Bg/0.jpg)](https://www.youtube.com/watch?v=6A4bZFb19Bg)
+
+[![Alt text](https://img.youtube.com/vi/K4mDRJUe_Zg/0.jpg)](https://www.youtube.com/watch?v=K4mDRJUe_Zg)
 
 Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued app in O&C to provide three envelopes.
 
