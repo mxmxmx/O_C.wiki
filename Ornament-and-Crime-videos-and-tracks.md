@@ -217,3 +217,9 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 ## aster (aka aster raster on MW, or Dominic van Horn in real life)
 
 * [Very pretty tinkly/strummed ambient track](https://soundcloud.com/asterlovesyou)
+
+## hyena (aka Giona Vinti)
+
+* [a fabulous track showing off the evolving harmonic sequencing capabilities of the _Automatonnetz_ app in O&C](https://soundcloud.com/hyena/giona-vinti-ornament-1-feat-automatonnetz)
+
+* [an atmospheric/percussive track using the _CopierMaschine_ app in O&C](https://soundcloud.com/hyena/giona-vinti-ornament-2-feat-copier-maschine)
