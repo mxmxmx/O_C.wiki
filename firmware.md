@@ -62,7 +62,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 - once the libraries and the source code for Ornaments and Crimes are in place, you should be able to **compile** the Ornaments & Crimes firmware. Open the file called **o_c_REV.ino**. now make sure you:
 
       - 1) select teensy 3.2/3.1 in `Tools>Board`. and 
-      - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
+      - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`. and
       - 3) select 'Faster' (= o2) in `Tools>Optimize` (teensyduino 1.34 and later)
 
 - things should look somewhat like this:
