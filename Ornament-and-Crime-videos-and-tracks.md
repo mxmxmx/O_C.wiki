@@ -165,6 +165,16 @@ Detailed patch notes [here](https://goo.gl/fSvQbU).
 
 [![Alt text](https://img.youtube.com/vi/rAXbsqRKLjY/0.jpg)](https://www.youtube.com/watch?v=rAXbsqRKLjY)
 
+## Franman Corvette (see [also][A very nice entry by Franman Corvette])
+
+A Christmas trance track using O&C
+
+[![Alt text](https://img.youtube.com/vi/1Z1DaELEGxs/0.jpg)](https://www.youtube.com/watch?v=1Z1DaELEGxs)
+
+...and a New Year's Resolution track, also using O&C
+
+[![Alt text](https://img.youtube.com/vi/wHn-q98lmTo/0.jpg)](https://www.youtube.com/watch?v=wHn-q98lmTo)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
