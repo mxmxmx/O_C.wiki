@@ -167,8 +167,6 @@ Detailed patch notes [here](https://goo.gl/fSvQbU).
 
 ## Franman Corvette 
 
-See [also][A very nice entry by Franman Corvette]
-
 A Christmas trance track using O&C
 
 [![Alt text](https://img.youtube.com/vi/1Z1DaELEGxs/0.jpg)](https://www.youtube.com/watch?v=1Z1DaELEGxs)
@@ -176,6 +174,12 @@ A Christmas trance track using O&C
 ...and a New Year's Resolution track, also using O&C
 
 [![Alt text](https://img.youtube.com/vi/wHn-q98lmTo/0.jpg)](https://www.youtube.com/watch?v=wHn-q98lmTo)
+
+## mylarmelodies
+
+Euclidean rhythms using the Piqued app in O&C
+
+[![Alt text](https://img.youtube.com/vi/91PTAZguaSY/0.jpg)](https://www.youtube.com/watch?v=91PTAZguaSY)
 
 # Sound tracks
 
