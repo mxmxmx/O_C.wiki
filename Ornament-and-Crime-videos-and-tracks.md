@@ -165,9 +165,7 @@ Detailed patch notes [here](https://goo.gl/fSvQbU).
 
 [![Alt text](https://img.youtube.com/vi/rAXbsqRKLjY/0.jpg)](https://www.youtube.com/watch?v=rAXbsqRKLjY)
 
-## Franman Corvette 
-
-A Christmas trance track using O&C
+Franman Corvette creates a Christmas carol using O&C
 
 [![Alt text](https://img.youtube.com/vi/1Z1DaELEGxs/0.jpg)](https://www.youtube.com/watch?v=1Z1DaELEGxs)
 
@@ -175,11 +173,11 @@ A Christmas trance track using O&C
 
 [![Alt text](https://img.youtube.com/vi/wHn-q98lmTo/0.jpg)](https://www.youtube.com/watch?v=wHn-q98lmTo)
 
-## mylarmelodies
+mylarmelodies uses Euclidean rhythms in the Piqued app in O&C
 
-Euclidean rhythms using the Piqued app in O&C
+[![Alt text](https://img.youtube.com/vi/91PTAZguaSY/0.jpg)](https://www.youtube.com/watch?v=
 
-[![Alt text](https://img.youtube.com/vi/91PTAZguaSY/0.jpg)](https://www.youtube.com/watch?v=91PTAZguaSY)
+Amane Take, based in Tokyo, uses an O&C in a minimalist rack with a Minome Arc to create a lovely evolving soundscape, [on Instagram](https://www.instagram.com/p/BO8h4mOjcPx/).
 
 # Sound tracks
 
