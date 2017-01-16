@@ -120,6 +120,10 @@ O&C plus a thermionic tube out of a MIG 19, by Matrix Modulator:
 
 [![Alt text](https://img.youtube.com/vi/olKypB3gsTc/0.jpg)](https://www.youtube.com/watch?v=olKypB3gsTc)
 
+A long drone track, Pulsar Emissions, also by Matrix Modulator:
+
+[![Alt text](https://img.youtube.com/vi/WXDm1ym1aWg/0.jpg)](https://www.youtube.com/watch?v=WXDm1ym1aWg)
+
 Lots of tracks/patches using O&C in various ways, by nectar, aka nectarios:
 
 [![Alt text](https://img.youtube.com/vi/3xlzd1J07ks/0.jpg)](https://www.youtube.com/watch?v=3xlzd1J07ks)
