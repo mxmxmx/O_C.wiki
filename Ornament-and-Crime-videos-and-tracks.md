@@ -233,6 +233,7 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 
 * [Timbral sequencing using the Turing Machines in the Quantermain app](https://soundcloud.com/franman69/oc-machine)
 * [All four Turing Machines in Quantermain sequencing Mutable Rings and Clouds](https://soundcloud.com/franman69/exotic-turing-ornaments-crimes)
+* [Funky turclidean melodies using O&C](https://soundcloud.com/franman69/turclidean-0117)
 
 ## azalea (aka timoka on MW)
 
