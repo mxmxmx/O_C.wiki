@@ -21,6 +21,7 @@
 * _Piqued_
   * segment duration multiplier settings have been added, one each for the attack, decay and release segments. The duration multiplication goes from 1 to 8192, making very slow envelopes possible.
   * The `Hard Reset` setting has been split into two settings, one which affects the attack segment, and the other which affects the decay and release segments, and 45 different behaviours can be specified for each. This allows fine-tuning of the reset (re-trigger) behaviour when a new trigger/gate is received while an envelope is still in progress.
+  * added overall envelope `Amplitude` setting, and ability to use external control voltages for this, as well as a setting (`Sampled Ampl`) which determines whether the overall amplitude level is set continuously or just sampled each time a new trigger/gate is received.
 
 * _Viznutcracker, sweet!_
   * added a `Pitch` parameter, which sort-of controls the pitch or frequency of each equation, in a manner different to the `Speed` parameter - but still nothing like a 1V/octave VCO. Thanks to **tuukka,j** on MW for suggesting this and to **colb** (Colin) on MW for providing details of how this might be implemented.
