@@ -17,6 +17,7 @@
 
 * _Quadraturia_
   * added several slower speed ranges, with the slowest ("cosmological") taking over 18 hours to complete one cycle.
+  * added `Output range` and `Offset` parameters, affecting all channels, to permit unipolar output without having to use external voltage processors.
 
 * _Piqued_
   * segment duration multiplier settings have been added, one each for the attack, decay and release segments. The duration multiplication goes from 1 to 8192, making very slow envelopes possible.
