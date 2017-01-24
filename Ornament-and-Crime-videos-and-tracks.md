@@ -248,3 +248,7 @@ Some tracks featuring Ornament & Crime by Bennelong Bicyclist
 * [a fabulous track showing off the evolving harmonic sequencing capabilities of the _Automatonnetz_ app in O&C](https://soundcloud.com/hyena/giona-vinti-ornament-1-feat-automatonnetz)
 
 * [an atmospheric/percussive track using the _CopierMaschine_ app in O&C](https://soundcloud.com/hyena/giona-vinti-ornament-2-feat-copier-maschine)
+
+## Raven_Martin
+
+* [a really interesting use of the _Harrington 1200_ app in O&C, driven by a Malekko Varigate 8](https://soundcloud.com/tomravenmartin/neo-riemannian-study) (more details in the track notes on SoundCloud)
