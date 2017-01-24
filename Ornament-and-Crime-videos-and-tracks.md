@@ -138,6 +138,8 @@ Lots of tracks/patches using O&C in various ways, by nectar, aka nectarios:
 
 [![Alt text](https://img.youtube.com/vi/K4mDRJUe_Zg/0.jpg)](https://www.youtube.com/watch?v=K4mDRJUe_Zg)
 
+[![Alt text](https://img.youtube.com/vi/9IGAQRpuyBw/0.jpg)](https://www.youtube.com/watch?v=9IGAQRpuyBw)
+
 Nice two-voice melodic track from a small rack by Luke Killen, using the Piqued app in O&C to provide three envelopes.
 
 [![Alt text](https://img.youtube.com/vi/Yjy8RH6Z6zk/0.jpg)](https://www.youtube.com/watch?v=Yjy8RH6Z6zk)
