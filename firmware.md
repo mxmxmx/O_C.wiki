@@ -17,7 +17,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 ### step 2): download the binary HEX file
 
-- download the latest released version of the Ornaments and Crimes firmware image file from https://github.com/patrickdowling/O_C/releases
+- download the latest released version of the Ornaments and Crimes firmware image file from https://github.com/mxmxmx/O_C/releases
 
 ### step 3): open the HEX file in the Teensy Loader
 
