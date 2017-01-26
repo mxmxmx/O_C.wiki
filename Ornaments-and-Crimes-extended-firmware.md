@@ -1,5 +1,7 @@
 # Ornaments & Crimes v1.1.x: Extended Firmware for the Ornament & Crime DIY eurorack module
 
+The documentation on this page refers to v1.1.x firmware for Ornament & Crime. **The most recent version of the firmware is v1.2 and documentation for it can be found [here](https://github.com/mxmxmx/O_C/wiki/V1.2--documentation).**
+
 ![welcome](https://c1.staticflickr.com/9/8081/29067972953_84e42ba7ac_k.jpg)
 
 - **Ornaments & Crimes** is a collaborative [open-source](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s)) project by Patrick Dowling (aka pld), mxmxmx and Tim Churches (aka bennelong.bicyclist). It (considerably) extends the original firmware for the Ornament & Crime (O+C) DIY eurorack module, designed by mxmxmx. 
