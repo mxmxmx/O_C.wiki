@@ -16,7 +16,7 @@
 * _Quantermain_
   * added Integer Sequences as an additional internal CV source (these are the same as the integer sequences added to _CopierMaschine_). Available integer sequences include digits of transcendental mathematical constants, and fractal and semi-fractal integer sequences. External voltage control of several parameters for each of these sequences is provided.
   * added octave transposition up or down via a gate signal on each of the trigger inputs (TR1 to TR4) when in continuous quantisation modes (feature suggested by _timoka_ on MW).
-  * unused inputs can now be mapped to basic channel parameters (ie, when using inputs other than the nominal/default sample input).
+  * unused inputs can now be re-mapped to basic channel parameters (root, scale mask, etc) (ie, when using inputs other than the nominal/default sample input).
 
 * _Quadraturia_
   * added several slower speed ranges, with the slowest ("cosmological") taking over 18 hours to complete one cycle.
