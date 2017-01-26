@@ -49,7 +49,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 - or clone the repo (with git) and put the folder in your libraries folder.
 
 ### step 3): clone or download the firmware source code repository to your computer
-- clone from https://github.com/mxmxmx/O_C
+- clone from https://github.com/mxmxmx/O_C or download the [.zip](https://github.com/mxmxmx/O_C/archive/master.zip) file.
 - use the master branch (which is the default) - the master branch contains the latest "production" released code
 - the develop and other branches contain bleeding-edge code which may or may not contain bugs
   
