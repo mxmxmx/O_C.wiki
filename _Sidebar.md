@@ -6,6 +6,6 @@
 
 [calibration](https://github.com/mxmxmx/O_C/wiki/calibration)
 
-[Ornaments & Crimes extended firmware documentation](https://github.com/mxmxmx/O_C/wiki/Ornaments-and-Crimes-extended-firmware)
+[Ornaments & Crimes extended firmware documentation](https://github.com/mxmxmx/O_C/wiki/V1.2--documentation)
 
 [Videos and sound tracks about or which feature Ornament(s) & Crime(s)](https://github.com/mxmxmx/O_C/wiki/Ornament-and-Crime-videos-and-tracks)
