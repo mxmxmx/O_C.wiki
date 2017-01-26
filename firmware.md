@@ -50,10 +50,10 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 ### step 3): overclock
 
-- NB: as of teensyduino 1.30, the option `120 MHz optimized (overclock)` is **enabled by default**; edits to boards.txt are no longer necessary. for versions prior to 1.30, go [here](https://github.com/mxmxmx/O_C/wiki/overclock).
+- NB: as of teensyduino 1.30, the option `120 MHz optimized (overclock)` is **enabled by default**; edits to boards.txt are no longer necessary. for versions prior to 1.30, go [here](https://github.com/mxmxmx/O_C/wiki/overclock) (or better yet, update your install).
 
 ### step 4): clone or download the firmware source code repository to your computer
-- clone from https://github.com/patrickdowling/O_C
+- clone from https://github.com/mxmxmx/O_C
 - use the master branch (which is the default) - the master branch contains the latest "production" released code
 - the develop and other branches contain bleeding-edge code which may or may not contain bugs
   
