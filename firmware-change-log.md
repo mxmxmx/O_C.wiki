@@ -1,6 +1,8 @@
 ### CHANGELOG
 
 #### Changes between v1.1 and v1.2
+* General operation
+  * added a _saving..._ confirmation message when settings are saved. The module now pauses operation momentarily during the settings save procedure
 
 * _CopierMaschine_
   * added Turing Machine, Bytebeats and Integer Sequences internal CV sources, with external voltage control over their parameters
