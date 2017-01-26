@@ -34,7 +34,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 ### step 1): get the IDE
 
-- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you have/install a **compatible** version: at the time of writing, that's arduino 1.6.8 through 1.8.1 and teensyduino 1.30-1.35, respectively. more recent versions (ideally) should work, too, but there's no guarantee they do. (we try to keep things in sync with up-to-date releases, but the arduino IDE is a moving target ...)
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you have/install a **compatible** version: at the time of writing, that's arduino 1.6.8 through 1.8.1 and teensyduino 1.35, respectively. more recent versions (ideally) should work, too, but there's no guarantee they do. (we try to keep things in sync with up-to-date releases, but the arduino IDE is a moving target ...)
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
@@ -48,16 +48,12 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 - or clone the repo (with git) and put the folder in your libraries folder.
 
-### step 3): overclock
-
-- NB: as of teensyduino 1.30, the option `120 MHz optimized (overclock)` is **enabled by default**; edits to boards.txt are no longer necessary. for versions prior to 1.30, go [here](https://github.com/mxmxmx/O_C/wiki/overclock) (or better yet, update your install).
-
-### step 4): clone or download the firmware source code repository to your computer
+### step 3): clone or download the firmware source code repository to your computer
 - clone from https://github.com/mxmxmx/O_C
 - use the master branch (which is the default) - the master branch contains the latest "production" released code
 - the develop and other branches contain bleeding-edge code which may or may not contain bugs
   
-### step 5): compile
+### step 4): compile
 
 - once the libraries and the source code for Ornaments and Crimes are in place, you should be able to **compile** the Ornaments & Crimes firmware. Open the file called **o_c_REV.ino**. now make sure you:
 
