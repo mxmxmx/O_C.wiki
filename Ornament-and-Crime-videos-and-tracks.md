@@ -187,9 +187,13 @@ mylarmelodies uses Euclidean rhythms in the Piqued app in O&C
 
 Amane Take, based in Tokyo, uses an O&C in a minimalist rack with a Monome Arc to create a lovely evolving soundscape, [on Instagram](https://www.instagram.com/p/BO8h4mOjcPx/).
 
-DRD_Tutorials makes excellent use of the Harrington 1200 app in O&C, complete with patch notes:
+DRD_Tutorials (Daniel R. Dehaan) makes excellent use of the Harrington 1200 app in O&C, complete with patch notes:
 
 [![Alt text](https://img.youtube.com/vi/i0MBaY0SsGo/0.jpg)](https://www.youtube.com/watch?v=i0MBaY0SsGo)
+
+A very relaxing drone by DRD_Tutorials (Daniel R. Dehaan) making use of _Quadraturia_ in O&C for modulation:
+
+[![Alt text](https://img.youtube.com/vi/oqX6KPtcFG8/0.jpg)](https://www.youtube.com/watch?v=oqX6KPtcFG8)
 
 # Sound tracks
 
