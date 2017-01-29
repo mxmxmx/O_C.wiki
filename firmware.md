@@ -27,8 +27,8 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 - click the Program icon, or choose Program from the Operation menu in Teensy Loader
   - you should briefly see a progress bar as the firmware is uploaded
 - click the reboot icon or chose Operation | Reboot
-- your O+C should come to life
-- proceed to Calibration
+- your O+C should now run the updated firmware (resp. come to life, if newly built)
+- if this is a **newly built** module, proceed to Calibration (just updating the firmware doesn't require re-calibration)
 
 ## method B: compiling the firmware:
 
