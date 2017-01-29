@@ -152,10 +152,10 @@ A comprehensively documented build log has kindly been contributed by justin3am,
    - all outputs are stuck at ~ 6.25V: in this case, communication with the DAC typically isn't working properly. double check (reflow) the **SPI signals** from the teensy to the DAC; that's DAC pins 9, 10, 11 in particular (also double-check DAC pins 13 - 16).  
    - only some of the outputs work properly: in this case, chances are something's off with the output stage (corresponding to the misbehaving channel). check the dual op-amps and surrounding passives.
    - the DAC works (in principle), but calibration points > 0V cannot be tuned properly / are way off: in this case, typically one of the outputs is shorted into 0V. check the jacks for shorts.
-   - some or all of the CV inputs aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder first (= enter app selection menu), and then clicking the left encoder. hit the left encoder 3 times to get to the ADC debug menu, which shows the raw ADC values:
+   - some or all of the CV inputs aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder (= enter app selection menu), and then clicking the left encoder. hit the left encoder three times to go to the ADC debug menu, which shows the raw ADC values:
      - with **no** signals patched, the rightmost column should show a value of ~ `2730` for all the four inputs: that's the offset at the ADC pins (= 2.2V). 
-     - if that's not the case for **all **channels, most likely there's no -5V; check the LM4040 is working properly; also check the `100R` resistors on the top side of the PCB. 
-     - if only some of the channels are off (in terms of the offset), check the `75k` resistors.
+     - if **none** of the channels shows a value of ~ `2730`, most likely there's no -5V: check the LM4040 is working properly; also check the `100R` resistors on the top side of the PCB (forgot them? used 100**k** instead of 100R?); lastly, check the MCP6004: is this ok / working properly otherwise?
+     - if only some of the channels don't show a value of ~ `2730`, check the `75k` resistors.
    - clock input TR3 isn't working; if you're positive the transistor is ok: there's a via very close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
 
 ### * dual op-amps must be oriented like so; this is pin 1:
