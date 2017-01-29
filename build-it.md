@@ -25,8 +25,9 @@
 - [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcbs)
 - [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcbs)
 
-#### notes:
+#### [troubleshooting](https://github.com/mxmxmx/O_C/wiki/build-it#trouble-shooting).
 
+#### notes:
 
 - **make sure to take a look** at the note re: [OLED](https://github.com/mxmxmx/O_C/wiki/build-it#oled) below.
 
@@ -37,8 +38,6 @@
   - 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **`Q`** is where the four NPN transistors go. 
 
   - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but `75k` resistors. 
-
-- [troubleshooting](https://github.com/mxmxmx/O_C/wiki/build-it#trouble-shooting)
 
 # populating the board:
  
