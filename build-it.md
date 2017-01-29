@@ -153,9 +153,10 @@ A comprehensively documented build log has kindly been contributed by justin3am,
    - only some of the outputs work properly: in this case, chances are something's off with the output stage (corresponding to the misbehaving channel). check the dual op-amps and surrounding passives.
    - the DAC works (in principle), but calibration points > 0V cannot be tuned properly / are way off: in this case, typically one of the outputs is shorted into 0V. check the jacks for shorts.
    - some or all of the CV inputs aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder (= enter app selection menu), and then clicking the left encoder. hit the left encoder three times to go to the ADC debug menu, which shows the raw ADC values:
-     - with **no** signals patched, the rightmost column should show a value of ~ `2730` for all the four inputs: that's the offset at the ADC pins (= 2.2V). 
-     - if **none** of the channels shows a value of ~ `2730`, most likely there's no -5V: check the LM4040 is working properly; also check the `100R` resistors on the top side of the PCB (forgot them? used 100**k** instead of 100R?); lastly, check the MCP6004: is this ok / working properly otherwise?
+     - with **no** signals patched, the **rightmost** column should show a value of ~ `2730` for all the four inputs: that's the offset at the ADC pins (= 2.2V =~ 2/3*4096). 
+     - if **none** of the channels shows a value of ~ `2730`, most likely there's no -5V offset: check the LM4040 is working properly/actually outputting -5V; also check the `100R` resistors on the top side of the PCB (forgot them? used 100**k** instead of 100R?); lastly, check the MCP6004: is this ok / working properly otherwise?
      - if only some of the channels don't show a value of ~ `2730`, check the `75k` resistors.
+     - if the offsets are all ok (all columns showing ~ `2730`), but individual CV channels don't register a signal, check the `100k` (input) resistors.
    - clock input TR3 isn't working; if you're positive the transistor is ok: there's a via very close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
 
 ### * dual op-amps must be oriented like so; this is pin 1:
