@@ -17,7 +17,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 ### step 2): download the binary HEX file
 
-- download the latest released version of the Ornaments and Crimes firmware image file from https://github.com/mxmxmx/O_C/releases
+- download the latest released version of the Ornaments and Crimes firmware image file (.hex) from https://github.com/mxmxmx/O_C/releases
 
 ### step 3): open the HEX file in the Teensy Loader
 
@@ -26,9 +26,9 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 - press the program push switch on the Teensy board (on the back of the O+C module)
 - click the Program icon, or choose Program from the Operation menu in Teensy Loader
   - you should briefly see a progress bar as the firmware is uploaded
-- click the reboot icon or chose Operation | Reboot
+- click the reboot icon or choose Operation | Reboot
 - your O+C should now run the updated firmware (resp. come to life, if newly built)
-- if this is a **newly built** module, proceed to Calibration (just updating the firmware doesn't require re-calibration)
+- if this is a **newly built** module, proceed to [Calibration](https://github.com/mxmxmx/O_C/wiki/calibration) (just updating the firmware doesn't require re-calibration)
 
 ## method B: compiling the firmware:
 
@@ -67,4 +67,4 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 
 - compile. and download to your board (since you've cut the usb trace, the module needs to be powered from your eurorack PSU): the display should come to life now.
 
-- proceed to Calibration
+-  if this is a **newly built** module, proceed to [Calibration](https://github.com/mxmxmx/O_C/wiki/calibration) (just updating the firmware doesn't require re-calibration).
