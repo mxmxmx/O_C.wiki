@@ -139,13 +139,24 @@ A comprehensively documented build log has kindly been contributed by justin3am,
 
 - if things don't work out as expected/intended, here's a few things that you might want to check:
 
-    - if you've used a panel made from conducting material (e.g. aluminium), do the OLED pins touch the panel? (they shouldn't)
-    - op amps oriented correctly? (check the component overlay linked above and see pic below*)
-    - any solder bridges? (reflow tricky parts, just to make sure)
+    - if you've used a panel made from conducting material (e.g. aluminium), do the OLED pins touch the panel? (they shouldn't).
+    - op-amps oriented correctly? (check the component overlay linked above and see pic below*)
+    - any solder bridges? (reflow tricky parts, just to make sure).
     - forgot to solder the components on the top side of the board (ADP150 etc)?
     - power rails and reference voltages doing ok? -- here's a few points to test:
 
 ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
+
+- common symptoms include:
+
+   - all outputs are stuck at ~ 6.25V: in this case, communication with the DAC typically isn't working properly. double check (reflow) the **SPI signals** from the teensy to the DAC; that's DAC pins 9, 10, 11 in particular (also double-check DAC pins 13 - 16).  
+   - only some of the outputs work properly: in this case, chances are something's off with the output stage (corresponding to the misbehaving channel). check the dual op-amps and surrounding passives.
+   - the DAC works (in principle), but calibration points > 0V cannot be tuned properly / are way off: in this case, typically one of the outputs is shorted into 0V. check the jacks for shorts.
+   - some or all of the CV inputs aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder first (= enter app selection menu), and then clicking the left encoder. hit the left encoder 3 times to get to the ADC debug menu, which shows the raw ADC values:
+     - with **no** signals patched, the rightmost column should show a value of ~ `2730` for all the four inputs: that's the offset at the ADC pins (= 2.2V). 
+     - if that's not the case for **all **channels, most likely there's no -5V; check the LM4040 is working properly; also check the `100R` resistors on the top side of the PCB. 
+     - if only some of the channels are off (in terms of the offset), check the `75k` resistors.
+   - clock input TR3 isn't working; if you're positive the transistor is ok: there's a via very close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
 
 ### * dual op-amps must be oriented like so; this is pin 1:
 
