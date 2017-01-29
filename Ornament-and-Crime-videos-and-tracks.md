@@ -191,6 +191,10 @@ Franman Corvette creates a Christmas carol using O&C
 
 [![Alt text](https://img.youtube.com/vi/wHn-q98lmTo/0.jpg)](https://www.youtube.com/watch?v=wHn-q98lmTo)
 
+...and some serious funk using O&C
+
+[![Alt text](https://img.youtube.com/vi/5Gij6u7Brp0/0.jpg)](https://www.youtube.com/watch?v=5Gij6u7Brp0)
+
 mylarmelodies uses Euclidean rhythms in the Piqued app in O&C
 
 [![Alt text](https://img.youtube.com/vi/91PTAZguaSY/0.jpg)](https://www.youtube.com/watch?v=91PTAZguaSY)
