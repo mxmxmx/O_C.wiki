@@ -21,7 +21,7 @@
 
 #### component overlay:
 
-- [rev.2e](https://c1.staticflickr.com/9/8717/28183612163_3f82e0ba23_k.jpg) (red pcbs)
+- [rev.2e](https://c1.staticflickr.com/9/8717/28183612163_6b990a9d25_o.png) (red pcbs)
 - [rev.2d](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) (red pcbs)
 - [rev.2c](https://c2.staticflickr.com/2/1572/26616844311_cb71c91ef4_o.png) (yellow pcbs)
 
