@@ -1,13 +1,13 @@
 Ornaments & Crimes is free, open-source software (firmware) for the Ornament + Crime module. The licenses under which the software is released permit anyone to freely install and use the firmware on copies of the module, to modify it, and to provide copies to others. Third-party module manufacturers who re-use portions of the O+C software in their modules or devices should ensure that they meet the obligations imposed by the licenses under which the O+C source code is released - details are [here](https://github.com/mxmxmx/O_C/wiki/Licensing-of-Ornament(s)---and-Crime(s)).
 
-#There are two ways of getting the firmware onto your module:
+##There are two ways of getting the firmware onto your module:
 
 - [Method A](https://github.com/mxmxmx/O_C/wiki/firmware#method-a-uploading-the-hex-file): upload a pre-compiled HEX file. this is easy and quick. or
 - [Method B](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware): install the Arduino IDE and the Teensyduino add-on and compile the code yourself. this option is required if you wanted to hack the code, etc.
 - either way, you'll need: a **micro-usb cable** (make sure this isn't for charging only, but data transfer).
 - NB: the following steps assume that you have cut the **usb trace**. see [here](https://github.com/mxmxmx/O_C/wiki/build-it#finally-prepare-the-teensy).
 
-## method A: uploading the HEX file
+# method A: uploading the HEX file
 
 ### step 1): install the Teensy Loader program
 
@@ -28,7 +28,7 @@ Ornaments & Crimes is free, open-source software (firmware) for the Ornament + C
 - your O+C should now run the updated firmware (resp. come to life, if newly built)
 - if this is a **newly built** module, proceed to [Calibration](https://github.com/mxmxmx/O_C/wiki/calibration) (just updating the firmware doesn't require re-calibration)
 
-## method B: compiling the firmware:
+# method B: compiling the firmware:
 
 ### step 1): get the IDE
 
