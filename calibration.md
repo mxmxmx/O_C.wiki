@@ -7,7 +7,7 @@
 
 - The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
 
-- To adjust the gain, DAC code and CV offset, you'll need a **good multimeter**; ideally, 40000 counts or better (often described as 4 3/4 digits or better).
+- To adjust the DAC code, you'll need a **good multimeter**; ideally, 40000 counts or better (often described as 4 3/4 digits or better).
 
 - Note that at each step, you click the **right encoder** to proceed, or click the left encoder to go back one step. Rotating the **left encoder** clockwise also advances through the calibration steps, and anticlockwise steps back through the calibration steps.
 
