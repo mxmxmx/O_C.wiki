@@ -159,6 +159,6 @@ A comprehensively documented build log has kindly been contributed by justin3am,
      - with **no** signals patched, the **rightmost** column should show a value of ca. ~ `2730` for _all_ four inputs: that's the voltage offset at the ADC pins (which should be: `2.2V =~ 2/3*3.3V < > 2730 =~ 2/3*4096`). 
      - if **none** of the channels shows a value of ~ `2730`, most likely there is no -5V offset: check the LM4040 is working properly/actually outputting -5V; also check the `100R` resistors on the top side of the PCB (forgot them? used 100**k** instead of 100R?); lastly, check the MCP6004: is this ok / working properly otherwise?
      - if only **some** of the channels don't show a value of ~ `2730`, check the `75k` resistors.
-     - if the offsets are all ok (all columns showing ~ `2730`), but individual CV channels don't register a signal, check the `100k` (input) resistors.
+     - if the offsets are all ok (all channels showing ~ `2730`), but individual CV channels don't register a signal, check the `100k` (input) resistors.
    - some of **clock inputs** aren't working: check the four transistors and associated passives (in the lower right half of the PCB/where it says `Q`).
    - clock input `TR3` isn't working; if you're positive the transistor is ok: there's a via fairly close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
