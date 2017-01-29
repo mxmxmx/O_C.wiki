@@ -22,6 +22,16 @@ Many thanks to Joe Caputo at [https://www.voltagecontrollab.com](Voltage Control
 
 [![Alt text](https://img.youtube.com/vi/Fg9zHKSWPNQ/0.jpg)](https://www.youtube.com/watch?v=Fg9zHKSWPNQ)
 
+### Tutorial videos by Daniel Jung
+
+A very useful explanation of how to use the _Sequins_ two-channel sequencer in v1.2 firmware for O&C
+
+[![Alt text](https://img.youtube.com/vi/D98spwnf310/0.jpg)](https://www.youtube.com/watch?v=D98spwnf310)
+
+Instructions on how to use O&C with a Korg MS-20 or other Hz/V synth, via a Harvestman English tear voltage convertor:
+
+[![Alt text](https://img.youtube.com/vi/_SYe1CGNdE8/0.jpg)](https://www.youtube.com/watch?v=_SYe1CGNdE8)
+
 ### Ornament & Crime entries in the Modular Podcast #3modulechallenge
 
 A very nice entry by Franman Corvette:
