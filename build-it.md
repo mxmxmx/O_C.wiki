@@ -135,7 +135,7 @@ A comprehensively documented build log has kindly been contributed by justin3am,
 
 ----------
 
-###trouble shooting
+#trouble shooting
 
 - if things don't work out as expected/intended, here's a few things that you might want to check:
 
@@ -147,7 +147,7 @@ A comprehensively documented build log has kindly been contributed by justin3am,
 
 ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
 
-- common symptoms include:
+- **common symptoms** include:
 
    - all outputs are stuck at ~ 6.25V: in this case, communication with the DAC typically isn't working properly. double check (reflow) the **SPI signals** from the teensy to the DAC; that's DAC pins 9, 10, 11 in particular (also double-check DAC pins 13 - 16).  
    - only some of the outputs work properly: in this case, chances are something's off with the output stage (corresponding to the misbehaving channel). check the dual op-amps and surrounding passives.
