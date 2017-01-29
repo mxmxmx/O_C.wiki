@@ -32,11 +32,13 @@
 
 - NB: versions **prior** to 2e: 
 
-  - 1) populating the board is/should be fairly straightforward: with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. no special precautions required otherwise. 
+  - 1) with the **exception of the four `75k` resistors** (which go where it says `49k9`), and the four `560p` caps (which should go where it says `10n`), you can follow the values **printed on the board**. no special precautions required otherwise. 
 
   - 2) **ignore the 3-pin header** adjacent to the 2x14 teensy header, it's not needed; neither is the SOT-23 part labelled `LM4040-2.5` (top side). **`Q`** is where the four NPN transistors go. 
 
-  - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but 75k resistors. 
+  - 3) as noted in the BOM, it's preferable to use **0.1% resistors**, _not_ 2k trimpots for the output stage (= the stuff around the dual op amps) (that's **irrespective** of the version of the board that you might have). ditto for the input stage, **don't use the trimpot**, but `75k` resistors. 
+
+- [troubleshooting](https://github.com/mxmxmx/O_C/wiki/build-it#trouble-shooting)
 
 # populating the board:
  
@@ -140,25 +142,21 @@ A comprehensively documented build log has kindly been contributed by justin3am,
 - if things don't work out as expected/intended, here's a few things that you might want to check:
 
     - if you've used a panel made from conducting material (e.g. aluminium), do the OLED pins touch the panel? (they shouldn't).
-    - op-amps oriented correctly? (check the component overlay linked above and see pic below*)
+    - op-amps oriented correctly? (see the pic and component overlay linked above)
     - any solder bridges? (reflow tricky parts, just to make sure).
     - forgot to solder the components on the top side of the board (ADP150 etc)?
     - power rails and reference voltages doing ok? -- here's a few points to test:
 
-![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
+  ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
 
 - **common symptoms** include:
 
-   - all outputs are stuck at ~ 6.25V: in this case, communication with the DAC typically isn't working properly. double check (reflow) the **SPI signals** from the teensy to the DAC; that's DAC pins 9, 10, 11 in particular (also double-check DAC pins 13 - 16).  
+   - all outputs are **stuck at ~ 6.25V**: in this case, communication with the DAC typically isn't working properly. double check (reflow) the **SPI signals** from the teensy to the DAC; that's DAC pins 9, 10, 11 in particular (also double-check DAC pins 13 - 16).  
    - only some of the outputs work properly: in this case, chances are something's off with the output stage (corresponding to the misbehaving channel). check the dual op-amps and surrounding passives.
-   - the DAC works (in principle), but calibration points > 0V cannot be tuned properly / are way off: in this case, typically one of the outputs is shorted into 0V. check the jacks for shorts.
-   - some or all of the CV inputs aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder (= enter app selection menu), and then clicking the left encoder. hit the left encoder three times to go to the ADC debug menu, which shows the raw ADC values:
+   - the DAC seems to work (in principle), but **calibration points > 0V cannot be tuned properly** / are way off: in this case, typically one of the outputs is shorted into 0V. check the jacks for shorts.
+   - some or all of the **CV inputs** aren't working correctly: to further diagnose, there's a **debug menu** which can be entered by long-pressing the right encoder (= enter app selection menu), and then clicking the left encoder. hit the left encoder three times to go to the ADC debug menu, which shows the raw ADC values:
      - with **no** signals patched, the **rightmost** column should show a value of ~ `2730` for all the four inputs: that's the offset at the ADC pins (= 2.2V =~ 2/3*4096). 
      - if **none** of the channels shows a value of ~ `2730`, most likely there's no -5V offset: check the LM4040 is working properly/actually outputting -5V; also check the `100R` resistors on the top side of the PCB (forgot them? used 100**k** instead of 100R?); lastly, check the MCP6004: is this ok / working properly otherwise?
      - if only some of the channels don't show a value of ~ `2730`, check the `75k` resistors.
      - if the offsets are all ok (all columns showing ~ `2730`), but individual CV channels don't register a signal, check the `100k` (input) resistors.
-   - clock input TR3 isn't working; if you're positive the transistor is ok: there's a via very close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
-
-### * dual op-amps must be oriented like so; this is pin 1:
-
- ![](https://c1.staticflickr.com/9/8613/28576638812_7a94f176b4_k.jpg)
+   - clock input `TR3` isn't working; if you're positive the transistor is ok: there's a via very close to the teensy VIN pin and the 10uF cap nearby. double-check there's no short there.
