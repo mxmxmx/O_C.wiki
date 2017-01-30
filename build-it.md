@@ -116,7 +116,7 @@
 
  ![](https://c1.staticflickr.com/9/8640/29045338993_1742d4cff3_c.jpg)
 
-### finally. prepare the teensy. 
+### finally. prepare + insert the teensy. 
 
 - you have to **cut one trace** (†):
 
@@ -128,14 +128,12 @@
 
 ### done.
 
- ![](https://c1.staticflickr.com/9/8016/29538793842_6a1f8160bd_c.jpg)
-
 ----------
 
 #### (†) (note): 
 
 - cutting the trace is only a **precautionary** measure: it is to pre-empt people from powering the teensy dev-board simultaneously from USB and the eurorack PSU **when updating the firmware** (or when "debugging" code with serial USB); cutting the trace is **not** essential for the module to work. 
-- you can leave the trace intact as long as you remember to disconnect your module from the eurorack PSU when connecting a/the USB cable. in this case, the teensy will be powered from V_USB (5V) _via_ the USB-cable, which will be just as fine for the purposes of occasionally flashing the MCU. see the [T3.2 schematic](https://www.pjrc.com/teensy/schematic32.gif) for details.)
+- you can leave the trace intact as long as you remember to **disconnect** your module from the eurorack PSU when connecting a/the USB cable. in this case, the teensy will be powered from V_USB (= 5V) **via** the USB-cable, which will be just as fine for the purpose of occasionally flashing the MCU. see the [T3.2 schematic](https://www.pjrc.com/teensy/schematic32.gif) for details.
 
 ----------
 
