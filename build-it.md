@@ -1,5 +1,7 @@
 # building the thing
 
+![thething](https://c1.staticflickr.com/9/8016/29538793842_6a1f8160bd_c.jpg)
+
 #### bill of materials (BOM)
 
 - see [here](https://github.com/mxmxmx/O_C/wiki/bom_2d) (2d, 2e) (red pcbs)
