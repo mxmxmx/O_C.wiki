@@ -1,0 +1,40 @@
+#adding/modifying scales
+
+- the preset scales are defined in `braids_quantizer_scales.h`, and their corresponding names in `OC_scales.cpp`. 
+
+- a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
+
+    ```
+    struct Scale {
+      int16_t span;
+      size_t num_notes;
+      int16_t notes[16];
+    };
+    ```
+
+- where `span` gives span of the scale (`12 << 7` = 1536 = 1.000V = 1 octave = 1200 cents), `num_notes` the number of notes per scale, and `notes[16]` is an array containing the actual note values/intervals within that span. for 12-TET scales, those intervals will be multiples of `128` = 1 semitone = 100 cents. Or taking the **chromatic** scale as an example: in this case, `span` = 1536, `num_notes` = 12, and `notes` is an array of 12 elements at semitone intervals from 0 to 1408:
+
+```
+  // Semitones
+  { 12 << 7, 12, { 0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152, 1280, 1408} }
+```
+
+-  and analogously for scales with fewer elements, e.g. **Pentatonic minor** with only 5 notes:  
+
+```
+// Pentatonic minor 
+  { 12 << 7, 5, { 0, 384, 640, 896, 1280} }
+```
+
+- non-12-TET scales/intonations work much the same way, except the intervals won't be multiples of `128`; for example:
+
+```
+// bairagi 
+  { 12 << 7, 5, { 0, 115, 637, 899, 1275} },
+```
+
+- where `span` = 1200 cents (as before), `num_notes` = 5, and `notes[0]` = 0 , `notes[1]` = 115 =~ 90 cents, `notes[2]` = 637 =~ 498 cents, and so on.
+
+- the displayed names (short and long version) are stored in two arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
+
+- to add your own scale, you'll simply have to add the suitable **scale definition** to `const Scale scales[]`, and (at the corresponding array position) the short and long version of the **scale name** to `scale_names[]` and `scale_names_short[]`, respectively.
