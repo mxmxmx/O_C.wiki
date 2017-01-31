@@ -13,7 +13,7 @@
     ```
 
 - where 
-  - `span` defines the **span**, namely `12 << 7` (= `1536 `= `1.0V` = `1 octave` = `1200cents`), 
+  - `span` is the scale **span**, namely `12 << 7` (= `1536 `= `1.0V` = `1 octave` = `1200cents`), 
   - `num_notes` the **number of notes** per scale, and 
   - `notes[16]` is an array containing the actual note values within that span. 
 
@@ -38,7 +38,7 @@
   { 12 << 7, 5, { 0, 115, 637, 899, 1275} },
  ```
 
-- where `span` = 1200 cents (as before), `num_notes` = 5, and `notes[0] = 0`, `notes[1] = 115` =~ 90cents, `notes[2] = 637` =~ 498cents, and so on.
+- where `span` = 1200cents (as before), `num_notes = 5`, and `notes[0] = 0`, `notes[1] = 115` =~ **90cents**, `notes[2] = 637` =~ **498cents**, and so on.
 
 - the displayed names (short and long version) are stored in two arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
 
