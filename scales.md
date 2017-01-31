@@ -27,7 +27,7 @@
   { 12 << 7, 12, { 0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152, 1280, 1408} }
  ```
 
--  correspondingly, scales with fewer notes will have the same `span` but fewer elements, e.g. **Pentatonic minor** with only 5 notes (0 cents, 300 cents (minor third), 500 cents (fourth), 700 cents (fifth), 1000 cents (minor seventh)):  
+-  correspondingly, scales with fewer notes will have the same `span` but fewer elements, e.g. **Pentatonic minor** with only 5 notes (`0 cents`, `300 cents` (minor third), `500 cents` (fourth), `700 cents` (fifth), `1000 cents` (minor seventh)):  
 
  ```
 // Pentatonic minor 
