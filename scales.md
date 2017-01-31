@@ -12,7 +12,10 @@
     };
     ```
 
-- where `span` gives **span** of the scale (`12 << 7` = `1536 `= `1.000V` = `1 octave` = `1200 cents`), `num_notes` the **number of notes** per scale, and `notes[16]` is an array containing the actual note values within that span. 
+- where 
+  - `span` gives **span** of the scale (`12 << 7` = `1536 `= `1.000V` = `1 octave` = `1200 cents`), 
+  - `num_notes` the **number of notes** per scale, and 
+  - `notes[16]` is an array containing the actual note values within that span. 
 
 - for 12-TET scales, those intervals will be multiples of `128` = `0.0833V` = `1 semitone` = `100 cents`. Or taking the **chromatic** scale as an example: in this case, `span` = 1536, `num_notes` = 12, and `notes` is an array consisting of 12 elements at semitone intervals from 0 to 1408:
 
