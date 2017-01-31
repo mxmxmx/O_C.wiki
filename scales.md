@@ -1,6 +1,6 @@
 #adding/modifying scales
 
-- the preset scales are defined in `braids_quantizer_scales.h`, and their corresponding names in `OC_scales.cpp`. 
+- the **preset** scales are defined in `braids_quantizer_scales.h`, with their corresponding names in `OC_scales.cpp`. 
 
 - a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
 
@@ -12,16 +12,16 @@
     };
     ```
 
-- where `span` gives span of the scale (`12 << 7` = 1536 = 1.000V = 1 octave = 1200 cents), `num_notes` the number of notes per scale, and `notes[16]` is an array containing the actual note values/intervals within that span. 
+- where `span` gives **span** of the scale (`12 << 7` = `1536 `= `1.000V` = `1 octave` = `1200 cents`), `num_notes` the **number of notes** per scale, and `notes[16]` is an array containing the actual note values within that span. 
 
-- for 12-TET scales, those intervals will be multiples of `128` = 1 semitone = 100 cents. Or taking the **chromatic** scale as an example: in this case, `span` = 1536, `num_notes` = 12, and `notes` is an array of 12 elements at semitone intervals from 0 to 1408:
+- for 12-TET scales, those intervals will be multiples of `128` = `0.0833V` = `1 semitone` = `100 cents`. Or taking the **chromatic** scale as an example: in this case, `span` = 1536, `num_notes` = 12, and `notes` is an array consisting of 12 elements at semitone intervals from 0 to 1408:
 
  ```
   // Semitones
   { 12 << 7, 12, { 0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152, 1280, 1408} }
  ```
 
--  and analogously for scales with fewer elements, e.g. **Pentatonic minor** with only 5 notes:  
+-  correspondingly, scales with fewer notes will have the same `span` but fewer elements, e.g. **Pentatonic minor** with only 5 notes:  
 
  ```
 // Pentatonic minor 
