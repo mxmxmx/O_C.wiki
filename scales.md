@@ -34,13 +34,18 @@
   { 12 << 7, 5, { 0, 384, 640, 896, 1280} }
  ```
 
-- where: `0  = 0 * 1.28`  = 0 cents, `384 = 300 * 1.28` = 300 cents (minor third), `640 = 500 * 1.28`  = 500 cents (fourth), `896 = 700 * 1.28`  = 700 cents (fifth), and `1280 = 1000 * 1.28` = 1000 cents (minor seventh)).  
+- where: 
+  - `0  = 0 * 1.28` = 0 cents, 
+  - `384 = 300 * 1.28` = 300 cents (minor third), 
+  - `640 = 500 * 1.28`  = 500 cents (fourth), 
+  - `896 = 700 * 1.28`  = 700 cents (fifth), and 
+  - `1280 = 1000 * 1.28` = 1000 cents (minor seventh)).  
 
 - **non-12-TET** scales/intonations work much the same way, except the intervals won't be multiples of `128`; for example:
 
  ```
 // bairagi 
-  { 12 << 7, 5, { 0, 115, 637, 899, 1275} },
+  { 12 << 7, 5, { 0, 115, 637, 899, 1275} }
  ```
 
 - where `span = 1536` (as before), `num_notes = 5`, and `notes[0] = 0`, `notes[1] = 115` =~ **90cents**, `notes[2] = 637` =~ **498cents**, and so on.
