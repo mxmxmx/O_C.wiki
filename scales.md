@@ -40,8 +40,8 @@
   { 12 << 7, 5, { 0, 115, 637, 899, 1275} },
  ```
 
-- where `span` = 1200cents (as before), `num_notes = 5`, and `notes[0] = 0`, `notes[1] = 115` =~ **90cents**, `notes[2] = 637` =~ **498cents**, and so on.
+- where `span = 1536` (as before), `num_notes = 5`, and `notes[0] = 0`, `notes[1] = 115` =~ **90cents**, `notes[2] = 637` =~ **498cents**, and so on.
 
-- the displayed names (short and long version) are stored in two arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
+- the displayed names (short and long version) are stored in **two** arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
 
 - to add your own scale, you'll simply have to add the suitable **scale definition** to `const Scale scales[]`, and (at the corresponding array position) the short and long version of the **scale name** to `scale_names[]` and `scale_names_short[]`, respectively.
