@@ -16,24 +16,24 @@
 
 - for 12-TET scales, those intervals will be multiples of `128` = 1 semitone = 100 cents. Or taking the **chromatic** scale as an example: in this case, `span` = 1536, `num_notes` = 12, and `notes` is an array of 12 elements at semitone intervals from 0 to 1408:
 
-```
+ ```
   // Semitones
   { 12 << 7, 12, { 0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152, 1280, 1408} }
-```
+ ```
 
 -  and analogously for scales with fewer elements, e.g. **Pentatonic minor** with only 5 notes:  
 
-```
+ ```
 // Pentatonic minor 
   { 12 << 7, 5, { 0, 384, 640, 896, 1280} }
-```
+ ```
 
 - non-12-TET scales/intonations work much the same way, except the intervals won't be multiples of `128`; for example:
 
-```
+ ```
 // bairagi 
   { 12 << 7, 5, { 0, 115, 637, 899, 1275} },
-```
+ ```
 
 - where `span` = 1200 cents (as before), `num_notes` = 5, and `notes[0]` = 0 , `notes[1]` = 115 =~ 90 cents, `notes[2]` = 637 =~ 498 cents, and so on.
 
