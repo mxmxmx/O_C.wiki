@@ -28,16 +28,13 @@
  ```
 
 -  correspondingly, scales with fewer notes will have the same `span` but fewer elements, e.g. **Pentatonic minor** with only 5 notes:
- -  `0`   = 0 cents
- - `384`  = 300 cents (minor third), 
- - `640`  = 500 cents(fourth), 
- - `896`  = 700 cents (fifth), and
- - `1280` = 1000 cents (minor seventh)):  
 
  ```
 // Pentatonic minor 
   { 12 << 7, 5, { 0, 384, 640, 896, 1280} }
  ```
+
+- where: `0  = 0 * 1.28`  = 0 cents, `384 = 300 * 1.28`  = 300 cents (minor third), `640 = 500 * 1.28`  = 500 cents(fourth), `896 = 700 * 1.28`  = 700 cents (fifth), and `1280 = 1000 * 1.28` = 1000 cents (minor seventh)).  
 
 - **non-12-TET** scales/intonations work much the same way, except the intervals won't be multiples of `128`; for example:
 
