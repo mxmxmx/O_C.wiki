@@ -13,7 +13,7 @@
     ```
 
 - where 
-  - `span` gives the **span** of the scale (`12 << 7` = `1536 `= `1.000V` = `1 octave` = `1200 cents`), 
+  - `span` defines the **span**, namely `12 << 7` (= `1536 `= `1.000V` = `1 octave` = `1200 cents`), 
   - `num_notes` the **number of notes** per scale, and 
   - `notes[16]` is an array containing the actual note values within that span. 
 
