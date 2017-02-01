@@ -209,6 +209,10 @@ A very relaxing drone by DRD_Tutorials (Daniel R. Dehaan) making use of _Quadrat
 
 [![Alt text](https://img.youtube.com/vi/oqX6KPtcFG8/0.jpg)](https://www.youtube.com/watch?v=oqX6KPtcFG8)
 
+An excellent demonstration of the _Harrington 1200_ app by BBoyTech Modular Journal:
+
+[![Alt text](https://img.youtube.com/vi/gjxzZCHIfrY/0.jpg)](https://www.youtube.com/watch?v=gjxzZCHIfrY)
+
 # Sound tracks
 
 ## Bennelong Bicyclist
