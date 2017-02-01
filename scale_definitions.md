@@ -41,11 +41,11 @@ adding or modifying existing scales is easy and doesn't require programming skil
  ```
 
 - where: 
-  - `0 = 0 * 128 = 0 * 1.28 = 0 cents`, 
-  - `384 = 3 * 128 = 300 * 1.28 = 300 cents` (minor third), 
-  - `640 = 5 * 128 = 500 * 1.28 = 500 cents` (fourth), 
-  - `896 = 7 * 128 = 700 * 1.28 = 700 cents` (fifth), and 
-  - `1280 = 10 * 128 = 1000 * 1.28 = 1000 cents` (minor seventh)).  
+  - `0 = 0 * 128 = 0 * 0.78125 cents = 0 cents`, 
+  - `384 = 3 * 128 = 384 * 0.78125 cents = 300 cents` (minor third), 
+  - `640 = 5 * 128 = 640 * 0.78125 cents = 500 cents` (fourth), 
+  - `896 = 7 * 128 = 896 * 0.78125 cents = 700 cents` (fifth), and 
+  - `1280 = 10 * 128 = 1280 * 0.78125 cents = 1000 cents` (minor seventh)).  
 
 - **non-12-TET** scales/intonations work much the same way, except the intervals won't be multiples of `128`; for example:
 
