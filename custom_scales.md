@@ -11,7 +11,7 @@ adding or modifying existing scales is easy and doesn't require programming skil
    { 12 << 7, 7, { 0, 128, 384, 640, 896, 1024, 1280} }
  ```
 
-- technically, a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
+- technically, a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three members: `span`, `num_notes`, and `notes[16]`:
 
     ```
     struct Scale {
@@ -26,8 +26,7 @@ adding or modifying existing scales is easy and doesn't require programming skil
   - `num_notes` the **number of notes** per scale, and 
   - `notes[16]` is an array containing the actual note values within that span, with a maximum of 16 notes per scale (and a minimum of 4).
 
-- in other words, in terms of the preset scales, each octave has a **resolution** of `1536` steps, each step corresponding to `1/128th` of a semitone (or `0.78125` cents, or `0.65mV`).
-
+- in other words, in terms of the preset scales, each octave has a **resolution** of `1536` steps, each step corresponding to `1/128th` of a semitone (or `0.78125` cents, or `0.65mV`). Conversely, `1 cent` translates to `1.28` steps, 1 semitone to 128 steps.
 
 - for **12-TET** scales, the note values thus will be multiples of `span` divided by **12**:
 
