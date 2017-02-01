@@ -1,4 +1,6 @@
-#adding/modifying scales
+#custom scales
+
+adding or modifying existing scales is easy and doesn't require programming skills. it boils down to adding or editing the scale definitions, which is basically just a list of numbers from `0 - 1536`, as described below.
 
 - the **preset** scales are defined in `braids_quantizer_scales.h`, with their corresponding names in `OC_scales.cpp`. 
 
