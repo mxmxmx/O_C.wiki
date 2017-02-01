@@ -19,7 +19,9 @@ adding or modifying existing scales is easy and doesn't require programming skil
   - `num_notes` the **number of notes** per scale, and 
   - `notes[16]` is an array containing the actual note values within that span, with a maximum of 16 notes per scale (and a minimum of 4).
 
-- for **12-TET** scales, those note values thus will be multiples of `span` divided by **12**:
+- in other words, in terms of the preset scales, each octave has a resolution of `1536` steps, each step corresponding to 0.65mV or 1/128th of a semitone.
+
+- for **12-TET** scales, the note values thus will be multiples of `span` divided by **12**:
 
    `span / 12` = `1536 / 12` = `128` (= `83.33mV` = `1 semitone` = `100 cents`). 
 
