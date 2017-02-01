@@ -52,4 +52,8 @@
 
 - the displayed names (short and long version) are stored in **two** arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
 
-- to add your own scale, you'll simply have to add the suitable **scale definition** to `const Scale scales[]`, as well as add (at the corresponding array position) the short and long versions of the **scale name** to `scale_names[]` and `scale_names_short[]`, respectively.
+- to add your own scale, you'll simply have to:
+
+  - 1. add the suitable **scale definition** to `const Scale scales[]`, as well as 
+  - 2. add (at the corresponding array position) the short and long versions of the **scale name** to `scale_names[]` and `scale_names_short[]`, respectively. 
+  - 3. re-compile as per method B [here](https://github.com/mxmxmx/O_C/wiki/firmware#method-b-compiling-the-firmware).
