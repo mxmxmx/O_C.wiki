@@ -57,8 +57,8 @@ adding or modifying existing scales is easy and doesn't require programming skil
 - where `span = 12 << 7 = 1536` (as before), `num_notes = 5`, and 
 
   - `notes[0] = 0`, 
-  - `notes[1] = 115 =~ 90 cents = (115 / 1536) * 1200 cents`, 
-  - `notes[2] = 637 =~ 498 cents = (637 / 1536) * 1200 cents`, and so on.
+  - `notes[1] = 115 =~ 90 cents = 115 * 0.78125 cents`, 
+  - `notes[2] = 637 =~ 498 cents = 637 * 0.78125 cents`, and so on.
 
 - the displayed names (short and long version) are stored in **two** arrays: `const char* const scale_names[]` and `const char* const scale_names_short[]`, with their names given at the index corresponding to the actual scale definition in `const Scale scales[]`.
 
