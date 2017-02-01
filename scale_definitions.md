@@ -1,10 +1,17 @@
 #custom scales
 
-adding or modifying existing scales is easy and doesn't require programming skills. it boils down to adding or editing the scale definitions, which is basically just a list of numbers from `0 - 1536`, as described below.
+adding or modifying existing scales is easy and doesn't require programming skills. it boils down to adding or editing the scale definitions, which is basically just a ordered list of numbers from `0 - 1536`, as described below.
 
 - the **preset** scales are defined in `braids_quantizer_scales.h`, with their corresponding names in `OC_scales.cpp`. 
 
-- a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
+- for example, the **Phrygian** scale looks like this (see `braids_quantizer_scales.h`):
+
+ ```
+ // Phrygian 
+   { 12 << 7, 7, { 0, 128, 384, 640, 896, 1024, 1280} },
+ ```
+
+- technically, a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
 
     ```
     struct Scale {
