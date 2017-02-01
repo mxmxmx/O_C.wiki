@@ -7,8 +7,8 @@ adding or modifying existing scales is easy and doesn't require programming skil
 - for example, the **Phrygian** scale looks like this (see `braids_quantizer_scales.h`):
 
  ```
- // Phrygian 
-   { 12 << 7, 7, { 0, 128, 384, 640, 896, 1024, 1280} },
+   // Phrygian 
+   { 12 << 7, 7, { 0, 128, 384, 640, 896, 1024, 1280} }
  ```
 
 - technically, a scale is a simple struct (defined in `braids_quantizer.h`), consisting of three elements: `span`, `num_notes`, and `notes[16]`:
