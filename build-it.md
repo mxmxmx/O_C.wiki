@@ -49,7 +49,7 @@
 
  ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
-- be careful with the orientation of the OPA2172s: [white dot](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) = pin 1:
+- be careful with the orientation of the OPA2172s: [white dot](https://c1.staticflickr.com/9/8717/28183612163_6b990a9d25_o.png) = pin 1:
 
 ![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
 
