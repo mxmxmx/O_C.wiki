@@ -84,7 +84,7 @@
 
 - the jacks **share the ground pad**, _facing_ each other:
 
- ![](https://c1.staticflickr.com/9/8172/29614771526_2c62a90864_c.jpg)
+![](https://c1.staticflickr.com/9/8172/29614771526_2c62a90864_c.jpg)
 
 ### encoders: 
 
