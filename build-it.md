@@ -51,7 +51,7 @@
 
 - be careful with the orientation of the OPA2172s: [white dot](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) = pin 1:
 
- ![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
+![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
 
 - that's also where the 0.1% resistors should go; the `100k` (0.1%) ones are the ones in parallel to `24k9`.
 
@@ -70,13 +70,13 @@
 - note: 2x14 sockets w/ **round** pins (as pictured): because the PCB holes are **small**.
 - 1x7 (or 1x8) socket for the OLED: standard **square** holes, but **low profile**: 
 
- ![](https://c1.staticflickr.com/9/8521/29004348081_6a16786a08_b.jpg)
+![](https://c1.staticflickr.com/9/8521/29004348081_6a16786a08_b.jpg)
 
 - use either a 7 or 8 pin header, the OLED goes between the square pin (pin 1) and the one marked with `^` (pin 7); the rightmost signal (pin 8 =  teensy pin 12) is **unused**.
 
 ### NB: ... jumpers (2d and earlier):
 
-  ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
+ ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
 - note the five **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
 
@@ -90,7 +90,7 @@
 
 - NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, just snip off the lugs; either way you'll need a bunch of washers so that things line up nicely: 
 
- ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
+![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - keep in mind the threaded part is finite, so the preferred solution will somewhat depend on choice of encoder and panel thickness. (especially if using 15mm encoders, it might make sense to solder the encoders onto the **top side** of the board, leaving some space between the PCB and the body of the encoder. [like so](https://c2.staticflickr.com/8/7481/15840079890_d7bf79a39f_b.jpg)).
 
@@ -102,33 +102,33 @@
 
 - also: **use a low profile socket!** you'll have to trim the pins somewhat (or replace them) so as to make things fit / line up with the other components (ie jacks, encoders):
 
- ![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
+![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
 
 - if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
 
- ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
+![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
 ### spacer:
 
 - the spacer (10mm, ⌀ 3M) goes right next to the tactile buttons:
 
- ![](https://c1.staticflickr.com/9/8640/29045338993_1742d4cff3_c.jpg)
+![](https://c1.staticflickr.com/9/8640/29045338993_1742d4cff3_c.jpg)
 
 ### finally. prepare + insert the teensy. 
 
 - you have to **cut one trace** (†):
 
- ![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
+![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
 
 - and solder the pin headers, which look like so:
 
- ![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
+![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
 
 ### done. 
 
 - before inserting the teensy, it'll make sense to check a few basic things, first. here's a few points to test:
 
- ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
+![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
 
 ----------
 
