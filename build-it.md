@@ -47,36 +47,36 @@
  
 ### typically, you'd do the ICs first:
 
-![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
+ ![](https://c2.staticflickr.com/2/1640/26645912911_f70b26195a_c.jpg)
 
 - be careful with the orientation of the OPA2172s: [white dot](https://c2.staticflickr.com/2/1621/26682902275_05ee4e0aa1_o.png) = pin 1:
 
-![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
+ ![](https://c1.staticflickr.com/9/8687/28791500516_ee1950d607_b.jpg)
 
 - that's also where the 0.1% resistors should go; the `100k` (0.1%) ones are the ones in parallel to `24k9`.
 
 ### ... followed by the passives:
 
-![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
+ ![](https://c2.staticflickr.com/2/1552/26105991024_aa3647fa17_c.jpg)
 
 - **note**: use 75k where it says 49k9! and ideally, 560p or less where it says 10n. (if it says so, silkscreen fixed in 2e)
 - (and don't forget the ADP150 and passives on the **top side** of the board!)
 
 ### ... followed by the through-hole and mechanical parts:
 
-![](https://c2.staticflickr.com/8/7312/27238854354_87399a09ed_k.jpg)
+ ![](https://c2.staticflickr.com/8/7312/27238854354_87399a09ed_k.jpg)
 
 - inductor, 2x5 header, 22uF caps, diodes, sockets for teensy and the OLED. 
 - note: 2x14 sockets w/ **round** pins (as pictured): because the PCB holes are **small**.
 - 1x7 (or 1x8) socket for the OLED: standard **square** holes, but **low profile**: 
 
-![](https://c1.staticflickr.com/9/8521/29004348081_6a16786a08_b.jpg)
+ ![](https://c1.staticflickr.com/9/8521/29004348081_6a16786a08_b.jpg)
 
 - use either a 7 or 8 pin header, the OLED goes between the square pin (pin 1) and the one marked with `^` (pin 7); the rightmost signal (pin 8 =  teensy pin 12) is **unused**.
 
 ### NB: ... jumpers (2d and earlier):
 
-![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
+ ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
 - note the five **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
 
@@ -84,13 +84,13 @@
 
 - the jacks **share the ground pad**, _facing_ each other:
 
-![](https://c1.staticflickr.com/9/8172/29614771526_2c62a90864_c.jpg)
+ ![](https://c1.staticflickr.com/9/8172/29614771526_2c62a90864_c.jpg)
 
 ### encoders: 
 
 - NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, just snip off the lugs; either way you'll need a bunch of washers so that things line up nicely: 
 
-![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
+ ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - keep in mind the threaded part is finite, so the preferred solution will somewhat depend on choice of encoder and panel thickness. (especially if using 15mm encoders, it might make sense to solder the encoders onto the **top side** of the board, leaving some space between the PCB and the body of the encoder. [like so](https://c2.staticflickr.com/8/7481/15840079890_d7bf79a39f_b.jpg)).
 
@@ -102,11 +102,11 @@
 
 - also: **use a low profile socket!** you'll have to trim the pins somewhat (or replace them) so as to make things fit / line up with the other components (ie jacks, encoders):
 
-![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
+ ![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
 
 - if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
 
-![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
+ ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
 ### spacer:
 
