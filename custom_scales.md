@@ -26,7 +26,7 @@ adding or modifying existing scales is easy and doesn't require programming skil
   - `num_notes` the **number of notes** per scale, and 
   - `notes[16]` is an array containing the actual note values within that span, with a maximum of 16 notes per scale (and a minimum of 4).
 
-- in other words, in terms of the preset scales, each octave has a **resolution** of `1536` steps, each step corresponding to `1/128th` of a semitone (or `0.78125` cents, or `0.65mV`). Conversely, `1 cent` translates to `1.28` steps, 1 semitone to 128 steps. for converting ratios, use this formula: `1536 *Log(ratio)/Log(2)` (further [reading](http://www.tonalsoft.com/enc/number/7mu.aspx)).
+- in other words, in terms of the preset scales, each octave has a **resolution** of `1536` steps, each step corresponding to `1/128th` of a semitone (or `0.78125` cents, or `0.65mV`). Conversely, `1 cent` translates to `1.28` steps, `1 semitone` to `128` steps. for converting ratios, use this formula: `1536 * Log(ratio)/Log(2)` (further [reading](http://www.tonalsoft.com/enc/number/7mu.aspx)).
 
 - for **12-TET** scales, the note values thus will be multiples of `span` divided by **12**:
 
