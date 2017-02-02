@@ -102,7 +102,7 @@
 
 - also: **use a low profile socket!** you'll have to trim the pins somewhat (or replace them) so as to make things fit / line up with the other components (ie jacks, encoders):
 
-![](https://c2.staticflickr.com/2/1656/26451997170_da7bf6df1c_b.jpg)
+![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
 
 - if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
 
@@ -124,7 +124,11 @@
 
  ![](https://c1.staticflickr.com/9/8393/28962728551_65bd3b7ce9_c.jpg)
 
-### done.
+### done. 
+
+- before inserting the teensy, it'll make sense to check a few basic things, first. here's a few points to test:
+
+ ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
 
 ----------
 
@@ -143,9 +147,7 @@
     - op-amps oriented correctly? (see the pic and component overlay linked above)
     - any solder bridges? (reflow tricky parts, just to make sure).
     - forgot to solder the components on the top side of the board (ADP150 etc)?
-    - power rails and reference voltages doing ok? -- here's a few points to test:
-
-  ![trouble](https://c1.staticflickr.com/9/8701/28030347874_725c6eb238_k.jpg)
+    - power rails and reference voltages doing ok? -- see above.
 
 - **common symptoms** include:
 
