@@ -76,7 +76,7 @@
 
 ### NB: ... jumpers (2d and earlier):
 
- ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
+  ![](https://c2.staticflickr.com/8/7334/27525488461_dee4b992b9_k.jpg)
 
 - note the five **jumpers** across the 3-pin pads! (the gaps in question should be easily visible).
 
