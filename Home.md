@@ -2,7 +2,7 @@
 
 (with apologies to A.L.)
 
-start [here](https://github.com/mxmxmx/O_C/wiki/hardware-basics) 
+go [here](http://ornament-and-cri.me/) 
 
 ![](https://farm1.staticflickr.com/676/20090774694_b56e557693_b.jpg)
 
