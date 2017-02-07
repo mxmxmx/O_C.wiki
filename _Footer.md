@@ -1,1 +1,1 @@
-This documentation is copyright M. Stadler, P. Dowling and T. Churches 2016, and is released under the [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+This documentation is copyright M. Stadler, P. Dowling and T. Churches 2016, and is **not** released under an open-source or Creative Commons license - you may not copy or reproduce it except without explicit permission.
