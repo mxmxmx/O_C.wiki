@@ -1,6 +1,6 @@
 # Ornaments & Crimes v1.1.x: Extended Firmware for the Ornament & Crime DIY eurorack module
 
-The documentation on this page refers to v1.1.x firmware for Ornament & Crime. **The most recent version of the firmware is v1.2 and documentation for it can be found [here](http://ornament-and-cri.me).**
+The documentation on this page refers to v1.1.x firmware for Ornament & Crime. **The most recent version of the firmware is v1.2 and documentation for it can be found [here](http://ornament-and-cri.me/user-manual/).**
 
 ![welcome](https://c1.staticflickr.com/9/8081/29067972953_84e42ba7ac_k.jpg)
 
