@@ -1,1 +1,1 @@
-Moved to [here](https://github.com/mxmxmx/O_C/wiki/Ornament-and-Crime-videos-and-tracks).
+Moved to [here](http://ornament-and-cri.me/videos/) and [here](http://ornament-and-cri.me/tracks/).
